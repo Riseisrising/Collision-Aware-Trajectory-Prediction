@@ -6,18 +6,20 @@ Collision-aware extensions for Social-STGCNN on ETH/UCY pedestrian trajectory pr
 
 ```text
 .
-├── src/collision_aware_trajectory_prediction/   # Model, metrics, dataset loader, collision losses
-├── scripts/                                     # Training, evaluation, experiment, and report scripts
-│   └── reporting/                               # Table and figure generation helpers
-├── notebooks/                                   # Colab experiment notebooks
-├── data/datasets/                               # ETH/UCY train/val/test splits
-├── experiments/                                 # Checkpoints, logs, result CSVs, figures, completion flags
-├── reports/                                     # Group and independent LaTeX/PDF reports
-├── docs/                                        # Planning notes and package manifests
-├── external_inputs/                             # Proposal, feedback, worksheet, and Colab archive inputs
-├── requirements.txt
-├── pyproject.toml
-└── LICENSE
+|-- src/collision_aware_trajectory_prediction/   # Model, metrics, dataset loader, collision losses
+|-- scripts/                                     # Training, evaluation, experiment, and report scripts
+|   `-- reporting/                               # Table and figure generation helpers
+|-- notebooks/                                   # Colab experiment notebooks
+|-- data/datasets/                               # ETH/UCY train/val/test splits
+|-- experiments/                                 # Checkpoints, logs, result CSVs, figures, completion flags
+|-- reports/                                     # Group and independent LaTeX/PDF reports
+|-- docs/                                        # Planning notes and package manifests
+|-- external_inputs/                             # Proposal, feedback, worksheet, and Colab archive inputs
+|-- team_contributions/                          # Preserved teammate project packages
+|   `-- social_stgcnn_member/                    # Imported Social-STGCNN baseline/collision package
+|-- requirements.txt
+|-- pyproject.toml
+`-- LICENSE
 ```
 
 ## Setup
@@ -72,8 +74,10 @@ python scripts/run_local_datasetwise_tuning_k20.py
 - `experiments/checkpoint/`: retained model checkpoints.
 - `reports/group_latest_latex/egpaper_for_review.pdf`: latest group report PDF.
 - `reports/group_latest_latex/egpaper_for_review.tex`: latest group report LaTeX source.
+- `team_contributions/social_stgcnn_member/`: teammate's original Social-STGCNN code, baseline experiments, notebooks, datasets, checkpoints, and plots imported from `DLproject-Social-STGCNN-Trajectory-Prediction.zip`.
 
 ## Notes
 
 The original handoff zip mixed source code, generated outputs, reports, and external inputs. This GitHub-ready version keeps those artifacts, but moves runnable code into a standard `src/` plus `scripts/` layout. Runtime outputs still live under `experiments/`, and data remains under `data/datasets/`.
 
+The teammate contribution is kept in `team_contributions/social_stgcnn_member/` as a preserved package rather than merged into the refactored `src/` tree. That keeps the final repository reproducible while making ownership and experiment provenance clear.

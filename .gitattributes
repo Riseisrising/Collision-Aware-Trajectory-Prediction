@@ -15,6 +15,7 @@
 *.ipynb text eol=lf
 *.pdf binary
 *.png binary
+*.gif binary
 *.jpg binary
 *.jpeg binary
 *.xlsx binary
