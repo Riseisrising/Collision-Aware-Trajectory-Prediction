@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Dataset and protocol details. Each ETH/UCY scene is evaluated with 8 observed positions, 12 predicted positions, K=20 sampled futures, and the same Social-STGCNN train/test split convention.}
+\label{tab:dataset-protocol}
+\begin{tabular}{llll}
+\toprule
+Scene & Environment & Collision-relevant characteristic & Interpretation note \\
+\midrule
+ETH & outdoor pedestrian scene & moderate interactions and crossing paths & useful for clean separation cases \\
+Hotel & hotel walkway & structured flow with relatively low GT overlap & clear test of predicted collision removal \\
+Univ & crowded university scene & dense pedestrian interactions & raw collision rate is high; excess collision is important \\
+Zara1 & shopping street & mixed crossing and parallel motion & tests social avoidance under moderate density \\
+Zara2 & shopping street & varied flow and many pairwise encounters & useful for tail-risk minimum-distance analysis \\
+\bottomrule
+\end{tabular}
+\end{table*}

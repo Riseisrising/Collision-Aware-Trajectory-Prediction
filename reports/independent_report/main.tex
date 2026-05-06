@@ -1,0 +1,164 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{times}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{microtype}
+
+\title{Collision-Aware Losses for Social-STGCNN Trajectory Prediction}
+\author{CS 7643 Final Project}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Average and final displacement errors are the standard metrics for pedestrian trajectory prediction, but they do not directly penalize physically implausible futures where pedestrians overlap. We study whether collision-aware training objectives can improve the social plausibility of Social-STGCNN predictions without sacrificing ADE/FDE. Keeping the Social-STGCNN backbone and training protocol fixed, we add eight auxiliary collision losses and evaluate them on ETH/UCY. Our best dataset-wise selected models preserve accuracy while reducing predicted collision risk: ECP reduces collision rate by 8.41\% and mean penetration by 6.76\% with ADE/FDE ratios of 0.999/0.999, while hinge loss reduces collision rate by 7.90\%, mean penetration by 8.09\%, and improves the 10th-percentile minimum distance by 3.02\%. We also find that not all collision cues are reliable: the TTC-only loss improves ADE/FDE but worsens aggregate collision metrics. These results suggest that collision-aware objectives are useful, but their design matters.
+\end{abstract}
+
+\section{Introduction}
+Trajectory forecasting is often evaluated with average displacement error (ADE) and final displacement error (FDE). These metrics are necessary, but not sufficient for crowded pedestrian scenes: a model can achieve a low Euclidean error while sampling trajectories in which people unrealistically overlap. This failure is especially important for robotics and navigation systems, where a forecast is not only a point estimate but also a risk signal.
+
+Our original proposal emphasized graph attention models for social interaction. The project feedback correctly noted that Social-STGCNN had already been compared against graph-attention baselines, including Social-BiGAT. We therefore refined the contribution. Instead of re-running a model-family comparison, we keep Social-STGCNN as the fixed backbone and ask a narrower question: can collision-aware training losses reduce predicted collision risk while maintaining the ADE/FDE performance of a same-configuration baseline?
+
+The answer is cautiously yes. Several losses improve collision metrics without a meaningful accuracy penalty, but the gains are scene-dependent and loss-dependent. This makes the project less of a leaderboard exercise and more of an objective-design study.
+
+\section{Related Work}
+Pedestrian trajectory prediction has progressed from recurrent social pooling models such as Social-LSTM~\cite{alahi2016sociallstm} to generative models such as Social-GAN~\cite{gupta2018socialgan} and graph-based interaction models. Social-BiGAT combines graph attention with a Bicycle-GAN style multimodal generator~\cite{kosaraju2019socialbigat}. Social-STGCNN models pedestrians as a spatio-temporal graph and predicts a bivariate Gaussian future distribution~\cite{mohamed2020socialstgcnn}. ETH/UCY scenes remain common benchmarks for this setting~\cite{pellegrini2009eth,lerner2007crowds}.
+
+These models primarily optimize trajectory likelihood or displacement accuracy. Our work is complementary: we do not propose a new backbone. We add an explicit collision-risk objective to the Social-STGCNN training loss and evaluate whether that objective changes the sampled futures in ways that ADE/FDE alone cannot capture.
+
+\section{Method}
+We use the Social-STGCNN architecture and preserve the original-style training configuration: 8 observed positions, 12 predicted positions, Gaussian relative-displacement output, 250 epochs, SGD with learning rate 0.01, StepLR schedule with decay step 150, one ST-GCNN layer, five TXP-CNN layers, kernel size 3, and seed 0. The baseline minimizes the negative log-likelihood loss. Each collision-aware model minimizes
+\begin{equation}
+\mathcal{L} = \mathcal{L}_{NLL} + \lambda \mathcal{L}_{collision}.
+\end{equation}
+
+\input{tables/loss_design_table.tex}
+
+The losses fall into three groups. Distance-barrier losses (hinge, exponential, inverse, and Gaussian potentials) penalize close predicted mean trajectories. Probabilistic losses use the predicted Gaussian distribution, either through Monte Carlo expected collision probability (ECP) or an analytic approximation of pairwise collision probability. Dynamic and semantic variants include time-to-collision (TTC), which only penalizes approaching pairs, and a social mask that downweights ground-truth-close pairs that may correspond to legitimate groups.
+
+We evaluate with ADE/FDE and collision-specific metrics. Collision rate is the fraction of sampled futures with at least one pair closer than 0.2m. Mean penetration measures how deeply a pair intrudes below the threshold. Excess collision rate subtracts the ground-truth collision rate, which matters for very dense scenes such as UNIV. MinDist-p10 is the 10th percentile of the global minimum pairwise distance across samples, highlighting tail risk.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/method_overview.png}
+\caption{Training overview. The backbone remains Social-STGCNN; the added component is an auxiliary collision-aware loss applied to predicted future distributions or mean trajectories.}
+\label{fig:overview}
+\end{figure}
+
+\section{Experiments}
+We evaluate on the five ETH/UCY scenes: ETH, Hotel, Univ, Zara1, and Zara2. All final claims use full 250-epoch checkpoints and K=20 stochastic samples at test time, matching the common Social-STGCNN evaluation setup.
+
+We ran three complementary studies. First, a local global tuning study selected one hyperparameter configuration per loss on UNIV validation and evaluated those configurations on all five test scenes. Second, a dataset-wise tuning study used 120 short 40-epoch screening runs and up to 12 full 250-epoch confirmations; final results use only the full checkpoints. Third, a Colab reproduction with K=20 and K=100 provides an additional sensitivity check under a separate runtime environment. The main result table uses the dataset-wise full models.
+
+\section{Results}
+\input{tables/main_datasetwise_table.tex}
+
+Table~\ref{tab:main-datasetwise} supports the central claim. ECP has the strongest collision-rate reduction at 8.41\% while essentially matching baseline ADE/FDE. Hinge has the best penetration reduction and tail-distance improvement, reducing mean penetration by 8.09\% and increasing MinDist-p10 by 3.02\%. Analytic and Gaussian losses form a second strong group, with analytic reducing collision rate by 7.33\% while also improving ADE/FDE ratios.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/accuracy_safety_tradeoff.png}
+\caption{Dataset-wise final models. Good methods lie above the horizontal zero line while staying near or left of ADE ratio 1.0. TTC illustrates that better ADE/FDE can still coincide with worse collision risk.}
+\label{fig:tradeoff}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/collision_metric_bars.png}
+\caption{Collision-risk metric improvements relative to the same-configuration baseline. Positive values are better.}
+\label{fig:bars}
+\end{figure}
+
+The negative result is also informative. TTC improves ADE/FDE but changes collision rate by -1.32\% and penetration by -0.37\%, meaning it is worse than baseline on those safety metrics. A likely explanation is that an approaching-pair criterion is too local: it reacts to relative velocity but does not guarantee a useful spatial margin across the sampled future distribution.
+
+\input{tables/global_vs_datasetwise_table.tex}
+
+Dataset-wise tuning does not overturn the global result; it mostly reinforces it. ECP, hinge, analytic, and Gaussian losses remain the most useful safety-oriented choices. However, the dataset-wise table is useful because it shows where global tuning is too coarse. Some scenes, especially Hotel and ETH, contain clearer cases where the ground truth keeps people separated and a collision penalty can cleanly reduce overlap. UNIV is different: pedestrians are densely packed, and even the ground-truth minimum distances are often small. For that scene, raw collision rate should not be read as a standalone safety score; excess collision and penetration are more meaningful because they discount collisions already present in the labeled future.
+
+\input{tables/per_dataset_best_table.tex}
+
+\begin{figure*}[t]
+\centering
+\begin{subfigure}{0.48\linewidth}
+\includegraphics[width=\linewidth]{figures/colrate_by_dataset_clean.png}
+\caption{Collision rate by scene.}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.48\linewidth}
+\includegraphics[width=\linewidth]{figures/mindist_p10_by_dataset_clean.png}
+\caption{Tail minimum distance by scene.}
+\end{subfigure}
+\caption{Per-scene metrics reveal why aggregate averages are not enough. UNIV is dense and collision-heavy, while Hotel/ETH contain clearer low-collision ground truth cases.}
+\label{fig:per-dataset}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\begin{subfigure}{0.59\linewidth}
+\includegraphics[width=\linewidth]{figures/dataset_method_colrate_heatmap.png}
+\caption{Collision-rate reduction by dataset and loss.}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.36\linewidth}
+\includegraphics[width=\linewidth]{figures/datasetwise_selection_sources.png}
+\caption{How often dataset-wise search changed the global incumbent.}
+\end{subfigure}
+\caption{Dataset-wise diagnostics. The heatmap shows that there is no universally dominant loss for every scene, but the same family of losses repeatedly appears near the top. Most final selections remain the global incumbent, so dataset-wise search acts as a conservative refinement rather than a wholesale re-selection.}
+\label{fig:datasetwise-diagnostics}
+\end{figure*}
+
+\paragraph{Why the winning losses help.}
+The most successful losses share a common property: they define a spatial margin over the whole predicted future rather than only optimizing the final endpoint. Hinge and Gaussian losses are simple mean-trajectory potentials, but they still alter the training signal at every future step and every pedestrian pair. ECP and analytic losses go further by using the predicted Gaussian uncertainty, which is important because Social-STGCNN is evaluated through sampled futures rather than only its mean path. In contrast, TTC only fires for approaching pairs and can miss cases where sampled trajectories overlap due to uncertainty or lateral spread. This explains why TTC can improve ADE/FDE while failing the collision metrics.
+
+\section{Qualitative Cases}
+\begin{figure*}[t]
+\centering
+\begin{subfigure}{0.32\linewidth}
+\includegraphics[width=\linewidth]{figures/trajectory_case_1_hotel_ecp.png}
+\caption{Hotel, ECP.}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.32\linewidth}
+\includegraphics[width=\linewidth]{figures/trajectory_case_2_zara2_hinge.png}
+\caption{Zara2, hinge.}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.32\linewidth}
+\includegraphics[width=\linewidth]{figures/trajectory_case_3_hotel_gauss.png}
+\caption{Hotel, Gaussian.}
+\end{subfigure}
+\caption{Qualitative examples. Black is observed history, green dashed is ground truth, red is baseline sampled futures, and blue is collision-aware sampled futures. The examples were selected where baseline samples frequently collide while ground truth does not.}
+\label{fig:cases}
+\end{figure*}
+
+The qualitative plots show the metric-level effect directly. Collision-aware losses do not simply move all pedestrians away from each other; in the successful cases they reduce the densest overlapping samples while preserving the broad direction of travel. This is why ADE/FDE can remain close to baseline while penetration and collision rate improve.
+
+\section{Colab Reproduction and Limitations}
+The Colab experiments reproduce the overall setup in a separate environment and include K=100 evaluation. They are directionally useful but less clean than the local dataset-wise study because their selected hyperparameters differ and K=100 stresses rare samples more heavily. Table~\ref{tab:colab-k100} summarizes the K=100 sensitivity check, and Fig.~\ref{fig:k-sensitivity} compares the main local K=20 reductions with the Colab K=100 reductions.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/k20_k100_colrate_sensitivity.png}
+\caption{K=20 versus K=100 collision-rate reductions. K=100 samples more low-probability futures, so collision-rate gains can shrink or reverse even when K=20 is favorable.}
+\label{fig:k-sensitivity}
+\end{figure}
+
+\input{tables/colab_k100_table.tex}
+
+The mixed K=100 behavior suggests that future work should tune objectives with the final sampling budget in mind. A loss that improves the most likely or best-of-20 samples may not sufficiently suppress rare unsafe samples in a best-of-100 evaluation. This does not invalidate the K=20 result, but it reframes it: our current losses improve the standard Social-STGCNN evaluation regime, while stronger distribution-tail control would be needed for applications that care about very rare sampled collisions.
+
+The main limitations are single-seed evaluation, a fixed 0.2m collision threshold, and a finite tuning budget. We also evaluate physical plausibility only through trajectory geometry, not through video-calibrated body size or downstream planning outcomes. Finally, the social-mask loss uses ground-truth grouping information during training, which is acceptable as supervision but should be interpreted differently from purely prediction-based losses.
+
+\section{Conclusion}
+Adding explicit collision-aware objectives to Social-STGCNN can reduce predicted collision risk without materially harming ADE/FDE. The strongest evidence comes from ECP, hinge, analytic, and Gaussian losses, while TTC shows that not every intuitive safety cue improves sampled trajectory safety. Overall, the results support the value of evaluating trajectory predictors with both displacement accuracy and collision-risk metrics.
+
+\bibliographystyle{ieeetr}
+\bibliography{references}
+\end{document}

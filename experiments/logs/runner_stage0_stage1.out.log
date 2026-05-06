@@ -1,0 +1,3 @@
+[runner] queued 34 training jobs
+[runner] MaxParallel=3 ThreadsPerRun=4
+[start] stage0-baseline-eth-rep0

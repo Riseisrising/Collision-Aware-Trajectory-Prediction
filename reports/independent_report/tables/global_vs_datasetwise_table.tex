@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Global UNIV-tuned selection versus dataset-wise selection. Dataset-wise tuning mostly confirms the same winners while adding a few scene-specific full confirmations.}
+\label{tab:global-vs-datasetwise}
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Global ColRate red. \% & Dataset ColRate red. \% & Dataset Pen. red. \% & Dataset MinDist +\% & New full models \\
+\midrule
+ecp & 7.18 & 8.41 & 6.76 & 2.39 & 1 \\
+hinge & 7.87 & 7.90 & 8.09 & 3.02 & 1 \\
+analytic & 7.33 & 7.33 & 6.93 & 2.43 & 0 \\
+gauss & 7.02 & 6.72 & 7.18 & 2.50 & 1 \\
+exp & 2.34 & 2.34 & 2.77 & 1.25 & 0 \\
+inv & 2.20 & 2.20 & 2.71 & 2.11 & 0 \\
+social\_mask & 1.70 & 1.21 & 1.76 & 2.42 & 1 \\
+ttc & -1.70 & -1.32 & -0.37 & 1.48 & 3 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,36 @@
+\begin{thebibliography}{1}
+
+\bibitem{alahi2016sociallstm}
+A.~Alahi, K.~Goel, V.~Ramanathan, A.~Robicquet, L.~Fei-Fei, and S.~Savarese,
+  ``Social lstm: Human trajectory prediction in crowded spaces,'' in {\em
+  Proceedings of the IEEE Conference on Computer Vision and Pattern
+  Recognition}, 2016.
+
+\bibitem{gupta2018socialgan}
+A.~Gupta, J.~Johnson, L.~Fei-Fei, S.~Savarese, and A.~Alahi, ``Social gan:
+  Socially acceptable trajectories with generative adversarial networks,'' in
+  {\em Proceedings of the IEEE Conference on Computer Vision and Pattern
+  Recognition}, 2018.
+
+\bibitem{kosaraju2019socialbigat}
+V.~Kosaraju, A.~Sadeghian, R.~Martin-Martin, I.~Reid, H.~Rezatofighi, and
+  S.~Savarese, ``Social-bigat: Multimodal trajectory forecasting using
+  bicycle-gan and graph attention networks,'' in {\em Advances in Neural
+  Information Processing Systems}, 2019.
+
+\bibitem{mohamed2020socialstgcnn}
+A.~Mohamed, K.~Qian, M.~Elhoseiny, and C.~Claudel, ``Social-stgcnn: A social
+  spatio-temporal graph convolutional neural network for human trajectory
+  prediction,'' in {\em Proceedings of the IEEE/CVF Conference on Computer
+  Vision and Pattern Recognition}, 2020.
+
+\bibitem{pellegrini2009eth}
+S.~Pellegrini, A.~Ess, K.~Schindler, and L.~Van~Gool, ``You'll never walk
+  alone: Modeling social behavior for multi-target tracking,'' in {\em
+  Proceedings of the IEEE International Conference on Computer Vision}, 2009.
+
+\bibitem{lerner2007crowds}
+A.~Lerner, Y.~Chrysanthou, and D.~Lischinski, ``Crowds by example,'' in {\em
+  Computer Graphics Forum}, 2007.
+
+\end{thebibliography}

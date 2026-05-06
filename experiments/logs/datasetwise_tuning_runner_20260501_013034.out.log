@@ -1,0 +1,1161 @@
+[env] torch=2.10.0+cu130
+[env] cuda_available=True
+[env] device=NVIDIA GeForce RTX 5070 Ti
+[runner] total=1 pending=0 max_parallel=1 threads=2
+[runner] training complete
+[eval skip] results\datasetwise_smoke_val_k2.csv already covers 1 runs
+                                    Run Dataset  ...  ColRate_avg  MeanPenetration
+0  dwSmoke-univ-hinge-lam0p3-d0p2-seed0    univ  ...      0.25566          0.01712
+
+[1 rows x 6 columns]
+[env] torch=2.10.0+cu130
+[env] cuda_available=True
+[env] device=NVIDIA GeForce RTX 5070 Ti
+[datasetwise] build short manifest
+[datasetwise] short 40-epoch proxy tuning
+[runner] total=120 pending=120 max_parallel=3 threads=2
+[start] dwS-eth-hinge-lam0p3-d0p2-seed0
+[start] dwS-eth-hinge-lam0p1-d0p2-seed0
+[start] dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-hinge-lam0p3-d0p2-seed0, dwS-eth-hinge-lam0p1-d0p2-seed0, dwS-eth-hinge-lam0p3-d0p3-seed0
+[done] dwS-eth-hinge-lam0p1-d0p2-seed0
+[start] dwS-eth-exp-lam0p3-d0p2-seed0
+[done] dwS-eth-hinge-lam0p3-d0p2-seed0
+[done] dwS-eth-hinge-lam0p3-d0p3-seed0
+[start] dwS-eth-exp-lam0p1-d0p2-seed0
+[start] dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p3-d0p2-seed0, dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0
+[done] dwS-eth-exp-lam0p3-d0p2-seed0
+[start] dwS-eth-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-eth-exp-lam0p1-d0p2-seed0, dwS-eth-exp-lam0p3-d0p3-seed0, dwS-eth-inv-lam0p3-d0p2-seed0
+[done] dwS-eth-exp-lam0p1-d0p2-seed0
+[done] dwS-eth-exp-lam0p3-d0p3-seed0
+[start] dwS-eth-inv-lam0p1-d0p2-seed0
+[start] dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p3-d0p2-seed0, dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0
+[done] dwS-eth-inv-lam0p3-d0p2-seed0
+[start] dwS-eth-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-inv-lam0p1-d0p2-seed0, dwS-eth-inv-lam0p3-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p3-seed0
+[done] dwS-eth-inv-lam0p1-d0p2-seed0
+[done] dwS-eth-inv-lam0p3-d0p3-seed0
+[start] dwS-eth-gauss-lam0p1-d0p2-seed0
+[start] dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p3-seed0, dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0
+[done] dwS-eth-gauss-lam0p1-d0p3-seed0
+[start] dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-gauss-lam0p1-d0p2-seed0, dwS-eth-gauss-lam0p3-d0p3-seed0, dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0
+[done] dwS-eth-gauss-lam0p1-d0p2-seed0
+[done] dwS-eth-gauss-lam0p3-d0p3-seed0
+[start] dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0
+[start] dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[done] dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0
+[start] dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[done] dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0
+[done] dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0
+[start] dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[start] dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[done] dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[start] dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[done] dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[start] dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=2 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[start] dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-hotel-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-hinge-lam0p3-d0p2-seed0
+[done] dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-hotel-hinge-lam0p1-d0p2-seed0
+[done] dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p3-d0p2-seed0, dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[done] dwS-hotel-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=2 active=dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0
+[start] dwS-hotel-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0, dwS-hotel-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0, dwS-hotel-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0, dwS-hotel-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-hinge-lam0p1-d0p2-seed0, dwS-hotel-hinge-lam0p3-d0p3-seed0, dwS-hotel-exp-lam0p3-d0p2-seed0
+[done] dwS-hotel-hinge-lam0p1-d0p2-seed0
+[start] dwS-hotel-exp-lam0p1-d0p2-seed0
+[done] dwS-hotel-hinge-lam0p3-d0p3-seed0
+[start] dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p3-d0p2-seed0, dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0
+[done] dwS-hotel-exp-lam0p3-d0p2-seed0
+[start] dwS-hotel-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0, dwS-hotel-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0, dwS-hotel-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0, dwS-hotel-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0, dwS-hotel-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0, dwS-hotel-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-exp-lam0p1-d0p2-seed0, dwS-hotel-exp-lam0p3-d0p3-seed0, dwS-hotel-inv-lam0p3-d0p2-seed0
+[done] dwS-hotel-exp-lam0p1-d0p2-seed0
+[start] dwS-hotel-inv-lam0p1-d0p2-seed0
+[done] dwS-hotel-exp-lam0p3-d0p3-seed0
+[start] dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p3-d0p2-seed0, dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0
+[done] dwS-hotel-inv-lam0p3-d0p2-seed0
+[start] dwS-hotel-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-inv-lam0p1-d0p2-seed0, dwS-hotel-inv-lam0p3-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p3-seed0
+[done] dwS-hotel-inv-lam0p1-d0p2-seed0
+[start] dwS-hotel-gauss-lam0p1-d0p2-seed0
+[done] dwS-hotel-inv-lam0p3-d0p3-seed0
+[start] dwS-hotel-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p3-seed0, dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0
+[done] dwS-hotel-gauss-lam0p1-d0p3-seed0
+[start] dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0, dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0, dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0, dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0, dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0, dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0, dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0, dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-gauss-lam0p1-d0p2-seed0, dwS-hotel-gauss-lam0p3-d0p3-seed0, dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[done] dwS-hotel-gauss-lam0p1-d0p2-seed0
+[start] dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0
+[done] dwS-hotel-gauss-lam0p3-d0p3-seed0
+[start] dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[done] dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=2 active=dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[start] dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[done] dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0
+[done] dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0
+[start] dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[start] dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[done] dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[start] dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[done] dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[done] dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=1 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[start] dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[start] dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=2 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-hinge-lam0p3-d0p2-seed0
+[done] dwS-univ-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=2 active=dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-univ-hinge-lam0p1-d0p2-seed0
+[done] dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-univ-hinge-lam0p3-d0p3-seed0
+[start] dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-hinge-lam0p1-d0p2-seed0, dwS-univ-hinge-lam0p3-d0p3-seed0, dwS-univ-exp-lam0p3-d0p2-seed0
+[done] dwS-univ-hinge-lam0p1-d0p2-seed0
+[start] dwS-univ-exp-lam0p1-d0p2-seed0
+[done] dwS-univ-exp-lam0p3-d0p2-seed0
+[start] dwS-univ-exp-lam0p3-d0p3-seed0
+[done] dwS-univ-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=2 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0
+[start] dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-exp-lam0p1-d0p2-seed0, dwS-univ-exp-lam0p3-d0p3-seed0, dwS-univ-inv-lam0p3-d0p2-seed0
+[done] dwS-univ-exp-lam0p1-d0p2-seed0
+[start] dwS-univ-inv-lam0p1-d0p2-seed0
+[done] dwS-univ-exp-lam0p3-d0p3-seed0
+[heartbeat] running=2 active=dwS-univ-inv-lam0p3-d0p2-seed0, dwS-univ-inv-lam0p1-d0p2-seed0
+[start] dwS-univ-inv-lam0p3-d0p3-seed0
+[done] dwS-univ-inv-lam0p3-d0p2-seed0
+[start] dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p1-d0p2-seed0, dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0
+[done] dwS-univ-inv-lam0p1-d0p2-seed0
+[start] dwS-univ-gauss-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-inv-lam0p3-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p3-seed0, dwS-univ-gauss-lam0p1-d0p2-seed0
+[done] dwS-univ-inv-lam0p3-d0p3-seed0
+[start] dwS-univ-gauss-lam0p3-d0p3-seed0
+[done] dwS-univ-gauss-lam0p1-d0p3-seed0
+[start] dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-gauss-lam0p1-d0p2-seed0, dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[done] dwS-univ-gauss-lam0p1-d0p2-seed0
+[heartbeat] running=2 active=dwS-univ-gauss-lam0p3-d0p3-seed0, dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[start] dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0
+[done] dwS-univ-gauss-lam0p3-d0p3-seed0
+[start] dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0
+[done] dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0
+[start] dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[done] dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=2 active=dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[start] dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[done] dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0
+[start] dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[done] dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[start] dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[done] dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[start] dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=2 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[start] dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=2 active=dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=2 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-hinge-lam0p3-d0p2-seed0
+[done] dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-zara1-hinge-lam0p1-d0p2-seed0
+[done] dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=2 active=dwS-zara1-hinge-lam0p3-d0p2-seed0, dwS-zara1-hinge-lam0p1-d0p2-seed0
+[start] dwS-zara1-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p3-d0p2-seed0, dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p3-d0p2-seed0, dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p3-d0p2-seed0, dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0
+[done] dwS-zara1-hinge-lam0p3-d0p2-seed0
+[start] dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p1-d0p2-seed0, dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0
+[done] dwS-zara1-hinge-lam0p1-d0p2-seed0
+[start] dwS-zara1-exp-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-hinge-lam0p3-d0p3-seed0, dwS-zara1-exp-lam0p3-d0p2-seed0, dwS-zara1-exp-lam0p1-d0p2-seed0
+[done] dwS-zara1-hinge-lam0p3-d0p3-seed0
+[start] dwS-zara1-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p3-d0p2-seed0, dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p3-d0p2-seed0, dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p3-d0p2-seed0, dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0
+[done] dwS-zara1-exp-lam0p3-d0p2-seed0
+[start] dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-exp-lam0p1-d0p2-seed0, dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[done] dwS-zara1-exp-lam0p1-d0p2-seed0
+[heartbeat] running=2 active=dwS-zara1-exp-lam0p3-d0p3-seed0, dwS-zara1-inv-lam0p3-d0p2-seed0
+[start] dwS-zara1-inv-lam0p1-d0p2-seed0
+[done] dwS-zara1-exp-lam0p3-d0p3-seed0
+[heartbeat] running=2 active=dwS-zara1-inv-lam0p3-d0p2-seed0, dwS-zara1-inv-lam0p1-d0p2-seed0
+[start] dwS-zara1-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p3-d0p2-seed0, dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p3-d0p2-seed0, dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0
+[done] dwS-zara1-inv-lam0p3-d0p2-seed0
+[start] dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p1-d0p2-seed0, dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0
+[done] dwS-zara1-inv-lam0p1-d0p2-seed0
+[start] dwS-zara1-gauss-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-inv-lam0p3-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p2-seed0
+[done] dwS-zara1-inv-lam0p3-d0p3-seed0
+[start] dwS-zara1-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p3-seed0, dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0
+[done] dwS-zara1-gauss-lam0p1-d0p3-seed0
+[start] dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p1-d0p2-seed0, dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[done] dwS-zara1-gauss-lam0p1-d0p2-seed0
+[start] dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-gauss-lam0p3-d0p3-seed0, dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0
+[done] dwS-zara1-gauss-lam0p3-d0p3-seed0
+[start] dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0
+[done] dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0
+[start] dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[done] dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0
+[start] dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[done] dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0
+[start] dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[done] dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=2 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[start] dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[done] dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=2 active=dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[start] dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=2 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=2 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[start] dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=2 active=dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0
+[done] dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-zara2-hinge-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0, dwS-zara2-hinge-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-hinge-lam0p3-d0p2-seed0, dwS-zara2-hinge-lam0p1-d0p2-seed0
+[done] dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-zara2-hinge-lam0p3-d0p2-seed0
+[heartbeat] running=1 active=dwS-zara2-hinge-lam0p1-d0p2-seed0
+[start] dwS-zara2-hinge-lam0p3-d0p3-seed0
+[start] dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p1-d0p2-seed0, dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[done] dwS-zara2-hinge-lam0p1-d0p2-seed0
+[heartbeat] running=2 active=dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0
+[start] dwS-zara2-exp-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0, dwS-zara2-exp-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0, dwS-zara2-exp-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-hinge-lam0p3-d0p3-seed0, dwS-zara2-exp-lam0p3-d0p2-seed0, dwS-zara2-exp-lam0p1-d0p2-seed0
+[done] dwS-zara2-hinge-lam0p3-d0p3-seed0
+[done] dwS-zara2-exp-lam0p3-d0p2-seed0
+[start] dwS-zara2-exp-lam0p3-d0p3-seed0
+[start] dwS-zara2-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p1-d0p2-seed0, dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p1-d0p2-seed0, dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p1-d0p2-seed0, dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p1-d0p2-seed0, dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p1-d0p2-seed0, dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p1-d0p2-seed0, dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p1-d0p2-seed0, dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p1-d0p2-seed0, dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p1-d0p2-seed0, dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[done] dwS-zara2-exp-lam0p1-d0p2-seed0
+[heartbeat] running=2 active=dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0
+[start] dwS-zara2-inv-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0, dwS-zara2-inv-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0, dwS-zara2-inv-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0, dwS-zara2-inv-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-exp-lam0p3-d0p3-seed0, dwS-zara2-inv-lam0p3-d0p2-seed0, dwS-zara2-inv-lam0p1-d0p2-seed0
+[done] dwS-zara2-exp-lam0p3-d0p3-seed0
+[done] dwS-zara2-inv-lam0p3-d0p2-seed0
+[start] dwS-zara2-inv-lam0p3-d0p3-seed0
+[start] dwS-zara2-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p1-d0p2-seed0, dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p1-d0p2-seed0, dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p1-d0p2-seed0, dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p1-d0p2-seed0, dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p1-d0p2-seed0, dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p1-d0p2-seed0, dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p1-d0p2-seed0, dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p1-d0p2-seed0, dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0
+[done] dwS-zara2-inv-lam0p1-d0p2-seed0
+[start] dwS-zara2-gauss-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p2-seed0
+[heartbeat] running=3 active=dwS-zara2-inv-lam0p3-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p3-seed0, dwS-zara2-gauss-lam0p1-d0p2-seed0
+[done] dwS-zara2-inv-lam0p3-d0p3-seed0
+[done] dwS-zara2-gauss-lam0p1-d0p3-seed0
+[start] dwS-zara2-gauss-lam0p3-d0p3-seed0
+[start] dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p1-d0p2-seed0, dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p1-d0p2-seed0, dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p1-d0p2-seed0, dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p1-d0p2-seed0, dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p1-d0p2-seed0, dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p1-d0p2-seed0, dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p1-d0p2-seed0, dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0
+[done] dwS-zara2-gauss-lam0p1-d0p2-seed0
+[start] dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-gauss-lam0p3-d0p3-seed0, dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0
+[done] dwS-zara2-gauss-lam0p3-d0p3-seed0
+[start] dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0
+[done] dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0
+[start] dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0, dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[done] dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0
+[start] dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0, dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[done] dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0
+[start] dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[done] dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0
+[heartbeat] running=2 active=dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[start] dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0, dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[done] dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0
+[start] dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0
+[start] dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[done] dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0
+[start] dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=2 active=dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=3 active=dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0, dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0
+[heartbeat] running=2 active=dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[start] dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=2 active=dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=2 active=dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=2 active=dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=2 active=dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0, dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=1 active=dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=1 active=dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=1 active=dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=1 active=dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=1 active=dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[heartbeat] running=1 active=dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[done] dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0
+[runner] training complete
+[datasetwise] short validation K=20
+[eval] checkpoint\dwS-eth-hinge-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-hinge-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-hinge-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-exp-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-exp-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-exp-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-inv-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-inv-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-inv-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-gauss-lam0p1-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-gauss-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-gauss-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-ecp-lam0p1-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-ecp-lam0p03-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-ecp-lam0p1-d0p3-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-analytic-lam0p03-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-analytic-lam0p1-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-analytic-lam0p03-d0p3-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-hinge-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-hinge-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-hinge-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-exp-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-exp-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-exp-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-inv-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-inv-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-inv-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-gauss-lam0p1-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-gauss-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-gauss-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-ecp-lam0p1-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-ecp-lam0p03-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-ecp-lam0p1-d0p3-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-analytic-lam0p03-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-analytic-lam0p1-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-analytic-lam0p03-d0p3-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-hotel-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-hinge-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-hinge-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-hinge-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-exp-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-exp-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-exp-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-inv-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-inv-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-inv-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-gauss-lam0p1-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-gauss-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-gauss-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-ecp-lam0p1-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-ecp-lam0p03-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-ecp-lam0p1-d0p3-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-analytic-lam0p03-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-analytic-lam0p1-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-analytic-lam0p03-d0p3-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-hinge-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-hinge-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-hinge-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-exp-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-exp-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-exp-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-inv-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-inv-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-inv-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-gauss-lam0p1-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-gauss-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-gauss-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-ecp-lam0p1-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-ecp-lam0p03-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-ecp-lam0p1-d0p3-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-analytic-lam0p03-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-analytic-lam0p1-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-analytic-lam0p03-d0p3-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara1-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-hinge-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-hinge-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-hinge-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-exp-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-exp-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-exp-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-inv-lam0p3-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-inv-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-inv-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-gauss-lam0p1-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-gauss-lam0p1-d0p2-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-gauss-lam0p3-d0p3-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-ecp-lam0p1-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-ecp-lam0p03-d0p2-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-ecp-lam0p1-d0p3-ecp_k10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-analytic-lam0p1-d0p2-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-analytic-lam0p03-d0p3-analytic_beta10-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-social_mask-lam0p1-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[eval] checkpoint\dwS-zara2-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 split=val K=20
+Processing Data .....
+[datasetwise] select short winners
+[datasetwise] short_elapsed_hours=11.07; full_confirm_limit=12

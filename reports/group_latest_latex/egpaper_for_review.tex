@@ -1,0 +1,900 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+
+\usepackage{cvpr}
+\usepackage{times}
+\usepackage{epsfig}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{subcaption}
+\usepackage{caption}
+
+
+% Include other packages here, before hyperref.
+
+% If you comment hyperref and then uncomment it, you should delete
+% egpaper.aux before re-running latex. (Or just hit 'q' on the first latex
+% run, let it finish, and you should be clear).
+\usepackage[pagebackref=true,breaklinks=true,letterpaper=true,colorlinks,bookmarks=false]{hyperref}
+
+\cvprfinalcopy % *** Uncomment this line for the final submission
+
+\def\cvprPaperID{****} % *** Enter the CVPR Paper ID here
+\def\httilde{\mbox{\tt\raisebox{-.5ex}{\symbol{126}}}}
+
+\ifcvprfinal\pagestyle{empty}\fi
+\begin{document}
+
+
+\title{Socially Aware Collision-Free Trajectory Prediction Using Graph Neural Networks}
+
+
+\author{
+Youcheng Li \quad Sheng Zhang \quad Jiaying Lin \\
+Georgia Institute of Technology \\
+{\tt\small yli3873@gatech.edu, szhang408@gatech.edu, jlin794@gatech.edu}
+}
+
+\maketitle
+\thispagestyle{empty} 
+
+\begin{abstract}
+
+Pedestrian trajectory prediction models such as Social-STGCNN are trained with Negative Log-Likelihood objectives that optimize per-agent accuracy while remaining blind to inter-agent collisions --- a critical flaw for safety-sensitive applications like autonomous driving and social robotics. We augment Social-STGCNN with eight collision-aware auxiliary loss functions spanning distance-based barriers (Hinge, Exponential, Inverse, Gaussian) and probabilistic formulations (ECP, Analytic, TTC, Social Mask), and evaluate them on the ETH/UCY benchmark. A baseline study across three architectures (LSTM, GAT, STGCNN) confirms that collision blindness is a property of the NLL objective rather than model architecture. Our best-performing loss, ECP, achieves an 8.41\% collision-rate reduction while preserving ADE/FDE at 0.999$\times$ baseline. A collision-focused training protocol further achieves 11.6\% reduction at near-zero accuracy cost. These results demonstrate that trajectory accuracy and collision safety are not mutually exclusive, but that loss design and training protocol jointly determine the achievable tradeoff.
+ 
+
+\end{abstract}
+
+%%%%%%%%% BODY TEXT
+\section{Introduction}
+
+When people walk in crowded spaces, they naturally avoid bumping into each other. Teaching a computer to predict where people will walk --- and to respect this basic physical constraint --- is the goal of this work. Pedestrian trajectory forecasting requires modeling social interactions under physical constraints. In real-world crowds, pedestrians naturally anticipate and avoid each other, navigating shared spaces without collision. For downstream applications such as autonomous driving and social robotics \cite{kothari2020survey}, predicted trajectories are not merely geometric estimates but safety-critical signals that directly influence planning decisions such as braking and avoidance. Therefore, trajectory predictions must be both accurate and physically plausible.
+
+If predictions violate basic physical constraints---such as allowing pedestrians to overlap---this can lead to erroneous downstream behaviors, including unnecessary emergency braking or unsafe avoidance maneuvers. Even a modest reduction in predicted collisions (e.g., our 8.41\% improvement) can translate into fewer false-positive safety responses, improving both system reliability and user comfort in real-world deployments.
+
+
+
+However, current state-of-the-art models, including Social-STGCNN \cite{socialstgcnn}, Social-BiGAT \cite{socialbigat}, and Social-GAN \cite{gupta2018socialgan}, are evaluated primarily using Average Displacement Error (ADE) and Final Displacement Error (FDE). These metrics measure geometric closeness to ground truth but are entirely blind to inter-agent collisions. While Social-GAN \cite{gupta2018socialgan} qualitatively discusses collision avoidance, it does not provide quantitative evaluation, and other models do not address this issue at all. As a result, models may achieve strong displacement accuracy while producing physically invalid predictions in which pedestrians overlap.
+
+This limitation is closely tied to the widespread use of the Negative Log-Likelihood (NLL) objective over Gaussian outputs. NLL optimizes per-agent trajectory likelihood but does not encode any explicit penalty for collisions. Since real-world datasets contain extremely few close-contact events (e.g., less than 0.01\% of pedestrian pairs in Zara2\cite{lerner2007crowds} fall below 0.2m), the resulting training signal for collision avoidance is effectively negligible. Consequently, even high-performing models can exhibit high collision rates under stochastic sampling in dense scenes.
+
+In this work, we address this gap by investigating whether explicit collision-aware training objectives can improve physical plausibility without sacrificing trajectory accuracy. Rather than proposing a new architecture, we build on Social-STGCNN\cite{socialstgcnn}, retaining its graph construction, ST-GCNN encoder and TXP-CNN decoder unchanged, and focus exclusively on the training loss. This controlled setup isolates the effect of collision-aware objectives from architectural differences, allowing us to determine whether collision blindness stems from how models are trained rather than how they are built.
+
+
+We design eight collision-aware auxiliary loss functions that augment
+the standard NLL objective, grouped into two families based on their underlying
+formulation.
+%
+The first family comprises \textbf{distance-based barrier losses} that penalize
+predicted paths according to pairwise proximity: the \textit{hinge} loss applies a
+squared penalty when two pedestrians fall within a safety margin; and the
+\textit{exponential} (exp), \textit{inverse-distance} (inv), and \textit{Gaussian}
+(gauss) losses provide smooth, always-active repulsion potentials with varying decay
+profiles.
+%
+The second family comprises \textbf{probabilistic and physics-motivated losses} that
+reason beyond the predicted mean: the \textit{Expected Collision Probability} (ECP)
+loss draws Monte Carlo samples from the full bivariate Gaussian output to estimate
+collision likelihood directly; an \textit{analytic} variant approximates this in
+closed form via the noncentral chi-squared distribution; the
+\textit{Time-to-Collision} (TTC) loss penalizes physically converging pairs projected
+to collide within a threshold time window; and the \textit{social mask} loss
+re-weights any base objective to downweight penalties for pairs whose ground-truth
+trajectories indicate intentional proximity, such as social groups walking together.
+ 
+We then evaluate all eight objectives on the ETH/UCY benchmark \cite{pellegrini2009youll, lerner2007crowds} under a controlled experimental setup, holding the Social-STGCNN architecture fixed and varying only the training objective. Our results reveal two key findings. First, ECP achieves the
+strongest collision-rate reduction of 8.41\% while maintaining an ADE/FDE ratio of 0.999 relative to the unmodified baseline, demonstrating that meaningful safety gains are achievable at near-zero accuracy cost. Second, and perhaps more importantly, not
+all intuitive designs succeed: TTC improves ADE but \emph{degrades} collision metrics, exposing a counterintuitive misalignment between trajectory accuracy and
+physical safety. The inverse-distance loss
+consistently degrades both ADE and collision rate relative to baseline. Together, these failure modes confirm that loss
+\emph{design} and hyperparameter \emph{selection}, not merely loss
+\emph{presence}, critically determine whether safety gains are achievable
+without sacrificing trajectory accuracy.
+
+
+\section{Related Work}
+
+\textbf{Classical Trajectory Prediction:} Early methods such as the Social Force Model~\cite{helbing1995social} formulate pedestrians as particles with hand-crafted attraction and repulsion forces. These approaches are inherently collision-averse but rely on manually tuned parameters and generalize poorly across diverse crowd patterns. As a result, they are limited in modeling complex, data-driven social behaviors.
+
+\textbf{Recurrent and Generative Models:} Social LSTM~\cite{alahi2016sociallstm} introduces learned social pooling within recurrent networks, while Social GAN~\cite{gupta2018socialgan} extends this idea with adversarial training \cite{goodfellow2014gan} for multimodal trajectory prediction. Despite improved expressiveness, both approaches rely on fixed neighborhood aggregation schemes that do not explicitly model pairwise interaction strength or geometric structure.
+
+\textbf{Graph Neural Network Approaches:} Graph-based methods provide a more structured formulation of multi-agent interaction. Social-STGCNN~\cite{socialstgcnn} models pedestrians as nodes in a spatio-temporal graph with distance-based edge weights, while temporal convolution captures motion dynamics. Social-BiGAT~\cite{socialbigat}further incorporates attention mechanisms to learn adaptive interaction strengths. Although these methods achieve strong ADE/FDE performance, they optimize purely for trajectory accuracy and do not explicitly enforce collision constraints during training.
+
+\textbf{Collision Avoidance in Trajectory Prediction:} Prior attempts to reduce collisions typically apply Social Force-inspired repulsion as a post-processing step, decoupled from learning, which often harms trajectory realism. More recent approaches introduce collision-aware losses, but generally apply uniform penalties to all agent pairs, ignoring semantic distinctions such as co-moving groups. These limitations motivate the need for more structured supervision that better reflects heterogeneous interaction patterns in crowd behavior.
+
+
+
+\section{Method}
+
+\subsection{Problem Formulation}
+
+We follow the standard ETH/UCY trajectory forecasting setup with 8 observed steps and 12 future prediction steps for each pedestrian.
+
+
+\subsection{Dataset}
+We evaluate on the ETH/UCY benchmark, a standard collection for pedestrian trajectory prediction comprising five real-world scenes: ETH, HOTEL, UNIV, ZARA1, and ZARA2~\cite{pellegrini2009youll, lerner2007crowds}. The dataset was collected via overhead cameras in public urban environments by prior academic works, with the goal of modeling pedestrian motion and social interactions. It contains 2D world-coordinate trajectories of pedestrians annotated at 2.5 Hz, where pixel coordinates are transformed into real-world coordinates via homography and subsequently normalized for model training. The data primarily captures European city environments, with UNIV dominated by student populations, which may introduce behavioral biases compared to other regions. The dataset is publicly available for research use under academic licenses and is not intended for unrestricted commercial deployment.
+
+Following the data documentation framework of Gebru et al.~\cite{gebru2018datasheets}. Each sequence uses 8 observed timesteps (3.2 seconds) to predict 12 future timesteps (4.8 seconds).
+
+The dataset presents several challenges relevant to our work. Crowd density varies significantly across scenes: HOTEL and ZARA1 are relatively sparse, while UNIV contains densely packed pedestrians frequently moving in social groups. This density variation directly affects collision rate baselines --- in UNIV, even ground-truth trajectories exhibit high pairwise proximity due to group co-movement, making raw collision rate a less reliable metric than in sparser scenes. The dataset contains extremely few genuine collision events (fewer than 0.01\% of pedestrian pairs in ZARA2 fall below 0.2m separation), creating a severe class imbalance that motivates our collision-focused training protocol.
+
+\subsection{Collision Outcomes of the Base Models}
+
+We evaluate three baseline trajectory prediction models, namely Social LSTM \cite{alahi2016sociallstm}, GAT \cite{velickovic2018gat}, and Social-STGCNN \cite{socialstgcnn}, under the same training setting and report their performance in terms of prediction error (ADE, FDE) and collision risk. In addition to standard metrics, we introduce a collision-aware evaluation metric, $\text{ColRate}_{avg}$.
+
+We define $\text{ColRate}_{avg}$ as the fraction of sampled trajectories in which any pair of pedestrians comes within a collision distance $d_{col}=0.2\,\text{m}$ at any prediction timestep:
+
+
+
+\begin{equation}
+\text{ColRate}_{avg}
+= \frac{1}{N} \sum_{i=1}^{N}
+\frac{1}{K} \sum_{k=1}^{K}
+\mathbf{1}\left[
+\min_{t,\, j \neq l}
+\left\| \mathbf{p}^{t,k}_{j,i} - \mathbf{p}^{t,k}_{l,i} \right\|
+< d_{col}
+\right]
+\end{equation}
+
+where $d_{col}=0.2\,\text{m}$, $N$ is the number of test scenes, and $K=20$ is the number of Monte Carlo samples per scene.
+
+This metric reflects how often the model generates physically implausible or potentially colliding future trajectories.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{|l|c|c|c|}
+\hline
+Dataset  & LSTM & GAT & STGCNN  \\
+\hline\hline
+ETH    & 0.72/1.23 & 0.79/1.32 & 0.64/1.12  \\
+HOTEL  & 0.86/1.58 & 0.46/0.89 & 0.47/0.83  \\
+UNIV   & 0.49/0.84 & 0.43/0.79 & 0.47/0.86  \\
+ZARA1  & 0.37/0.57 & 0.31/0.52 & 0.35/0.56  \\
+ZARA2  & 0.32/0.44 & 0.28/0.45 & 0.30/0.50  \\
+\hline
+\end{tabular}
+\vspace{2mm}
+\caption{ADE / FDE metrics for baseline models (LSTM, GAT, STGCNN) across ETH/UCY datasets.}
+\label{tab:ade_fde_baselines}
+\end{table}
+
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Model  & ETH & HOTEL & UNIV & ZARA1 & ZARA2  \\
+\hline\hline
+LSTM    & 0.09 & 0.16 & 0.91 & 0.18 & 0.53 \\
+GAT     & 0.08 & 0.14 & 0.87 & 0.13 & 0.43 \\
+STGCNN  & 0.06 & 0.13 & 0.86 & 0.14 & 0.43 \\
+\hline
+\end{tabular}
+
+\vspace{2mm}
+
+\caption{Collision rate ($\text{ColRate}_{avg}$) comparison across baseline models. $d_{col} = 0.2$m, and $K=20$ trajectories are sampled per scene. Lower values indicate safer trajectory predictions.}
+\label{tab:colrate_baselines}
+\end{table}
+
+
+
+\subsection{Base Model: Social-STGCNN}
+
+We build on the official implementation of Social-STGCNN~\cite{socialstgcnn, socialstgcnn_code}. Our modifications are limited to the training loop: we add the auxiliary collision loss computation after the NLL term, and implement batch filtering for Protocol C. The architecture, graph construction, and evaluation code are unchanged.
+
+
+\subsection{Collision-Aware Loss Functions}
+
+A key challenge in learning collision-aware objectives is the extreme rarity of collision events ($<0.01\%$ of close pairs), resulting in a highly imbalanced supervision signal. In datasets such as ETH/UCY ``univ'' \cite{pellegrini2009youll, lerner2007crowds}, pedestrians often move in social groups, leading to frequent close proximity that does not necessarily correspond to true collision risk. Since our model does not explicitly capture group-level social structure, such interactions may be incorrectly treated as potential collisions. While modeling group behavior is an important direction, it is beyond the scope of this work. Instead, we focus on learning collision-aware pairwise interactions.
+
+The standard Negative Log-Likelihood (NLL) objective optimizes each agent trajectory independently and does not explicitly model inter-agent physical feasibility. As a result, it provides no direct mechanism to discourage predicted trajectory overlap.
+
+To address this limitation, we introduce a collision-aware regularization term:
+\begin{equation}
+    \mathcal{L}_{total} = \mathcal{L}_{NLL} + \lambda_{col} \cdot \mathcal{L}_{col},
+\end{equation}
+where $\lambda_{col} > 0$ controls the trade-off between trajectory accuracy and physical plausibility.
+
+We design eight collision-aware objectives spanning three complementary perspectives: geometric constraints, probabilistic modeling, and temporal-semantic reasoning.
+
+We denote $d_{ij}^t = \|\hat{p}_i^t - \hat{p}_j^t\|_2$ as the Euclidean distance between agents $i$ and $j$ at time $t$, and $r_c$ as the collision threshold defining unsafe proximity.
+
+% ---------------------------------------------
+\subsubsection{Family I: Geometric Barrier Functions}
+
+This family enforces explicit spatial separation by directly penalizing proximity in Euclidean space.
+
+A representative formulation is the hinge collision loss:
+\begin{equation}
+    \mathcal{L}_{hinge}
+    = \frac{1}{|\mathcal{P}|}\sum_{i \neq j}\sum_{t}
+      \max(0, r_c - d_{ij}^t)^2.
+\end{equation}
+
+This loss activates only when agents violate the safety margin, producing strong gradients near collision boundaries. Other variants in this family (exponential, inverse-distance, Gaussian potentials) differ only in their decay behavior and smoothness, and are detailed in Appendix A.1.
+
+% ---------------------------------------------
+\subsubsection{Family II: Probabilistic Collision Modeling}
+
+To account for uncertainty in multimodal motion prediction, we define losses over the full predictive distribution rather than only the mean trajectory.
+
+A representative formulation is the Expected Collision Probability (ECP):
+\begin{equation}
+    \mathcal{L}_{ecp}
+    = \frac{1}{K|\mathcal{P}|}\sum_{k=1}^{K}\sum_{i \neq j}\sum_{t}
+      \sigma\big(\beta (r_c - d_{ij,k}^t)\big),
+\end{equation}
+where $d_{ij,k}^t$ is computed from sampled trajectories and $K$ denotes Monte Carlo samples.
+
+This formulation explicitly penalizes collision risk under predictive uncertainty. A deterministic analytic approximation is provided in Appendix A.2.
+
+% ---------------------------------------------
+\subsubsection{Family III: Temporal and Semantic Modeling}
+
+Geometric proximity alone cannot distinguish unsafe interaction from natural co-movement. We therefore incorporate temporal and semantic structure.
+
+The Social Mask loss down-weights penalties for pedestrians that belong to the same group:
+\begin{equation}
+    \mathcal{L}_{mask}
+    = \frac{1}{|\mathcal{P}|}\sum_{i \neq j}\sum_{t}
+      m_{ij}^t \cdot \ell_{ij}^t,
+\end{equation}
+where $\ell_{ij}^t$ is a base collision loss (e.g., hinge), and $m_{ij}^t$ is a binary weight derived from ground-truth proximity structure.
+
+\subsection{Training Protocols}
+
+We evaluate three training strategies:
+
+\textbf{(A)} Training from scratch with the combined loss
+
+\textbf{(B)} Fine-tuning from a pretrained STGCNN baseline
+
+\textbf{(C)} Collision-focused training with batch filtering to increase collision density
+
+Our initial approach (Protocol A) optimizes the combined loss from scratch. However, due to the extreme sparsity of collision events, the collision term is dominated by the NLL objective, resulting in negligible impact on predicted interactions. Fine-tuning from a pretrained baseline (Protocol B) does not alleviate this issue, indicating that the imbalance persists regardless of initialization. Motivated by this observation, we introduce Protocol C, which increases collision density via batch filtering, enabling the collision loss to produce consistent improvements. Detailed experimental settings are described in Section 4.3.
+
+
+\subsection{Hyperparameter Settings}
+
+All models are trained using the Adam optimizer with a learning rate of 0.01 in PyTorch~\cite{paszke2019pytorch}. We use 8 observation steps and 12 prediction steps, consistent with the ETH/UCY benchmark protocol.
+
+For collision-aware training, we define the overall objective as:
+\[
+L = L_{\text{NLL}} + \lambda L_{\text{collision}}.
+\]
+
+We sweep $\lambda \in \{1,2,5,10,20\}$ and find that $\lambda = 5$ consistently achieves the best trade-off between collision reduction and trajectory stability across all training protocols. Smaller values yield limited collision improvement, while larger values lead to optimization instability and degraded trajectory quality.
+
+All main results are reported using $\lambda = 5$, as it lies in the stable Pareto regime across datasets and model variants. We evaluate trajectories using $K = 20$ Monte Carlo samples following standard Social-STGCNN practice.
+
+
+
+
+\section{Experiments and Results}
+\subsection{Evaluation Metrics}
+
+At inference time, we sample $K=20$ trajectories from the predicted bivariate Gaussian distribution to account for multimodal futures. Evaluation is performed in a stochastic setting, where metrics are computed over sampled trajectories.
+
+We primarily evaluate physical plausibility using \textbf{Collision Rate (CR)}, defined as the fraction of sampled trajectories in which at least one pair of agents violates a minimum distance threshold $r_c = 0.2$m. Lower CR indicates safer and more physically plausible predictions.
+
+We additionally report trajectory accuracy using standard metrics (ADE/FDE), while auxiliary collision severity measures, including Mean Penetration and MinDist-p10, are provided in the supplementary material for completeness but are not used for main comparisons.
+
+\subsection{Baseline Model Comparison}
+
+Before evaluating collision losses, we first ask whether collision-blindness is an architecture-specific problem or a universal property of NLL-trained models. We train three architectures under identical NLL objectives: Social-STGCNN \cite{socialstgcnn} (250 epochs), LSTM with social pooling \cite{alahi2016sociallstm} (100 epochs), and GAT \cite{velickovic2018gat} (100 epochs).
+This controlled comparison isolates whether collision behavior is determined by architecture design or by the training objective itself.
+
+
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{|l|l|c|c|}
+\hline
+Dataset & Model & ADE & CR \\
+\hline\hline
+zara2 & STGCNN & 0.305 & 0.429 \\
+zara2 & LSTM   & 0.321 & 0.530 \\
+zara2 & GAT    & 0.283 & 0.435 \\
+\hline
+univ  & STGCNN & 0.474 & 0.862 \\
+univ  & LSTM   & 0.493 & 0.905 \\
+univ  & GAT    & 0.431 & 0.868 \\
+\hline
+\end{tabular}
+\end{center}
+\caption{Baseline collision rates across architectures on key datasets. All models trained with NLL only.}
+\end{table}
+
+The key finding is striking: despite meaningful differences in trajectory accuracy, collision rates are nearly identical across all three architectures. GAT achieves the best ADE on four of five datasets, yet its CR on zara2 ($0.435$) is essentially the same as STGCNN ($0.429$). This confirms that collision blindness is a property of the NLL objective, not the architecture---an explicit collision penalty in the loss is required.
+
+UNIV is structurally intractable for all models ($\text{CR} > 0.86$): the scene is so dense that geometrically non-overlapping predictions simply do not fit the available space. As noted in Section 3.5, UNIV's high CR reflects group co-movement rather than true collisions, and should be interpreted with caution. We include excess CR for completeness, but focus our analysis on scenes such as ZARA2 where interactions better reflect collision avoidance rather than group coherence.
+
+
+\subsection{Training Protocols (A / B / C)}
+
+We evaluate three training strategies on the ZARA2 dataset, representing a moderately dense scene. 
+
+\textbf{Protocol A (From Scratch):} The model is trained from random initialization using the combined loss $\mathcal{L}_{total}$. This setting consistently underperforms across loss variants, as collision signals are overwhelmed by the dominant NLL objective due to extreme class imbalance (only $0.008\%$ of training pairs violate $d < 0.2\text{m}$). Even the best configuration (Hinge loss) yields only marginal collision improvement ($-1.5\%$) with degraded ADE.
+
+\textbf{Protocol B (Fine-tuning):} We initialize from a pretrained Social-STGCNN baseline and fine-tune using $\mathcal{L}_{total}$. This does not yield meaningful improvements over either Protocol A or the baseline, indicating that initialization alone cannot mitigate collision sparsity. Minor gains in isolated configurations are not consistent across metrics or loss functions.
+
+The failure of both Protocol A and B can be attributed to extreme collision sparsity, where the collision loss remains near-zero for most training samples and is dominated by the NLL objective. Training curves illustrating this effect are provided in Appendix C.
+
+\textbf{Protocol C (Collision-focused training):} We introduce batch filtering to ensure each mini-batch contains at least one near-collision interaction (batch size 16, 50 epochs). This reduces gradient dilution and improves learning signal density. The best configuration (ECP, $d_{min}=0.5\text{m}$, $\lambda=1$) achieves an $11.6\%$ reduction in collision rate (0.432 $\rightarrow$ 0.382) while maintaining ADE comparable to the baseline.
+
+\textbf{Failure Mode (Trajectory Collapse).}
+Under large collision weights (e.g., $\lambda=10$) and expanded interaction radius ($d=2\,\text{m}$), Gaussian loss leads to degenerate behavior (ADE = 2.13, CR = 0.138), where agents collapse into near-stationary trajectories. This highlights that collision minimization alone is insufficient and must be balanced with trajectory fidelity (ADE/FDE).
+
+\subsection{Loss Comparison}
+
+We evaluate eight collision-aware objectives, which are categorized into distance-based barrier losses (Hinge, Exponential, Inverse, Gaussian), probabilistic formulations (ECP, Analytic), and temporal or semantic variants (TTC, Social Mask).
+
+\begin{figure}[!h]
+\centering
+\includegraphics[width=0.95\linewidth]{fig_loss.png}
+\caption{Collision-rate reduction (\%) of eight collision-aware loss functions across ETH/UCY datasets \cite{pellegrini2009youll, lerner2007crowds} relative to the STGCNN baseline. Positive values indicate improvement}
+\label{fig_loss}
+\end{figure}
+
+Our evaluation on the ETH/UCY benchmark reveals that ECP achieves the strongest collision-rate reduction ($8.41\%$ under Protocol C on ZARA2 with $d_{min}=0.5$ and $\lambda=1$), while preserving baseline ADE/FDE (ratio of $0.999$). Meanwhile, the Hinge loss achieves the best penetration reduction ($8.09\%$), with Analytic and Gaussian losses forming a high-performing second tier.
+
+Across the five ETH/UCY scenes, collision-rate improvements vary substantially. Gains are most consistent in moderately dense environments such as ZARA2 and HOTEL, while UNIV exhibits persistently high collision rates across all loss functions due to dense group interactions and co-movement. This indicates that collision-aware objectives improve pairwise avoidance in typical settings, but are insufficient to fully capture crowd-level dynamics.
+
+We do not observe clear signs of overfitting: validation NLL curves (Appendix C) remain stable across all protocols under $\lambda=5$, suggesting that performance differences arise from objective design rather than training instability.
+
+
+\section{Qualitative Results}
+
+As shown in Fig.~\ref{fig:trajectory_visualization}, in the T-intersection crossing and lane-merge (20$^\circ$ convergence) scenarios, our model shows a clear reduction in collisions. However, in head-on interaction scenarios, collisions still occasionally occur. We also observe some less natural motion patterns under certain cases, indicating a tradeoff between collision avoidance and trajectory smoothness. We provide a detailed analysis of these limitations in the following subsection.
+
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=1.0\linewidth]{Trajectory_visualization.png}
+    \caption{Qualitative comparison of trajectory prediction results between the baseline model and the collision-aware model. The visualization shows observed trajectories and predicted future pedestrian paths, highlighting improved collision avoidance in the proposed method.}
+    \label{fig:trajectory_visualization}
+\end{figure}
+
+\subsection{Failure Cases and Limitations}
+
+We further analyze failure cases of the proposed collision-aware model. As shown in Fig.~\ref{fig:failure_cases}, three primary failure modes can be identified.
+
+\textbf{Head-on interaction failure:} Head-on motion encounters remain largely unsolved. Unlike T-intersection or lane-merge scenarios, direct opposing-direction interactions are underrepresented in the ETH/UCY training data\cite{pellegrini2009youll, lerner2007crowds}, resulting in insufficient supervisory signal for effective collision avoidance in these cases.
+
+\textbf{Degenerate motion under strong collision penalties:} In some cases, the model produces degenerate motion patterns, including abrupt stops or near-zero velocity segments. This behavior becomes more pronounced under higher collision loss weights, where the model may minimize collision risk by suppressing motion magnitude. This reflects a local optimization issue, partially mitigated but not fully resolved by the NLL anchor loss.
+
+\textbf{Structural limitations in dense scenes (e.g., UNIV):} In highly dense environments, pairwise collision penalties become insufficient. When many agents simultaneously violate collision constraints, gradient directions become inconsistent, preventing a coherent repulsive structure from emerging. This indicates that pairwise interaction modeling alone may not adequately capture crowd-level dynamics in dense scenarios. 
+
+\begin{figure}[htbp]
+    \centering
+    \begin{subfigure}[t]{0.48\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{a.png}
+        \caption{Abrupt stopping}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.48\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{b.png}
+        \caption{Backward movement}
+    \end{subfigure}
+    \caption{Failure cases of the proposed model. The model may exhibit (a) abrupt stopping or (b) backward movement in challenging head-on interaction scenarios.}
+    \label{fig:failure_cases}
+\end{figure}
+
+\section{Conclusion}
+
+We investigated whether collision-aware training objectives can 
+improve the physical plausibility of pedestrian trajectory 
+predictions without sacrificing accuracy. Through a controlled 
+study on Social-STGCNN, we demonstrated that collision blindness 
+is a universal property of NLL-trained models rather than any 
+specific architecture. Our best-performing loss, ECP, achieves an 
+8.41\% collision-rate reduction while preserving ADE/FDE at 0.999$\times$ 
+baseline, and a collision-focused training protocol (Protocol C) 
+further yields an 11.6\% reduction at near-zero accuracy cost. 
+These results confirm that trajectory accuracy and collision safety 
+are not mutually exclusive goals.
+
+Nevertheless, limitations remain. We observe a trade-off between collision reduction and trajectory realism, where overly strong collision penalties may lead to degenerate behaviors such as abrupt stopping or short-term motion collapse, particularly in head-on interaction scenarios.
+
+We also find that improvements are scene-dependent: while structured environments such as ZARA and HOTEL benefit consistently from collision-aware training, dense crowd settings like UNIV remain challenging due to persistent group-level interactions. Future work should explore adaptive loss scheduling, group-level interaction modeling for dense scenes, and extension of collision-aware objectives to stronger backbone architectures such as GAT.
+
+
+\section{Work Division}
+\begin{table}[htbp]
+\centering
+\captionsetup{justification=centering}
+
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.3}
+
+\makebox[\textwidth][c]{
+    \begin{tabular}{|l|p{4.5cm}|p{8.5cm}|}
+    \hline
+    \textbf{Student Name} & \textbf{Contributed Aspects} & \textbf{Details} \\
+    \hline\hline
+    Youcheng Li
+        & Baseline Systems \& Evaluation \& Metrics
+        & Implemented Social-STGCNN baseline and ETH/UCY evaluation pipeline. Designed ColRate$_{avg}$ collision metric and ran cross-dataset benchmarking. Conducted experimental evaluation and result reporting. \\
+    \hline
+    Sheng Zhang
+        & Deterministic Collision Loss Family \& Hyperparameter Search
+        & Designed and implemented distance-based loss functions (hinge, exponential, inverse, Gaussian). Performed hyperparameter sweeps over $\lambda$ and $d_{min}$ to study optimization behaviour. Analyzed trade-offs between loss formulations and convergence stability. \\
+    \hline
+    Jiaying Lin
+        & Probabilistic Collision Modeling \& Training Protocol \& Failure Analysis
+        & Developed probabilistic loss functions (ECP, TTC, analytic, social mask). Designed specialized training protocol for stability under stochastic objectives. Conducted failure mode analysis and convergence diagnostics during training. \\
+    \hline
+    \end{tabular}
+}
+
+\caption{Contributions of team members}
+\label{tab:contributions}
+\end{table}
+
+\clearpage
+
+
+\begin{thebibliography}{99}
+
+\bibitem{alahi2016sociallstm}
+A. Alahi, K. Goel, V. Ramanathan, A. Robicquet, L. Fei-Fei, and S. Savarese. 
+\newblock Social LSTM: Human trajectory prediction in crowded spaces. 
+\newblock In {\em Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)}, 2016.
+
+\bibitem{gupta2018socialgan}
+A. Gupta, J. Johnson, L. Fei-Fei, S. Savarese, and A. Alahi. 
+\newblock Social GAN: Socially acceptable trajectories with generative adversarial networks. 
+\newblock In {\em Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)}, 2018.
+
+\bibitem{socialbigat}
+V. Kosaraju, A. Sadeghian, R. Martin-Martin, I. Reid, S. H. Rezatofighi, and S. Savarese. 
+\newblock Social-BiGAT: Multimodal Trajectory Forecasting using Bicycle-GAN and Graph Attention Networks. 
+\newblock arXiv preprint arXiv:1907.03395, 2019.
+
+\bibitem{socialstgcnn}
+A. Mohamed, K. Qian, M. Elhoseiny, and C. Claudel. 
+\newblock Social-STGCNN: A Social Spatio-Temporal Graph Convolutional Neural Network for Human Trajectory Prediction. 
+\newblock arXiv preprint arXiv:2002.11925, 2020.
+
+\bibitem{kothari2020survey}
+P. Kothari, S. Kreiss, and A. Alahi. 
+\newblock Human Trajectory Forecasting in Crowds: A Deep Learning Perspective. 
+\newblock arXiv preprint, 2020.
+
+\bibitem{gebru2018datasheets}
+T. Gebru, J. Morgenstern, B. Vecchione, J. Wortman Vaughan, H. Wallach, H. Daume III, and K. Crawford. 
+\newblock Datasheets for Datasets. 
+\newblock arXiv preprint arXiv:1803.09010, 2018.
+
+\bibitem{paszke2019pytorch}
+A. Paszke et al. 
+\newblock PyTorch: An imperative style, high-performance deep learning library. 
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)}, 2019.
+
+\bibitem{helbing1995social}
+D. Helbing and P. Moln{\'a}r.
+\newblock Social force model for pedestrian dynamics.
+\newblock {\em Physical Review E}, 51(5):4282--4286, 1995.
+\newblock doi: 10.1103/PhysRevE.51.4282.
+
+\bibitem{pellegrini2009youll}
+S. Pellegrini, A. Ess, K. Schindler, and L. Van Gool.
+\newblock You'll Never Walk Alone: Modeling Social Behavior for Multi-target Tracking.
+\newblock In {\em Proceedings of the IEEE International Conference on Computer Vision (ICCV)}, 2009.
+\newblock doi: 10.1109/ICCV.2009.5459260.
+
+\bibitem{lerner2007crowds}
+A. Lerner, Y. Chrysanthou, and D. Lischinski.
+\newblock Crowds by Example.
+\newblock {\em Computer Graphics Forum}, 26(3):655--664, 2007.
+\newblock doi: 10.1111/j.1467-8659.2007.01089.x.
+
+\bibitem{velickovic2018gat}
+P. Velickovic, G. Cucurull, A. Casanova, A. Romero, P. Lio, and Y. Bengio.
+\newblock Graph Attention Networks.
+\newblock In {\em International Conference on Learning Representations (ICLR)}, 2018.
+
+\bibitem{goodfellow2014gan}
+I. Goodfellow et al.
+\newblock Generative Adversarial Nets.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)}, 2014.
+
+\bibitem{socialstgcnn_code}
+A. Mohamed et al.
+\newblock Social-STGCNN Official Implementation.
+\newblock \url{https://github.com/abduallahmohamed/Social-STGCNN}, 2020.
+
+\end{thebibliography}
+
+
+
+
+\appendix
+\clearpage
+\onecolumn
+\begin{flushleft}
+\section{Appendix: Collision Loss Formulations}
+
+We summarize the eight collision-aware objectives used in this work. Let
+$d_{ij}^t = \|\hat{p}_i^t - \hat{p}_j^t\|_2$ denote pairwise distance,
+$r_c$ the collision radius, and $|P|$ the number of agent pairs.
+
+\subsection*{Distance-based barrier losses}
+
+\textbf{(1) Hinge Loss}
+\[
+\mathcal{L}_{hinge} = \frac{1}{|P|}\sum_{i\neq j}\sum_t \max(0, r_c - d_{ij}^t)^2
+\]
+
+\textbf{(2) Exponential Loss}
+\[
+\mathcal{L}_{exp} = \frac{1}{|P|}\sum_{i\neq j}\sum_t \exp\left(-\frac{d_{ij}^t}{r_c}\right)
+\]
+
+\textbf{(3) Inverse-distance Loss}
+\[
+\mathcal{L}_{inv} = \frac{1}{|P|}\sum_{i\neq j}\sum_t \frac{1}{d_{ij}^t + r_c}
+\]
+
+\textbf{(4) Gaussian Loss}
+\[
+\mathcal{L}_{gauss} = \frac{1}{|P|}\sum_{i\neq j}\sum_t \exp\left(-\frac{(d_{ij}^t)^2}{2r_c^2}\right)
+\]
+
+\subsection*{Probabilistic collision losses}
+
+\textbf{(5) Expected Collision Probability (ECP)}
+\begin{equation}
+    \mathcal{L}_{ecp}
+    = \frac{1}{K|\mathcal{P}|}\sum_{k=1}^{K}\sum_{i \neq j}\sum_{t}
+      \sigma\big(\beta (r_c - d_{ij,k}^t)\big),
+\end{equation}
+
+\textbf{(6) Analytic Collision Probability}
+\[
+\mathcal{L}_{analytic} =
+\frac{1}{|P|}\sum_{i\neq j}\sum_t
+\sigma\left(
+\beta \cdot \frac{r_c^2 - \mu_\chi}{\sqrt{\sigma_\chi^2}}
+\right)
+\]
+
+\textbf{(7) Time-to-Collision (TTC)}
+\[
+\text{TTC}_{ij}^t =
+\frac{\max(d_{ij}^t - r_c, 0)}{v^{t}_{rel,ij} + \epsilon}
+\]
+
+\[
+\mathcal{L}_{ttc} =
+\frac{1}{|P|}\sum_{i\neq j}\sum_t
+\begin{cases}
+\sigma(\beta_{ttc}(T_{ttc} - TTC_{ij}^t)) & \text{if approaching} \\
+(r_c - d_{ij}^t)^2 & \text{if overlapping} \\
+0 & \text{otherwise}
+\end{cases}
+\]
+
+\subsection*{Socially-aware loss}
+
+\textbf{(8) Social Mask Loss}
+\[
+m_{ij}^t =
+\begin{cases}
+w_{mask} & \text{if } \bar{d}_{ij}^{gt} < d_{group} \\
+1 & \text{otherwise}
+\end{cases}
+\]
+
+\[
+\mathcal{L}_{mask} =
+\frac{1}{|P|}\sum_{i\neq j}\sum_t m_{ij}^t \cdot \ell_{ij}^t
+\]
+
+\section{Appendix: Collision Loss Experiments}
+
+\subsection{Protocol A: Full Sweep Evaluation}
+\vspace{0.2cm}
+
+\begin{table*}[p]
+\centering
+\tiny
+\renewcommand{\arraystretch}{0.92}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{|l|l|c|c|c|c|c|c|}
+\hline
+Dataset & Loss & $\lambda$ & $d_{\min}$ & ADE & FDE & ColRate$_{avg}$ & ColRate$_{minADE}$ \\
+\hline\hline
+ETH & Baseline & -- & -- & 0.716 & 1.391 & 0.058 & 0.029 \\
+ETH & Hinge & 0.300 & 0.200 & 0.752 & 1.525 & 0.049 & 0.043 \\
+ETH & Exp & 0.300 & 0.200 & 0.708 & 1.400 & 0.058 & 0.086 \\
+ETH & Inv & 0.300 & 0.200 & 0.741 & 1.533 & 0.057 & 0.029 \\
+ETH & Gauss & 0.100 & 0.300 & 0.771 & 1.580 & 0.043 & 0.043 \\
+ETH & ECP & 0.100 & 0.200 & 0.736 & 1.494 & 0.044 & 0.043 \\
+ETH & Analytic & 0.030 & 0.200 & 0.755 & 1.544 & 0.044 & 0.071 \\
+ETH & TTC & 0.030 & 0.200 & 0.719 & 1.416 & 0.070 & 0.071 \\
+ETH & Social-mask & 0.100 & 0.200 & 0.707 & 1.397 & 0.054 & 0.071 \\
+\hline
+HOTEL & Baseline & -- & -- & 0.511 & 0.844 & 0.153 & 0.146 \\
+HOTEL & Hinge & 0.300 & 0.200 & 0.468 & 0.726 & 0.117 & 0.076 \\
+HOTEL & Exp & 0.300 & 0.200 & 0.450 & 0.690 & 0.127 & 0.116 \\
+HOTEL & Inv & 0.300 & 0.200 & 0.448 & 0.681 & 0.135 & 0.143 \\
+HOTEL & Gauss & 0.100 & 0.300 & 0.470 & 0.743 & 0.136 & 0.156 \\
+HOTEL & ECP & 0.100 & 0.200 & 0.469 & 0.739 & 0.133 & 0.116 \\
+HOTEL & Analytic & 0.030 & 0.200 & 0.458 & 0.708 & 0.127 & 0.130 \\
+HOTEL & TTC & 0.030 & 0.200 & 0.463 & 0.717 & 0.135 & 0.126 \\
+HOTEL & Social-mask & 0.100 & 0.200 & 0.453 & 0.721 & 0.148 & 0.136 \\
+\hline
+UNIV & Baseline & -- & -- & 0.474 & 0.857 & 0.862 & 0.859 \\
+UNIV & Hinge & 1.000 & 0.200 & 0.528 & 0.961 & 0.873 & 0.868 \\
+UNIV & Exp & 1.000 & 0.200 & 0.485 & 0.872 & 0.871 & 0.859 \\
+UNIV & Inv & 1.000 & 0.200 & 0.535 & 0.891 & 0.847 & 0.861 \\
+UNIV & Gauss & 1.000 & 0.200 & 0.486 & 0.880 & 0.861 & 0.866 \\
+UNIV & ECP & 1.000 & 0.200 & 0.478 & 0.846 & 0.883 & 0.887 \\
+UNIV & Analytic & 0.030 & 0.200 & 0.467 & 0.859 & 0.862 & 0.851 \\
+UNIV & TTC & 0.030 & 0.200 & 0.476 & 0.858 & 0.877 & 0.864 \\
+UNIV & Social-mask & 0.100 & 0.200 & 0.467 & 0.866 & 0.866 & 0.853 \\
+\hline
+ZARA1 & Baseline & -- & -- & 0.386 & 0.677 & 0.137 & 0.121 \\
+ZARA1 & Hinge & 0.300 & 0.200 & 0.388 & 0.676 & 0.140 & 0.095 \\
+ZARA1 & Exp & 0.300 & 0.200 & 0.388 & 0.681 & 0.143 & 0.131 \\
+ZARA1 & Inv & 0.300 & 0.200 & 0.388 & 0.682 & 0.139 & 0.121 \\
+ZARA1 & Gauss & 0.100 & 0.300 & 0.390 & 0.683 & 0.139 & 0.133 \\
+ZARA1 & ECP & 0.100 & 0.200 & 0.382 & 0.663 & 0.141 & 0.141 \\
+ZARA1 & Analytic & 0.030 & 0.200 & 0.379 & 0.653 & 0.142 & 0.123 \\
+ZARA1 & TTC & 0.030 & 0.200 & 0.383 & 0.667 & 0.137 & 0.125 \\
+ZARA1 & Social-mask & 0.100 & 0.200 & 0.377 & 0.650 & 0.138 & 0.136 \\
+\hline
+ZARA2 & Baseline & -- & -- & 0.305 & 0.497 & 0.432 & 0.407 \\
+ZARA2 & Hinge & 1.000 & 0.200 & 0.314 & 0.501 & 0.417 & 0.389 \\
+ZARA2 & Exp & 1.000 & 0.200 & 0.309 & 0.499 & 0.429 & 0.394 \\
+ZARA2 & Inv & 1.000 & 0.200 & 0.361 & 0.559 & 0.472 & 0.479 \\
+ZARA2 & Gauss & 1.000 & 0.200 & 0.312 & 0.492 & 0.448 & 0.426 \\
+ZARA2 & ECP & 1.000 & 0.200 & 0.340 & 0.544 & 0.440 & 0.441 \\
+ZARA2 & Analytic & 0.030 & 0.200 & 0.306 & 0.489 & 0.445 & 0.434 \\
+ZARA2 & TTC & 0.030 & 0.200 & 0.312 & 0.501 & 0.436 & 0.417 \\
+ZARA2 & Social-mask & 0.100 & 0.200 & 0.307 & 0.487 & 0.450 & 0.416 \\
+\hline
+\end{tabular}
+\caption{Protocol A full sweep summary across eight collision-aware losses and five ETH/UCY scenes. All models are evaluated with K=20 samples; lower collision rates are better.}
+\label{tab:protocol_a_full_sweep_complete}
+\end{table*}
+
+\noindent\textbf{Key observation.} \textbf{Protocol A remains weak overall.} The completed sweep confirms the group draft's conclusion: training collision-aware objectives from scratch rarely yields a consistent safety improvement without accuracy tradeoff. Sparse scenes such as ETH and HOTEL show some collision-rate reductions for hinge, ECP, analytic, or Gaussian losses, but these gains are scene-dependent and often accompanied by ADE/FDE degradation. UNIV remains structurally difficult because dense group motion makes raw collision rate less diagnostic.
+
+\vspace{0.2cm}
+\subsection{Protocol B: Fine-Tuning Sweep}
+\vspace{0.15cm}
+
+% ==================== TABLE 2 ====================
+\begin{center}
+\textbf{Table 2: Protocol B Fine-Tuning Results (ZARA2, 100 epochs).} \\
+\vspace{0.15cm}
+
+\small
+\renewcommand{\arraystretch}{1.3} 
+
+% subtable (a)
+\textbf{(a) Hyperparameter sweep ($\lambda \times d_{\min}$)} \\
+\vspace{0.1cm}
+\setlength{\tabcolsep}{5mm}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+$\lambda$ & $d_{\min}$ & ADE & FDE & ColRate$_{avg}$ & ColRate$_{minADE}$ \\
+\hline\hline
+5  & 0.2 & 0.312 & 0.499 & 0.401 & 0.400 \\
+10 & 0.2 & 0.315 & 0.502 & 0.418 & 0.380 \\
+20 & 0.2 & 0.312 & 0.500 & 0.436 & 0.410 \\
+\hline
+5  & 0.5 & 0.321 & 0.516 & 0.425 & 0.416 \\
+10 & 0.5 & 0.338 & 0.524 & 0.425 & 0.412 \\
+20 & 0.5 & 0.345 & 0.545 & 0.457 & 0.428 \\
+\hline
+5  & 1.0 & 0.330 & 0.534 & 0.432 & 0.433 \\
+10 & 1.0 & 0.398 & 0.578 & 0.450 & 0.416 \\
+20 & 1.0 & 0.426 & 0.607 & 0.452 & 0.465 \\
+\hline
+\end{tabular}
+
+\vspace{0.5cm} 
+
+% subtable (b)
+\textbf{(b) Loss comparison under fixed $\lambda=5$} \\
+\vspace{0.1cm}
+\setlength{\tabcolsep}{4mm}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Loss & $d_{\min}$ & ADE & FDE & ColRate$_{avg}$ & ColRate$_{minADE}$ \\
+\hline\hline
+Hinge & 0.2 & 0.349 & 0.551 & 0.408 & 0.402 \\
+Hinge & 0.5 & 0.354 & 0.556 & 0.430 & 0.418 \\
+\hline
+Exp   & 0.2 & 0.307 & 0.505 & 0.417 & 0.374 \\
+Exp   & 0.5 & 0.309 & 0.503 & 0.432 & 0.407 \\
+\hline
+Gauss & 0.2 & 0.299 & 0.477 & 0.421 & 0.415 \\
+Gauss & 0.5 & 0.322 & 0.512 & 0.415 & 0.375 \\
+\hline
+Inv   & 0.2 & 0.433 & 0.638 & 0.457 & 0.456 \\
+Inv   & 0.5 & 0.367 & 0.552 & 0.411 & 0.388 \\
+\hline
+\end{tabular}
+
+\vspace{0.3cm}
+\noindent\parbox{\linewidth}{
+\textbf{Key observations.} \textbf{(a) Effect of $d_{\min}$:} Smaller thresholds ($d_{\min}=0.2$) consistently outperform larger values, as increasing $d_{\min}$ introduces noisy gradients by penalizing non-collision pairs. \textbf{(b) Gaussian stands out:} Among all loss functions, Gaussian loss uniquely improves ADE while maintaining competitive collision rates, suggesting its smooth gradient acts as a regularizer.
+}
+\end{center}
+
+
+\vspace{0.4cm}
+\subsection{Protocol C: Specialized Training (Collision-Relevant Samples Only)}
+\vspace{0.3cm}
+
+% ==================== TABLE 3 ====================
+\begin{center}
+\textbf{Table 3: Protocol C Specialized Training Results.} \\
+\vspace{0.15cm}
+
+
+\noindent\parbox{\linewidth}{
+\small \textit{Protocol setup:} Model initialized from baseline. Mini-batches are filtered to include only scenes with at least one pair violating the collision threshold. Batch size = 16, 50 epochs.
+}
+\vspace{0.4cm}
+
+\small
+\renewcommand{\arraystretch}{1.3} 
+
+% ------ subtable (a) ------
+\textbf{(a) Round 1: $d_{\min} \in \{0.2, 0.5\}$, $\lambda \in \{1, 5\}$} \\
+\vspace{0.1cm}
+\setlength{\tabcolsep}{4mm}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+Loss & $d_{\min}$ & $\lambda$ & ADE & FDE & ColRate$_{avg}$ & ColRate$_{minADE}$ \\
+\hline\hline
+Hinge & 0.2 & 1 & 0.294 & 0.455 & 0.414 & 0.407 \\
+Hinge & 0.2 & 5 & 0.297 & 0.458 & 0.406 & 0.384 \\
+Hinge & 0.5 & 1 & 0.310 & 0.510 & 0.419 & 0.368 \\
+Hinge & 0.5 & 5 & 0.320 & 0.511 & 0.390 & 0.376 \\
+\hline
+Exp & 0.2 & 1 & 0.300 & 0.471 & 0.422 & 0.407 \\
+Exp & 0.2 & 5 & 0.298 & 0.466 & 0.413 & 0.383 \\
+Exp & 0.5 & 1 & 0.323 & 0.517 & 0.386 & 0.397 \\
+Exp & 0.5 & 5 & 0.338 & 0.526 & 0.431 & 0.410 \\
+\hline
+Gauss & 0.2 & 1 & 0.303 & 0.475 & 0.415 & 0.392 \\
+Gauss & 0.2 & 5 & 0.305 & 0.479 & 0.421 & 0.381 \\
+Gauss & 0.5 & 1 & 0.311 & 0.493 & 0.405 & 0.369 \\
+Gauss & 0.5 & 5 & 0.327 & 0.522 & 0.421 & 0.381 \\
+\hline
+Inv & 0.2 & 1 & 0.299 & 0.452 & 0.400 & 0.375 \\
+Inv & 0.2 & 5 & 0.325 & 0.489 & 0.414 & 0.388 \\
+Inv & 0.5 & 1 & 0.308 & 0.492 & 0.420 & 0.405 \\
+Inv & 0.5 & 5 & 0.437 & 0.599 & 0.453 & 0.468 \\
+\hline
+ECP & 0.2 & 1 & 0.308 & 0.471 & 0.412 & 0.389 \\
+ECP & 0.2 & 5 & 0.298 & 0.458 & 0.402 & 0.384 \\
+ECP & 0.5 & 1 & 0.305 & 0.507 & 0.382 & 0.350 \\
+ECP & 0.5 & 5 & 0.315 & 0.510 & 0.398 & 0.377 \\
+\hline
+\end{tabular}
+
+\vspace{0.5cm} 
+
+% ------ subtable (b) ------
+\textbf{(b) Round 2: $\lambda \in \{1,2\}$, gradient steps $\in \{5,10\}$} \\
+\vspace{0.1cm}
+\setlength{\tabcolsep}{3.5mm}
+\begin{tabular}{|l|c|c|c|c|c|c|l|}
+\hline
+Loss & $\lambda$ & Steps & ADE & FDE & ColRate$_{avg}$ & ColRate$_{minADE}$ & Note \\
+\hline\hline
+Hinge & 1 & 5  & 0.319 & 0.498 & 0.428 & 0.404 & -- \\
+Hinge & 1 & 10 & 0.323 & 0.516 & 0.418 & 0.383 & -- \\
+Hinge & 2 & 5  & 0.386 & 0.536 & 0.410 & 0.435 & ADE degraded \\
+Hinge & 2 & 10 & 0.481 & 0.606 & 0.363 & 0.448 & ADE badly degraded \\
+\hline
+Exp & 1 & 5  & 0.328 & 0.510 & 0.422 & 0.375 & -- \\
+Exp & 1 & 10 & 0.424 & 0.596 & 0.381 & 0.389 & ADE degraded \\
+Exp & 2 & 5  & 0.349 & 0.518 & 0.377 & 0.378 & -- \\
+Exp & 2 & 10 & 1.087 & 1.286 & 0.225 & 0.279 & DIVERGED \\
+\hline
+Gauss & 1 & 5  & 0.371 & 0.546 & 0.419 & 0.416 & -- \\
+Gauss & 1 & 10 & 0.570 & 0.783 & 0.376 & 0.421 & ADE degraded \\
+Gauss & 2 & 5  & 0.533 & 0.672 & 0.381 & 0.433 & ADE badly degraded \\
+Gauss & 2 & 10 & 2.127 & 2.296 & 0.138 & 0.180 & CATASTROPHIC \\
+\hline
+ECP & 1 & 5  & 0.346 & 0.536 & 0.436 & 0.419 & -- \\
+ECP & 1 & 10 & 0.406 & 0.575 & 0.440 & 0.438 & -- \\
+ECP & 2 & 5  & 0.527 & 0.697 & 0.392 & 0.452 & ADE badly degraded \\
+ECP & 2 & 10 & 0.940 & 1.082 & 0.242 & 0.309 & Near-divergence \\
+\hline
+\end{tabular}
+
+\vspace{0.3cm}
+\noindent\parbox{\linewidth}{
+\textbf{Key observations.} \textbf{(a) Specialized training is effective:} Filtering batches to collision-relevant scenes significantly improves ColRate without sacrificing ADE, overcoming the sparsity issue in standard training. \textbf{(b) Instability under aggressive updates:} Increasing $\lambda$ and gradient steps leads to severe degradation and divergence, indicating that excessive collision optimization destabilizes training.
+}
+\end{center}
+
+
+
+\clearpage
+\setcounter{figure}{0} 
+\renewcommand{\thefigure}{C\arabic{figure}}
+\begin{figure*}[t]
+
+\section{Appendix: Training Curves Analysis}
+This section provides additional training dynamics for Protocol A, B, and C, illustrating the optimization behavior under different collision loss configurations.
+
+\vspace{0.4cm} 
+
+\begin{flushleft}
+\large \textbf{C.1 Protocol A: Full Sweep Training Curves} \\[0.2cm]
+\normalsize We report training curves across different loss functions and hyperparameters under full-data training.
+\end{flushleft}
+
+\vspace{0.1cm}
+\centering
+\includegraphics[width=0.85\textwidth]{a}
+\caption{Training curves for Protocol A under different loss functions ($\lambda$, $d_{\min}$ sweep).}
+\label{fig:protocol_a_curves}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{protocol_a_relative_training_loss_curves.png}
+\caption{Protocol A training-loss trajectories relative to the corresponding baseline run. Each curve shows $(L_{\mathrm{method}}-L_{\mathrm{baseline}})\times 10^3$ for one scene/loss pair, and the dotted vertical line marks the learning-rate scheduler step. Because the collision-aware objectives use different penalty scales and shapes, these curves should not be read as a cross-loss performance ranking; they are included only as an optimization diagnostic for convergence behavior under the shared training protocol.}
+\label{fig:protocol_a_relative_training_loss_curves}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.82\textwidth]{protocol_a_post_scheduler_loss_heatmap.png}
+\caption{Post-scheduler mean training loss relative to baseline, averaged over epochs 151--250 and scaled by $10^3$. Positive values indicate a larger optimized training objective than the corresponding baseline, but the absolute values are not directly comparable across different collision losses. We use this heatmap to summarize optimization stability after the scheduler step, not to rank final prediction quality.}
+\label{fig:protocol_a_post_scheduler_loss_heatmap}
+\end{figure*}
+
+
+% ==================== Protocol B ====================
+\begin{figure*}[t]
+\begin{flushleft}
+\large \textbf{C.2 Protocol B: Fine-Tuning Training Curves} \\[0.2cm]
+\normalsize We analyze optimization stability under fine-tuning with collision-aware loss re-weighting.
+\end{flushleft}
+
+\vspace{0.1cm}
+\centering
+\includegraphics[width=0.85\textwidth]{protocol_b_curves1.png} \\[0.2cm] % \\[0.2cm] 
+\includegraphics[width=0.85\textwidth]{protocol_b_curves2.png}
+\caption{Training curves for Protocol B fine-tuning experiments under different $\lambda$ and $d_{\min}$ settings.}
+\label{fig:protocol_b_curves}
+\end{figure*}
+
+
+% ==================== Protocol C ====================
+\begin{figure*}[t]
+\begin{flushleft}
+\large \textbf{C.3 Protocol C: Specialized Training Curves} \\[0.2cm]
+\normalsize We further examine training stability under collision-relevant sample filtering, which significantly alters gradient distribution.
+\end{flushleft}
+
+\vspace{0.1cm}
+\centering
+\includegraphics[width=0.85\textwidth]{protocol_c_curves1.png} \\[0.2cm]
+\includegraphics[width=0.85\textwidth]{protocol_c_curves2.png}
+\caption{Training curves for Protocol C specialized training, showing stability degradation under large $\lambda$ and increased gradient steps.}
+\label{fig:protocol_c_curves}
+\end{figure*}
+
+\section{Appendix: }
+This section provides additional training dynamics for Protocol A, B, and C, illustrating the optimization behavior under different collision loss configurations.
+
+\end{flushleft}
+\end{document}

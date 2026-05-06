@@ -1,0 +1,9 @@
+Method,ADE <= baseline scenes,FDE <= baseline scenes,ADE/FDE within 5% scenes,ColRate improved scenes,Penetration improved scenes,MinDist_p10 improved scenes
+hinge,2,3,4,3,4,5
+analytic,4,3,4,3,3,3
+ecp,3,2,4,3,3,4
+gauss,3,3,4,3,4,4
+social_mask,4,3,5,2,3,3
+exp,3,2,5,2,2,3
+inv,3,3,4,3,3,5
+ttc,2,3,5,2,3,3

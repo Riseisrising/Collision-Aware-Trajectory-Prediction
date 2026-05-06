@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Collision-loss search space used across the local experiments. Loss-specific parameters not shown in a row were kept at their default values.}
+\label{tab:hyper-grid}
+\begin{tabular}{llll}
+\toprule
+Loss family & Losses & Main search values & Fixed loss-specific settings \\
+\midrule
+Distance barrier & hinge, exp, inv, gauss & $\lambda \in \{0.03,0.10,0.30\}$, $d_{min}\in\{0.2,0.3\}$ & none \\
+Probabilistic & ECP & $\lambda \in \{0.03,0.10,0.30\}$, $d_{min}\in\{0.2,0.3\}$ & $K_{ECP}=10$ \\
+Probabilistic & analytic & $\lambda \in \{0.03,0.10,0.30\}$, $d_{min}\in\{0.2,0.3\}$ & $\beta=10$ \\
+Dynamic & TTC & $\lambda \in \{0.03,0.10\}$, $d_{min}=0.2$ & threshold $\in\{1.0,2.0\}$, $\beta=5$ \\
+Semantic mask & social mask & $\lambda \in \{0.03,0.10\}$, $d_{min}\in\{0.2,0.3\}$ & $d_{group}=0.5$, mask weight $=0.1$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

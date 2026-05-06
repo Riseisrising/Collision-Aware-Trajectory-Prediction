@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Collision-aware objectives added to the Social-STGCNN likelihood loss.}
+\label{tab:loss-design}
+\begin{tabular}{lrrrr}
+\toprule
+Loss & Collision signal & Key hyperparameters & Distribution & GT grouping \\
+\midrule
+hinge & quadratic margin when pair distance < d\_min & lambda, d\_min & no & no \\
+exp & smooth exponential repulsion & lambda, d\_min & no & no \\
+inv & inverse-distance repulsion & lambda, d\_min & no & no \\
+gauss & Gaussian potential around close pairs & lambda, d\_min & no & no \\
+ecp & Monte Carlo expected collision probability & lambda, d\_min, K & yes & no \\
+analytic & deterministic Gaussian collision probability proxy & lambda, d\_min, beta & yes & no \\
+ttc & time-to-collision for approaching pairs & lambda, d\_min, threshold, beta & no & no \\
+social\_mask & downweight GT-close social groups & lambda, d\_min, d\_group, mask\_weight & no & yes \\
+\bottomrule
+\end{tabular}
+\end{table*}

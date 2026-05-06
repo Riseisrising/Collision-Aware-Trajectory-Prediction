@@ -1,0 +1,1088 @@
+******************************
+Training initiating....
+Namespace(input_size=2, output_size=5, n_stgcnn=1, n_txpcnn=5, kernel_size=3, obs_seq_len=8, pred_seq_len=12, dataset='zara2', batch_size=128, num_epochs=40, clip_grad=None, lr=0.01, lr_sh_rate=150, use_lrschd=True, tag='dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0', seed=0, collision_loss='analytic', lambda_col=0.03, d_min=0.2, ecp_k=10, analytic_beta=10.0, ttc_threshold=2.0, ttc_beta=5.0, d_group=0.5, mask_weight=0.1, base_loss='hinge')
+Processing Data .....
+Processing Data .....
+Data and model loaded
+Checkpoint dir: ./checkpoint/dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0/
+Training started ...
+TRAIN: 	 Epoch: 0 	 Loss: 0.01557483896613121
+TRAIN: 	 Epoch: 0 	 Loss: 0.015310327988117933
+TRAIN: 	 Epoch: 0 	 Loss: 0.015053307948013147
+TRAIN: 	 Epoch: 0 	 Loss: 0.014811785193160176
+TRAIN: 	 Epoch: 0 	 Loss: 0.01458001472055912
+TRAIN: 	 Epoch: 0 	 Loss: 0.014343946240842342
+TRAIN: 	 Epoch: 0 	 Loss: 0.014130303769239358
+TRAIN: 	 Epoch: 0 	 Loss: 0.013901949394494295
+TRAIN: 	 Epoch: 0 	 Loss: 0.013682484005888304
+TRAIN: 	 Epoch: 0 	 Loss: 0.013469879142940044
+TRAIN: 	 Epoch: 0 	 Loss: 0.013263334435495462
+TRAIN: 	 Epoch: 0 	 Loss: 0.013053201759854952
+TRAIN: 	 Epoch: 0 	 Loss: 0.012861329847230362
+TRAIN: 	 Epoch: 0 	 Loss: 0.01266614573874644
+TRAIN: 	 Epoch: 0 	 Loss: 0.01245571623245875
+TRAIN: 	 Epoch: 0 	 Loss: 0.012272337102331221
+TRAIN: 	 Epoch: 0 	 Loss: 0.012161017705996832
+VALD: 	 Epoch: 0 	 Loss: 0.01294567808508873
+VALD: 	 Epoch: 0 	 Loss: 0.010491692461073399
+VALD: 	 Epoch: 0 	 Loss: 0.009932848935325941
+VALD: 	 Epoch: 0 	 Loss: 0.00992594674199879
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 0
+train_loss 0.012161017705996832
+val_loss 0.00992594674199879
+{'min_val_epoch': 0, 'min_val_loss': 0.00992594674199879}
+******************************
+TRAIN: 	 Epoch: 1 	 Loss: 0.008627294562757015
+TRAIN: 	 Epoch: 1 	 Loss: 0.008479731623083353
+TRAIN: 	 Epoch: 1 	 Loss: 0.008458341161410013
+TRAIN: 	 Epoch: 1 	 Loss: 0.008223787532187998
+TRAIN: 	 Epoch: 1 	 Loss: 0.008088272903114558
+TRAIN: 	 Epoch: 1 	 Loss: 0.007978878760089477
+TRAIN: 	 Epoch: 1 	 Loss: 0.007840854448399373
+TRAIN: 	 Epoch: 1 	 Loss: 0.007710220117587596
+TRAIN: 	 Epoch: 1 	 Loss: 0.007572404574602842
+TRAIN: 	 Epoch: 1 	 Loss: 0.007425328064709902
+TRAIN: 	 Epoch: 1 	 Loss: 0.0072921246967532416
+TRAIN: 	 Epoch: 1 	 Loss: 0.007165199611335993
+TRAIN: 	 Epoch: 1 	 Loss: 0.007063422925197161
+TRAIN: 	 Epoch: 1 	 Loss: 0.006988985231146216
+TRAIN: 	 Epoch: 1 	 Loss: 0.006847255987425646
+TRAIN: 	 Epoch: 1 	 Loss: 0.0067375595099292696
+TRAIN: 	 Epoch: 1 	 Loss: 0.006703126653464455
+VALD: 	 Epoch: 1 	 Loss: 0.010089101269841194
+VALD: 	 Epoch: 1 	 Loss: 0.007228108821436763
+VALD: 	 Epoch: 1 	 Loss: 0.0057884954536954565
+VALD: 	 Epoch: 1 	 Loss: 0.005669699933476552
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 1
+train_loss 0.006703126653464455
+val_loss 0.005669699933476552
+{'min_val_epoch': 1, 'min_val_loss': 0.005669699933476552}
+******************************
+TRAIN: 	 Epoch: 2 	 Loss: 0.004944380838423967
+TRAIN: 	 Epoch: 2 	 Loss: 0.005105302669107914
+TRAIN: 	 Epoch: 2 	 Loss: 0.005390187880645196
+TRAIN: 	 Epoch: 2 	 Loss: 0.0054213672410696745
+TRAIN: 	 Epoch: 2 	 Loss: 0.005282889120280743
+TRAIN: 	 Epoch: 2 	 Loss: 0.005026320538794001
+TRAIN: 	 Epoch: 2 	 Loss: 0.004822096820654613
+TRAIN: 	 Epoch: 2 	 Loss: 0.00468411689507775
+TRAIN: 	 Epoch: 2 	 Loss: 0.004617157211113308
+TRAIN: 	 Epoch: 2 	 Loss: 0.00454333086963743
+TRAIN: 	 Epoch: 2 	 Loss: 0.004547173940491947
+TRAIN: 	 Epoch: 2 	 Loss: 0.004598401933132361
+TRAIN: 	 Epoch: 2 	 Loss: 0.00453599408054008
+TRAIN: 	 Epoch: 2 	 Loss: 0.004439710888878575
+TRAIN: 	 Epoch: 2 	 Loss: 0.004345414927229285
+TRAIN: 	 Epoch: 2 	 Loss: 0.004262987029505894
+TRAIN: 	 Epoch: 2 	 Loss: 0.004250640719846794
+VALD: 	 Epoch: 2 	 Loss: 0.012111080810427666
+VALD: 	 Epoch: 2 	 Loss: 0.007256722659803927
+VALD: 	 Epoch: 2 	 Loss: 0.005054737286021312
+VALD: 	 Epoch: 2 	 Loss: 0.005248493063235711
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 2
+train_loss 0.004250640719846794
+val_loss 0.005248493063235711
+{'min_val_epoch': 2, 'min_val_loss': 0.005248493063235711}
+******************************
+TRAIN: 	 Epoch: 3 	 Loss: 0.0030187275260686874
+TRAIN: 	 Epoch: 3 	 Loss: 0.0032111299224197865
+TRAIN: 	 Epoch: 3 	 Loss: 0.0031874399476995072
+TRAIN: 	 Epoch: 3 	 Loss: 0.003320965392049402
+TRAIN: 	 Epoch: 3 	 Loss: 0.0035676087718456984
+TRAIN: 	 Epoch: 3 	 Loss: 0.003513245920961102
+TRAIN: 	 Epoch: 3 	 Loss: 0.00326985157360988
+TRAIN: 	 Epoch: 3 	 Loss: 0.003122887574136257
+TRAIN: 	 Epoch: 3 	 Loss: 0.003039820533659723
+TRAIN: 	 Epoch: 3 	 Loss: 0.003108915174379945
+TRAIN: 	 Epoch: 3 	 Loss: 0.0032429701479321175
+TRAIN: 	 Epoch: 3 	 Loss: 0.0032581663108430803
+TRAIN: 	 Epoch: 3 	 Loss: 0.0031770045081010233
+TRAIN: 	 Epoch: 3 	 Loss: 0.003075440031742411
+TRAIN: 	 Epoch: 3 	 Loss: 0.003006420563906431
+TRAIN: 	 Epoch: 3 	 Loss: 0.0030091691587585956
+TRAIN: 	 Epoch: 3 	 Loss: 0.0030476114656211753
+VALD: 	 Epoch: 3 	 Loss: 0.007298744283616543
+VALD: 	 Epoch: 3 	 Loss: 0.004200121213216335
+VALD: 	 Epoch: 3 	 Loss: 0.002815812513290439
+VALD: 	 Epoch: 3 	 Loss: 0.0028189254716455103
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 3
+train_loss 0.0030476114656211753
+val_loss 0.0028189254716455103
+{'min_val_epoch': 3, 'min_val_loss': 0.0028189254716455103}
+******************************
+TRAIN: 	 Epoch: 4 	 Loss: 0.0023555040825158358
+TRAIN: 	 Epoch: 4 	 Loss: 0.002051048446446657
+TRAIN: 	 Epoch: 4 	 Loss: 0.001688950772707661
+TRAIN: 	 Epoch: 4 	 Loss: 0.001603166776476428
+TRAIN: 	 Epoch: 4 	 Loss: 0.0019036851590499282
+TRAIN: 	 Epoch: 4 	 Loss: 0.0022148210749340556
+TRAIN: 	 Epoch: 4 	 Loss: 0.0022771041008776854
+TRAIN: 	 Epoch: 4 	 Loss: 0.002146215527318418
+TRAIN: 	 Epoch: 4 	 Loss: 0.0020336784655228257
+TRAIN: 	 Epoch: 4 	 Loss: 0.001959377829916775
+TRAIN: 	 Epoch: 4 	 Loss: 0.002156871815466068
+TRAIN: 	 Epoch: 4 	 Loss: 0.0024308349432734153
+TRAIN: 	 Epoch: 4 	 Loss: 0.0025830619717733217
+TRAIN: 	 Epoch: 4 	 Loss: 0.0026013452526448028
+TRAIN: 	 Epoch: 4 	 Loss: 0.002529994770884514
+TRAIN: 	 Epoch: 4 	 Loss: 0.0024085273980745114
+TRAIN: 	 Epoch: 4 	 Loss: 0.002340389525422572
+VALD: 	 Epoch: 4 	 Loss: 0.007006441242992878
+VALD: 	 Epoch: 4 	 Loss: 0.002685585990548134
+VALD: 	 Epoch: 4 	 Loss: 0.0008862577378749847
+VALD: 	 Epoch: 4 	 Loss: 0.0009625064220257148
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 4
+train_loss 0.002340389525422572
+val_loss 0.0009625064220257148
+{'min_val_epoch': 4, 'min_val_loss': 0.0009625064220257148}
+******************************
+TRAIN: 	 Epoch: 5 	 Loss: 0.001094350009225309
+TRAIN: 	 Epoch: 5 	 Loss: 0.0008616327831987292
+TRAIN: 	 Epoch: 5 	 Loss: 0.0014932534541003406
+TRAIN: 	 Epoch: 5 	 Loss: 0.002190552433603443
+TRAIN: 	 Epoch: 5 	 Loss: 0.002337784192059189
+TRAIN: 	 Epoch: 5 	 Loss: 0.0022001721372362226
+TRAIN: 	 Epoch: 5 	 Loss: 0.001968082531155752
+TRAIN: 	 Epoch: 5 	 Loss: 0.0016692769240762573
+TRAIN: 	 Epoch: 5 	 Loss: 0.00161762508085101
+TRAIN: 	 Epoch: 5 	 Loss: 0.0014622962444263976
+TRAIN: 	 Epoch: 5 	 Loss: 0.0013404249409425327
+TRAIN: 	 Epoch: 5 	 Loss: 0.0014180783400661312
+TRAIN: 	 Epoch: 5 	 Loss: 0.0015177069290075451
+TRAIN: 	 Epoch: 5 	 Loss: 0.0014779231257437328
+TRAIN: 	 Epoch: 5 	 Loss: 0.001364536624168977
+TRAIN: 	 Epoch: 5 	 Loss: 0.0012082713674317347
+TRAIN: 	 Epoch: 5 	 Loss: 0.001177432522650413
+VALD: 	 Epoch: 5 	 Loss: 0.006334535777568817
+VALD: 	 Epoch: 5 	 Loss: 0.0023982307175174356
+VALD: 	 Epoch: 5 	 Loss: 0.00043555263740321
+VALD: 	 Epoch: 5 	 Loss: 0.0004779058183262686
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 5
+train_loss 0.001177432522650413
+val_loss 0.0004779058183262686
+{'min_val_epoch': 5, 'min_val_loss': 0.0004779058183262686}
+******************************
+TRAIN: 	 Epoch: 6 	 Loss: 0.00023843358212616295
+TRAIN: 	 Epoch: 6 	 Loss: 4.6395092795137316e-05
+TRAIN: 	 Epoch: 6 	 Loss: 0.0007189041013286138
+TRAIN: 	 Epoch: 6 	 Loss: 0.0010375587044109125
+TRAIN: 	 Epoch: 6 	 Loss: 0.0009449335193494335
+TRAIN: 	 Epoch: 6 	 Loss: 0.0007009805825267298
+TRAIN: 	 Epoch: 6 	 Loss: 0.000406029586364249
+TRAIN: 	 Epoch: 6 	 Loss: 0.0004436510953382822
+TRAIN: 	 Epoch: 6 	 Loss: 0.0006988147005257714
+TRAIN: 	 Epoch: 6 	 Loss: 0.0009372203276143409
+TRAIN: 	 Epoch: 6 	 Loss: 0.0009942152550634505
+TRAIN: 	 Epoch: 6 	 Loss: 0.0008957998591843838
+TRAIN: 	 Epoch: 6 	 Loss: 0.000751866277334137
+TRAIN: 	 Epoch: 6 	 Loss: 0.0006491887647176295
+TRAIN: 	 Epoch: 6 	 Loss: 0.0006198281393153593
+TRAIN: 	 Epoch: 6 	 Loss: 0.0007747665486022015
+TRAIN: 	 Epoch: 6 	 Loss: 0.0007733088859822601
+VALD: 	 Epoch: 6 	 Loss: 0.002340841107070446
+VALD: 	 Epoch: 6 	 Loss: 0.00036565784830600023
+VALD: 	 Epoch: 6 	 Loss: -0.00045452965423464775
+VALD: 	 Epoch: 6 	 Loss: -0.0005110657649363825
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 6
+train_loss 0.0007733088859822601
+val_loss -0.0005110657649363825
+{'min_val_epoch': 6, 'min_val_loss': -0.0005110657649363825}
+******************************
+TRAIN: 	 Epoch: 7 	 Loss: 9.09948066691868e-05
+TRAIN: 	 Epoch: 7 	 Loss: -0.0003526429100020323
+TRAIN: 	 Epoch: 7 	 Loss: -0.0006459661162807606
+TRAIN: 	 Epoch: 7 	 Loss: -0.00046252439460658934
+TRAIN: 	 Epoch: 7 	 Loss: 0.00026083702250616624
+TRAIN: 	 Epoch: 7 	 Loss: 0.000441284361537934
+TRAIN: 	 Epoch: 7 	 Loss: 0.00037022910692030564
+TRAIN: 	 Epoch: 7 	 Loss: 0.00017944861156138359
+TRAIN: 	 Epoch: 7 	 Loss: 3.046637721126899e-05
+TRAIN: 	 Epoch: 7 	 Loss: -7.990587400854565e-05
+TRAIN: 	 Epoch: 7 	 Loss: -5.919106148543175e-05
+TRAIN: 	 Epoch: 7 	 Loss: 0.0001152265582883653
+TRAIN: 	 Epoch: 7 	 Loss: 9.950357903457749e-05
+TRAIN: 	 Epoch: 7 	 Loss: 4.28341913253202e-06
+TRAIN: 	 Epoch: 7 	 Loss: -7.621730474056676e-05
+TRAIN: 	 Epoch: 7 	 Loss: -0.00012961953279955196
+TRAIN: 	 Epoch: 7 	 Loss: -6.590044843809058e-05
+VALD: 	 Epoch: 7 	 Loss: 0.001210329937748611
+VALD: 	 Epoch: 7 	 Loss: -0.0005434704362414777
+VALD: 	 Epoch: 7 	 Loss: -0.0013060843339189887
+VALD: 	 Epoch: 7 	 Loss: -0.001274682863981662
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 7
+train_loss -6.590044843809058e-05
+val_loss -0.001274682863981662
+{'min_val_epoch': 7, 'min_val_loss': -0.001274682863981662}
+******************************
+TRAIN: 	 Epoch: 8 	 Loss: -0.000657730910461396
+TRAIN: 	 Epoch: 8 	 Loss: -0.0009741749090608209
+TRAIN: 	 Epoch: 8 	 Loss: -0.0007520178235912075
+TRAIN: 	 Epoch: 8 	 Loss: -0.0009868408887996338
+TRAIN: 	 Epoch: 8 	 Loss: -0.000991125887958333
+TRAIN: 	 Epoch: 8 	 Loss: -0.0010081372602144256
+TRAIN: 	 Epoch: 8 	 Loss: -0.0007930007122922689
+TRAIN: 	 Epoch: 8 	 Loss: -0.0006923661908331269
+TRAIN: 	 Epoch: 8 	 Loss: -0.0007684483470155909
+TRAIN: 	 Epoch: 8 	 Loss: -0.000917563207258354
+TRAIN: 	 Epoch: 8 	 Loss: -0.0010398738016771279
+TRAIN: 	 Epoch: 8 	 Loss: -0.0011191282862152245
+TRAIN: 	 Epoch: 8 	 Loss: -0.000883357047244387
+TRAIN: 	 Epoch: 8 	 Loss: -0.0006794995390789284
+TRAIN: 	 Epoch: 8 	 Loss: -0.0006196235459356103
+TRAIN: 	 Epoch: 8 	 Loss: -0.0006114987152159301
+TRAIN: 	 Epoch: 8 	 Loss: -0.0006457904570252691
+VALD: 	 Epoch: 8 	 Loss: 0.0012022469891235232
+VALD: 	 Epoch: 8 	 Loss: -0.00135536101879552
+VALD: 	 Epoch: 8 	 Loss: -0.0024878746286655464
+VALD: 	 Epoch: 8 	 Loss: -0.002317777472341846
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 8
+train_loss -0.0006457904570252691
+val_loss -0.002317777472341846
+{'min_val_epoch': 8, 'min_val_loss': -0.002317777472341846}
+******************************
+TRAIN: 	 Epoch: 9 	 Loss: -0.001884636702015996
+TRAIN: 	 Epoch: 9 	 Loss: -0.002102265600115061
+TRAIN: 	 Epoch: 9 	 Loss: -0.0017662716563791037
+TRAIN: 	 Epoch: 9 	 Loss: -0.0008168090134859085
+TRAIN: 	 Epoch: 9 	 Loss: -0.0005439932108856737
+TRAIN: 	 Epoch: 9 	 Loss: -0.000598497698471571
+TRAIN: 	 Epoch: 9 	 Loss: -0.0007431294985248574
+TRAIN: 	 Epoch: 9 	 Loss: -0.0009307632353738882
+TRAIN: 	 Epoch: 9 	 Loss: -0.0010453495261673299
+TRAIN: 	 Epoch: 9 	 Loss: -0.0011323180922772735
+TRAIN: 	 Epoch: 9 	 Loss: -0.0011407787731679325
+TRAIN: 	 Epoch: 9 	 Loss: -0.0012176288049280022
+TRAIN: 	 Epoch: 9 	 Loss: -0.0012026615485620613
+TRAIN: 	 Epoch: 9 	 Loss: -0.0010551736299281142
+TRAIN: 	 Epoch: 9 	 Loss: -0.0010769541724584997
+TRAIN: 	 Epoch: 9 	 Loss: -0.00115677126814262
+TRAIN: 	 Epoch: 9 	 Loss: -0.0011982152019768503
+VALD: 	 Epoch: 9 	 Loss: 0.00426636403426528
+VALD: 	 Epoch: 9 	 Loss: 0.001157224818598479
+VALD: 	 Epoch: 9 	 Loss: -0.0002501946485911806
+VALD: 	 Epoch: 9 	 Loss: 0.0003394313498647389
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 9
+train_loss -0.0011982152019768503
+val_loss 0.0003394313498647389
+{'min_val_epoch': 8, 'min_val_loss': -0.002317777472341846}
+******************************
+TRAIN: 	 Epoch: 10 	 Loss: -0.0024265034589916468
+TRAIN: 	 Epoch: 10 	 Loss: -0.001729296986013651
+TRAIN: 	 Epoch: 10 	 Loss: -0.00016305642202496529
+TRAIN: 	 Epoch: 10 	 Loss: -8.212056127376854e-05
+TRAIN: 	 Epoch: 10 	 Loss: -0.0002783897565677762
+TRAIN: 	 Epoch: 10 	 Loss: -0.0006346740410663188
+TRAIN: 	 Epoch: 10 	 Loss: -0.0008011979849210807
+TRAIN: 	 Epoch: 10 	 Loss: -0.0010627025330904871
+TRAIN: 	 Epoch: 10 	 Loss: -0.0011342327343299985
+TRAIN: 	 Epoch: 10 	 Loss: -0.0009212012751959264
+TRAIN: 	 Epoch: 10 	 Loss: -0.0006942197743972594
+TRAIN: 	 Epoch: 10 	 Loss: -0.0006823134754085913
+TRAIN: 	 Epoch: 10 	 Loss: -0.000793317632857137
+TRAIN: 	 Epoch: 10 	 Loss: -0.000924680510901713
+TRAIN: 	 Epoch: 10 	 Loss: -0.001013877037136505
+TRAIN: 	 Epoch: 10 	 Loss: -0.0010027023054135498
+TRAIN: 	 Epoch: 10 	 Loss: -0.0009202783059498125
+VALD: 	 Epoch: 10 	 Loss: 0.0005304502556100488
+VALD: 	 Epoch: 10 	 Loss: -0.0005767606780864298
+VALD: 	 Epoch: 10 	 Loss: -0.0011481414161001642
+VALD: 	 Epoch: 10 	 Loss: -0.0010428282463859893
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 10
+train_loss -0.0009202783059498125
+val_loss -0.0010428282463859893
+{'min_val_epoch': 8, 'min_val_loss': -0.002317777472341846}
+******************************
+TRAIN: 	 Epoch: 11 	 Loss: -0.0005767288384959102
+TRAIN: 	 Epoch: 11 	 Loss: -0.0016763244639150798
+TRAIN: 	 Epoch: 11 	 Loss: -0.001972507491397361
+TRAIN: 	 Epoch: 11 	 Loss: -0.002291117125423625
+TRAIN: 	 Epoch: 11 	 Loss: -0.0023973378585651515
+TRAIN: 	 Epoch: 11 	 Loss: -0.0023879275540821254
+TRAIN: 	 Epoch: 11 	 Loss: -0.0020143633986923043
+TRAIN: 	 Epoch: 11 	 Loss: -0.0016006511268642498
+TRAIN: 	 Epoch: 11 	 Loss: -0.0014893843827950251
+TRAIN: 	 Epoch: 11 	 Loss: -0.0015468193669221364
+TRAIN: 	 Epoch: 11 	 Loss: -0.0017105402538701046
+TRAIN: 	 Epoch: 11 	 Loss: -0.001803358278266387
+TRAIN: 	 Epoch: 11 	 Loss: -0.0019256116345506879
+TRAIN: 	 Epoch: 11 	 Loss: -0.0019801882850255686
+TRAIN: 	 Epoch: 11 	 Loss: -0.002044994662477014
+TRAIN: 	 Epoch: 11 	 Loss: -0.0018619763095557573
+TRAIN: 	 Epoch: 11 	 Loss: -0.0017921513689075116
+VALD: 	 Epoch: 11 	 Loss: 0.00019558088388293982
+VALD: 	 Epoch: 11 	 Loss: -0.0009021465084515512
+VALD: 	 Epoch: 11 	 Loss: -0.001562762656249106
+VALD: 	 Epoch: 11 	 Loss: -0.0014714327995886585
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 11
+train_loss -0.0017921513689075116
+val_loss -0.0014714327995886585
+{'min_val_epoch': 8, 'min_val_loss': -0.002317777472341846}
+******************************
+TRAIN: 	 Epoch: 12 	 Loss: -0.000663838698528707
+TRAIN: 	 Epoch: 12 	 Loss: -0.0016867383965291083
+TRAIN: 	 Epoch: 12 	 Loss: -0.0022619657296066484
+TRAIN: 	 Epoch: 12 	 Loss: -0.002731197659159079
+TRAIN: 	 Epoch: 12 	 Loss: -0.0028497052146121858
+TRAIN: 	 Epoch: 12 	 Loss: -0.002980208315420896
+TRAIN: 	 Epoch: 12 	 Loss: -0.0029640812925728305
+TRAIN: 	 Epoch: 12 	 Loss: -0.002036422534729354
+TRAIN: 	 Epoch: 12 	 Loss: -0.0014336828996116917
+TRAIN: 	 Epoch: 12 	 Loss: -0.0010578337940387427
+TRAIN: 	 Epoch: 12 	 Loss: -0.0008363992780108343
+TRAIN: 	 Epoch: 12 	 Loss: -0.0007019681118739148
+TRAIN: 	 Epoch: 12 	 Loss: -0.0007035565078974917
+TRAIN: 	 Epoch: 12 	 Loss: -0.000788841737500791
+TRAIN: 	 Epoch: 12 	 Loss: -0.0008837031899020075
+TRAIN: 	 Epoch: 12 	 Loss: -0.001036031033436302
+TRAIN: 	 Epoch: 12 	 Loss: -0.001116315410895781
+VALD: 	 Epoch: 12 	 Loss: -0.0017732469132170081
+VALD: 	 Epoch: 12 	 Loss: -0.0038600887055508792
+VALD: 	 Epoch: 12 	 Loss: -0.004696251940913498
+VALD: 	 Epoch: 12 	 Loss: -0.004510187371048384
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 12
+train_loss -0.001116315410895781
+val_loss -0.004510187371048384
+{'min_val_epoch': 12, 'min_val_loss': -0.004510187371048384}
+******************************
+TRAIN: 	 Epoch: 13 	 Loss: -0.0031342788133770227
+TRAIN: 	 Epoch: 13 	 Loss: -0.003216373035684228
+TRAIN: 	 Epoch: 13 	 Loss: -0.003255861268068353
+TRAIN: 	 Epoch: 13 	 Loss: -0.0029896553605794907
+TRAIN: 	 Epoch: 13 	 Loss: -0.0025782510521821676
+TRAIN: 	 Epoch: 13 	 Loss: -0.0023688698323288313
+TRAIN: 	 Epoch: 13 	 Loss: -0.002390766774104642
+TRAIN: 	 Epoch: 13 	 Loss: -0.002579569110821467
+TRAIN: 	 Epoch: 13 	 Loss: -0.002644772634893242
+TRAIN: 	 Epoch: 13 	 Loss: -0.0027281169255729764
+TRAIN: 	 Epoch: 13 	 Loss: -0.0028248872047036207
+TRAIN: 	 Epoch: 13 	 Loss: -0.002872818940280316
+TRAIN: 	 Epoch: 13 	 Loss: -0.0028513870157229784
+TRAIN: 	 Epoch: 13 	 Loss: -0.002700966770394838
+TRAIN: 	 Epoch: 13 	 Loss: -0.0025779748102650046
+TRAIN: 	 Epoch: 13 	 Loss: -0.002607733586046379
+TRAIN: 	 Epoch: 13 	 Loss: -0.002655906130023526
+VALD: 	 Epoch: 13 	 Loss: -0.0022964978124946356
+VALD: 	 Epoch: 13 	 Loss: -0.003997118794359267
+VALD: 	 Epoch: 13 	 Loss: -0.004807878673697512
+VALD: 	 Epoch: 13 	 Loss: -0.004646941811262729
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 13
+train_loss -0.002655906130023526
+val_loss -0.004646941811262729
+{'min_val_epoch': 13, 'min_val_loss': -0.004646941811262729}
+******************************
+TRAIN: 	 Epoch: 14 	 Loss: -0.00390345836058259
+TRAIN: 	 Epoch: 14 	 Loss: -0.003769906354136765
+TRAIN: 	 Epoch: 14 	 Loss: -0.0037113791331648827
+TRAIN: 	 Epoch: 14 	 Loss: -0.003499873448163271
+TRAIN: 	 Epoch: 14 	 Loss: -0.002982050145510584
+TRAIN: 	 Epoch: 14 	 Loss: -0.002896307511643196
+TRAIN: 	 Epoch: 14 	 Loss: -0.003003495154968862
+TRAIN: 	 Epoch: 14 	 Loss: -0.0032113682900671847
+TRAIN: 	 Epoch: 14 	 Loss: -0.003322191439413776
+TRAIN: 	 Epoch: 14 	 Loss: -0.003333196631865576
+TRAIN: 	 Epoch: 14 	 Loss: -0.003256960777269507
+TRAIN: 	 Epoch: 14 	 Loss: -0.003170588815313143
+TRAIN: 	 Epoch: 14 	 Loss: -0.003115560738548923
+TRAIN: 	 Epoch: 14 	 Loss: -0.0030866719358268063
+TRAIN: 	 Epoch: 14 	 Loss: -0.003116176917683333
+TRAIN: 	 Epoch: 14 	 Loss: -0.003177190974383848
+TRAIN: 	 Epoch: 14 	 Loss: -0.003167869336197548
+VALD: 	 Epoch: 14 	 Loss: -0.0019392679678276181
+VALD: 	 Epoch: 14 	 Loss: -0.0034704679274000227
+VALD: 	 Epoch: 14 	 Loss: -0.004249850637279451
+VALD: 	 Epoch: 14 	 Loss: -0.004033117088491093
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 14
+train_loss -0.003167869336197548
+val_loss -0.004033117088491093
+{'min_val_epoch': 13, 'min_val_loss': -0.004646941811262729}
+******************************
+TRAIN: 	 Epoch: 15 	 Loss: -0.0047563728876411915
+TRAIN: 	 Epoch: 15 	 Loss: -0.004588971612975001
+TRAIN: 	 Epoch: 15 	 Loss: -0.004320924480756124
+TRAIN: 	 Epoch: 15 	 Loss: -0.0036100834840908647
+TRAIN: 	 Epoch: 15 	 Loss: -0.0027057025698013605
+TRAIN: 	 Epoch: 15 	 Loss: -0.002638595770501221
+TRAIN: 	 Epoch: 15 	 Loss: -0.0027420095118161824
+TRAIN: 	 Epoch: 15 	 Loss: -0.0029435976830427535
+TRAIN: 	 Epoch: 15 	 Loss: -0.0030799051811401215
+TRAIN: 	 Epoch: 15 	 Loss: -0.0031981930194888266
+TRAIN: 	 Epoch: 15 	 Loss: -0.003192142313557931
+TRAIN: 	 Epoch: 15 	 Loss: -0.002900910027771412
+TRAIN: 	 Epoch: 15 	 Loss: -0.0027698222973133223
+TRAIN: 	 Epoch: 15 	 Loss: -0.00276409243191925
+TRAIN: 	 Epoch: 15 	 Loss: -0.002845823863754049
+TRAIN: 	 Epoch: 15 	 Loss: -0.002928252919446095
+TRAIN: 	 Epoch: 15 	 Loss: -0.0029716641892622592
+VALD: 	 Epoch: 15 	 Loss: -0.002948412671685219
+VALD: 	 Epoch: 15 	 Loss: -0.004738055868074298
+VALD: 	 Epoch: 15 	 Loss: -0.005375936472167571
+VALD: 	 Epoch: 15 	 Loss: -0.005088053658574879
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 15
+train_loss -0.0029716641892622592
+val_loss -0.005088053658574879
+{'min_val_epoch': 15, 'min_val_loss': -0.005088053658574879}
+******************************
+TRAIN: 	 Epoch: 16 	 Loss: -0.0047031911090016365
+TRAIN: 	 Epoch: 16 	 Loss: -0.0045986485201865435
+TRAIN: 	 Epoch: 16 	 Loss: -0.0044007496908307076
+TRAIN: 	 Epoch: 16 	 Loss: -0.004258587840013206
+TRAIN: 	 Epoch: 16 	 Loss: -0.0035187341389246287
+TRAIN: 	 Epoch: 16 	 Loss: -0.003027353493962437
+TRAIN: 	 Epoch: 16 	 Loss: -0.002987186607372548
+TRAIN: 	 Epoch: 16 	 Loss: -0.0030496548424707726
+TRAIN: 	 Epoch: 16 	 Loss: -0.0031665127025917172
+TRAIN: 	 Epoch: 16 	 Loss: -0.003320260311011225
+TRAIN: 	 Epoch: 16 	 Loss: -0.0033804242266342044
+TRAIN: 	 Epoch: 16 	 Loss: -0.0030363768698104345
+TRAIN: 	 Epoch: 16 	 Loss: -0.0027944473197119525
+TRAIN: 	 Epoch: 16 	 Loss: -0.0027743095503995263
+TRAIN: 	 Epoch: 16 	 Loss: -0.002846169549836001
+TRAIN: 	 Epoch: 16 	 Loss: -0.0029518132073462766
+TRAIN: 	 Epoch: 16 	 Loss: -0.0029665521830214525
+VALD: 	 Epoch: 16 	 Loss: -0.002532166661694646
+VALD: 	 Epoch: 16 	 Loss: -0.003908541635610163
+VALD: 	 Epoch: 16 	 Loss: -0.0047047258509943886
+VALD: 	 Epoch: 16 	 Loss: -0.004377415496670082
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 16
+train_loss -0.0029665521830214525
+val_loss -0.004377415496670082
+{'min_val_epoch': 15, 'min_val_loss': -0.005088053658574879}
+******************************
+TRAIN: 	 Epoch: 17 	 Loss: -0.005128511227667332
+TRAIN: 	 Epoch: 17 	 Loss: -0.005109875928610563
+TRAIN: 	 Epoch: 17 	 Loss: -0.00520070968195796
+TRAIN: 	 Epoch: 17 	 Loss: -0.005020163604058325
+TRAIN: 	 Epoch: 17 	 Loss: -0.004193023347761482
+TRAIN: 	 Epoch: 17 	 Loss: -0.0034478097998847566
+TRAIN: 	 Epoch: 17 	 Loss: -0.0034116803601916346
+TRAIN: 	 Epoch: 17 	 Loss: -0.0034875608689617366
+TRAIN: 	 Epoch: 17 	 Loss: -0.0036238914924777215
+TRAIN: 	 Epoch: 17 	 Loss: -0.0037527458975091577
+TRAIN: 	 Epoch: 17 	 Loss: -0.0038056680720976806
+TRAIN: 	 Epoch: 17 	 Loss: -0.0038602852534192302
+TRAIN: 	 Epoch: 17 	 Loss: -0.0035853960054317634
+TRAIN: 	 Epoch: 17 	 Loss: -0.003311855749676137
+TRAIN: 	 Epoch: 17 	 Loss: -0.003255778083500142
+TRAIN: 	 Epoch: 17 	 Loss: -0.0032649871845933376
+TRAIN: 	 Epoch: 17 	 Loss: -0.0032894514681009405
+VALD: 	 Epoch: 17 	 Loss: -0.003367883386090398
+VALD: 	 Epoch: 17 	 Loss: -0.004739166353829205
+VALD: 	 Epoch: 17 	 Loss: -0.005326743160064022
+VALD: 	 Epoch: 17 	 Loss: -0.005149738338893046
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 17
+train_loss -0.0032894514681009405
+val_loss -0.005149738338893046
+{'min_val_epoch': 17, 'min_val_loss': -0.005149738338893046}
+******************************
+TRAIN: 	 Epoch: 18 	 Loss: -0.004841008689254522
+TRAIN: 	 Epoch: 18 	 Loss: -0.005042792996391654
+TRAIN: 	 Epoch: 18 	 Loss: -0.00494783263032635
+TRAIN: 	 Epoch: 18 	 Loss: -0.004310216580051929
+TRAIN: 	 Epoch: 18 	 Loss: -0.0031519788084551693
+TRAIN: 	 Epoch: 18 	 Loss: -0.0030236795040157935
+TRAIN: 	 Epoch: 18 	 Loss: -0.0031188903542767677
+TRAIN: 	 Epoch: 18 	 Loss: -0.0033052194776246324
+TRAIN: 	 Epoch: 18 	 Loss: -0.0035165314588488806
+TRAIN: 	 Epoch: 18 	 Loss: -0.0036581129883416
+TRAIN: 	 Epoch: 18 	 Loss: -0.0037808323130858216
+TRAIN: 	 Epoch: 18 	 Loss: -0.003813122952124104
+TRAIN: 	 Epoch: 18 	 Loss: -0.0035045572283427017
+TRAIN: 	 Epoch: 18 	 Loss: -0.0032374748999635422
+TRAIN: 	 Epoch: 18 	 Loss: -0.003184741711205182
+TRAIN: 	 Epoch: 18 	 Loss: -0.0032220968341789558
+TRAIN: 	 Epoch: 18 	 Loss: -0.0032635660141805242
+VALD: 	 Epoch: 18 	 Loss: -0.0038698487915098667
+VALD: 	 Epoch: 18 	 Loss: -0.005237797973677516
+VALD: 	 Epoch: 18 	 Loss: -0.005789009854197502
+VALD: 	 Epoch: 18 	 Loss: -0.005548514648825822
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 18
+train_loss -0.0032635660141805242
+val_loss -0.005548514648825822
+{'min_val_epoch': 18, 'min_val_loss': -0.005548514648825822}
+******************************
+TRAIN: 	 Epoch: 19 	 Loss: -0.005186755675822496
+TRAIN: 	 Epoch: 19 	 Loss: -0.005212784977629781
+TRAIN: 	 Epoch: 19 	 Loss: -0.005012669134885073
+TRAIN: 	 Epoch: 19 	 Loss: -0.004999680444598198
+TRAIN: 	 Epoch: 19 	 Loss: -0.004825489781796932
+TRAIN: 	 Epoch: 19 	 Loss: -0.004348900984041393
+TRAIN: 	 Epoch: 19 	 Loss: -0.0042000453852649245
+TRAIN: 	 Epoch: 19 	 Loss: -0.0041900429932866246
+TRAIN: 	 Epoch: 19 	 Loss: -0.00429788275828792
+TRAIN: 	 Epoch: 19 	 Loss: -0.00441091728862375
+TRAIN: 	 Epoch: 19 	 Loss: -0.004552173280072483
+TRAIN: 	 Epoch: 19 	 Loss: -0.004596804947747539
+TRAIN: 	 Epoch: 19 	 Loss: -0.0041383088369352315
+TRAIN: 	 Epoch: 19 	 Loss: -0.003849749960603991
+TRAIN: 	 Epoch: 19 	 Loss: -0.003736326276945571
+TRAIN: 	 Epoch: 19 	 Loss: -0.0037032104082754813
+TRAIN: 	 Epoch: 19 	 Loss: -0.003716659725107478
+VALD: 	 Epoch: 19 	 Loss: -0.0035828358959406614
+VALD: 	 Epoch: 19 	 Loss: -0.004495853907428682
+VALD: 	 Epoch: 19 	 Loss: -0.005019209425275524
+VALD: 	 Epoch: 19 	 Loss: -0.004831436032544591
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 19
+train_loss -0.003716659725107478
+val_loss -0.004831436032544591
+{'min_val_epoch': 18, 'min_val_loss': -0.005548514648825822}
+******************************
+TRAIN: 	 Epoch: 20 	 Loss: -0.004909838084131479
+TRAIN: 	 Epoch: 20 	 Loss: -0.004724856466054916
+TRAIN: 	 Epoch: 20 	 Loss: -0.004899271763861179
+TRAIN: 	 Epoch: 20 	 Loss: -0.004906286369077861
+TRAIN: 	 Epoch: 20 	 Loss: -0.00495065301656723
+TRAIN: 	 Epoch: 20 	 Loss: -0.005030353864034017
+TRAIN: 	 Epoch: 20 	 Loss: -0.005007998286081212
+TRAIN: 	 Epoch: 20 	 Loss: -0.004498987138504162
+TRAIN: 	 Epoch: 20 	 Loss: -0.004329394885442323
+TRAIN: 	 Epoch: 20 	 Loss: -0.004377042758278549
+TRAIN: 	 Epoch: 20 	 Loss: -0.004503157307309183
+TRAIN: 	 Epoch: 20 	 Loss: -0.004615865511974941
+TRAIN: 	 Epoch: 20 	 Loss: -0.004686644712749582
+TRAIN: 	 Epoch: 20 	 Loss: -0.004778301592783204
+TRAIN: 	 Epoch: 20 	 Loss: -0.004760729537035028
+TRAIN: 	 Epoch: 20 	 Loss: -0.004622260195901617
+TRAIN: 	 Epoch: 20 	 Loss: -0.004543883203895706
+VALD: 	 Epoch: 20 	 Loss: -0.0035271858796477318
+VALD: 	 Epoch: 20 	 Loss: -0.004397950833663344
+VALD: 	 Epoch: 20 	 Loss: -0.0048188876050213976
+VALD: 	 Epoch: 20 	 Loss: -0.004667318152810285
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 20
+train_loss -0.004543883203895706
+val_loss -0.004667318152810285
+{'min_val_epoch': 18, 'min_val_loss': -0.005548514648825822}
+******************************
+TRAIN: 	 Epoch: 21 	 Loss: -0.0045870207250118256
+TRAIN: 	 Epoch: 21 	 Loss: -0.004691360285505652
+TRAIN: 	 Epoch: 21 	 Loss: -0.004876614703486363
+TRAIN: 	 Epoch: 21 	 Loss: -0.005253306240774691
+TRAIN: 	 Epoch: 21 	 Loss: -0.005404843389987946
+TRAIN: 	 Epoch: 21 	 Loss: -0.00533048203215003
+TRAIN: 	 Epoch: 21 	 Loss: -0.004805007284241063
+TRAIN: 	 Epoch: 21 	 Loss: -0.004437891009729356
+TRAIN: 	 Epoch: 21 	 Loss: -0.0043999033773110974
+TRAIN: 	 Epoch: 21 	 Loss: -0.00440890253521502
+TRAIN: 	 Epoch: 21 	 Loss: -0.004502626262943853
+TRAIN: 	 Epoch: 21 	 Loss: -0.004641989284815888
+TRAIN: 	 Epoch: 21 	 Loss: -0.004707474297342392
+TRAIN: 	 Epoch: 21 	 Loss: -0.004786540621093341
+TRAIN: 	 Epoch: 21 	 Loss: -0.004800731223076582
+TRAIN: 	 Epoch: 21 	 Loss: -0.004745769023429602
+TRAIN: 	 Epoch: 21 	 Loss: -0.004712078409890334
+VALD: 	 Epoch: 21 	 Loss: -0.004169401712715626
+VALD: 	 Epoch: 21 	 Loss: -0.005640561925247312
+VALD: 	 Epoch: 21 	 Loss: -0.006205905694514513
+VALD: 	 Epoch: 21 	 Loss: -0.005982175201712968
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 21
+train_loss -0.004712078409890334
+val_loss -0.005982175201712968
+{'min_val_epoch': 21, 'min_val_loss': -0.005982175201712968}
+******************************
+TRAIN: 	 Epoch: 22 	 Loss: -0.005196156911551952
+TRAIN: 	 Epoch: 22 	 Loss: -0.005266673397272825
+TRAIN: 	 Epoch: 22 	 Loss: -0.0052583518748482065
+TRAIN: 	 Epoch: 22 	 Loss: -0.0053009451366961
+TRAIN: 	 Epoch: 22 	 Loss: -0.004759131744503975
+TRAIN: 	 Epoch: 22 	 Loss: -0.004034207318909466
+TRAIN: 	 Epoch: 22 	 Loss: -0.004024424756477986
+TRAIN: 	 Epoch: 22 	 Loss: -0.004166360333329067
+TRAIN: 	 Epoch: 22 	 Loss: -0.004192495227067007
+TRAIN: 	 Epoch: 22 	 Loss: -0.004337878455407918
+TRAIN: 	 Epoch: 22 	 Loss: -0.004520289197733457
+TRAIN: 	 Epoch: 22 	 Loss: -0.004556835726058732
+TRAIN: 	 Epoch: 22 	 Loss: -0.004591669511193266
+TRAIN: 	 Epoch: 22 	 Loss: -0.004484848618241293
+TRAIN: 	 Epoch: 22 	 Loss: -0.004371819008762638
+TRAIN: 	 Epoch: 22 	 Loss: -0.004374403375550173
+TRAIN: 	 Epoch: 22 	 Loss: -0.004395157719651858
+VALD: 	 Epoch: 22 	 Loss: -0.004349851980805397
+VALD: 	 Epoch: 22 	 Loss: -0.005937295267358422
+VALD: 	 Epoch: 22 	 Loss: -0.006570843824495872
+VALD: 	 Epoch: 22 	 Loss: -0.006330516167029649
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 22
+train_loss -0.004395157719651858
+val_loss -0.006330516167029649
+{'min_val_epoch': 22, 'min_val_loss': -0.006330516167029649}
+******************************
+TRAIN: 	 Epoch: 23 	 Loss: -0.005793609190732241
+TRAIN: 	 Epoch: 23 	 Loss: -0.005817644065245986
+TRAIN: 	 Epoch: 23 	 Loss: -0.005720111541450024
+TRAIN: 	 Epoch: 23 	 Loss: -0.005789551301859319
+TRAIN: 	 Epoch: 23 	 Loss: -0.005871610715985298
+TRAIN: 	 Epoch: 23 	 Loss: -0.005590811061362426
+TRAIN: 	 Epoch: 23 	 Loss: -0.004997708751553935
+TRAIN: 	 Epoch: 23 	 Loss: -0.0047519606741843745
+TRAIN: 	 Epoch: 23 	 Loss: -0.0047745950804609395
+TRAIN: 	 Epoch: 23 	 Loss: -0.004867829929571599
+TRAIN: 	 Epoch: 23 	 Loss: -0.005003839720633219
+TRAIN: 	 Epoch: 23 	 Loss: -0.005063334625447169
+TRAIN: 	 Epoch: 23 	 Loss: -0.005127937989667631
+TRAIN: 	 Epoch: 23 	 Loss: -0.0051402065021518084
+TRAIN: 	 Epoch: 23 	 Loss: -0.005127141741104424
+TRAIN: 	 Epoch: 23 	 Loss: -0.004975541720341425
+TRAIN: 	 Epoch: 23 	 Loss: -0.0049129100304774265
+VALD: 	 Epoch: 23 	 Loss: -0.003203716827556491
+VALD: 	 Epoch: 23 	 Loss: -0.004240814014337957
+VALD: 	 Epoch: 23 	 Loss: -0.004760124798243244
+VALD: 	 Epoch: 23 	 Loss: -0.004603784122390899
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 23
+train_loss -0.0049129100304774265
+val_loss -0.004603784122390899
+{'min_val_epoch': 22, 'min_val_loss': -0.006330516167029649}
+******************************
+TRAIN: 	 Epoch: 24 	 Loss: -0.004683973267674446
+TRAIN: 	 Epoch: 24 	 Loss: -0.00533787184394896
+TRAIN: 	 Epoch: 24 	 Loss: -0.005638807856788238
+TRAIN: 	 Epoch: 24 	 Loss: -0.005696109612472355
+TRAIN: 	 Epoch: 24 	 Loss: -0.0058057083748281006
+TRAIN: 	 Epoch: 24 	 Loss: -0.005812653107568622
+TRAIN: 	 Epoch: 24 	 Loss: -0.0055951027066579884
+TRAIN: 	 Epoch: 24 	 Loss: -0.005230992683209479
+TRAIN: 	 Epoch: 24 	 Loss: -0.005047910484588808
+TRAIN: 	 Epoch: 24 	 Loss: -0.0049880859442055225
+TRAIN: 	 Epoch: 24 	 Loss: -0.005067867353897203
+TRAIN: 	 Epoch: 24 	 Loss: -0.005109060400476058
+TRAIN: 	 Epoch: 24 	 Loss: -0.005260949273808644
+TRAIN: 	 Epoch: 24 	 Loss: -0.005284057131835392
+TRAIN: 	 Epoch: 24 	 Loss: -0.0051892667387922605
+TRAIN: 	 Epoch: 24 	 Loss: -0.005110561934998259
+TRAIN: 	 Epoch: 24 	 Loss: -0.005098608788102865
+VALD: 	 Epoch: 24 	 Loss: -0.0047037359327077866
+VALD: 	 Epoch: 24 	 Loss: -0.006007628282532096
+VALD: 	 Epoch: 24 	 Loss: -0.006523750411967437
+VALD: 	 Epoch: 24 	 Loss: -0.006347474818696043
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 24
+train_loss -0.005098608788102865
+val_loss -0.006347474818696043
+{'min_val_epoch': 24, 'min_val_loss': -0.006347474818696043}
+******************************
+TRAIN: 	 Epoch: 25 	 Loss: -0.005892497953027487
+TRAIN: 	 Epoch: 25 	 Loss: -0.0058352272026240826
+TRAIN: 	 Epoch: 25 	 Loss: -0.005949707080920537
+TRAIN: 	 Epoch: 25 	 Loss: -0.005910420324653387
+TRAIN: 	 Epoch: 25 	 Loss: -0.0055847372859716415
+TRAIN: 	 Epoch: 25 	 Loss: -0.005366969543198745
+TRAIN: 	 Epoch: 25 	 Loss: -0.005340886701430593
+TRAIN: 	 Epoch: 25 	 Loss: -0.005312727764248848
+TRAIN: 	 Epoch: 25 	 Loss: -0.0053751808591187
+TRAIN: 	 Epoch: 25 	 Loss: -0.005393073288723826
+TRAIN: 	 Epoch: 25 	 Loss: -0.005344285375692628
+TRAIN: 	 Epoch: 25 	 Loss: -0.005224677346025904
+TRAIN: 	 Epoch: 25 	 Loss: -0.005149606292924056
+TRAIN: 	 Epoch: 25 	 Loss: -0.0051922487494136605
+TRAIN: 	 Epoch: 25 	 Loss: -0.005287356053789456
+TRAIN: 	 Epoch: 25 	 Loss: -0.005321316129993647
+TRAIN: 	 Epoch: 25 	 Loss: -0.005324456756087867
+VALD: 	 Epoch: 25 	 Loss: -0.005301007069647312
+VALD: 	 Epoch: 25 	 Loss: -0.0069204699248075485
+VALD: 	 Epoch: 25 	 Loss: -0.00759687243650357
+VALD: 	 Epoch: 25 	 Loss: -0.0073036255236871225
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 25
+train_loss -0.005324456756087867
+val_loss -0.0073036255236871225
+{'min_val_epoch': 25, 'min_val_loss': -0.0073036255236871225}
+******************************
+TRAIN: 	 Epoch: 26 	 Loss: -0.006795079447329044
+TRAIN: 	 Epoch: 26 	 Loss: -0.007034921087324619
+TRAIN: 	 Epoch: 26 	 Loss: -0.006989135717352231
+TRAIN: 	 Epoch: 26 	 Loss: -0.006918312981724739
+TRAIN: 	 Epoch: 26 	 Loss: -0.006667650584131479
+TRAIN: 	 Epoch: 26 	 Loss: -0.006673790824910005
+TRAIN: 	 Epoch: 26 	 Loss: -0.006521255310092654
+TRAIN: 	 Epoch: 26 	 Loss: -0.006075210083508864
+TRAIN: 	 Epoch: 26 	 Loss: -0.005882180890896254
+TRAIN: 	 Epoch: 26 	 Loss: -0.005839259526692331
+TRAIN: 	 Epoch: 26 	 Loss: -0.005868272707712921
+TRAIN: 	 Epoch: 26 	 Loss: -0.005961613593778263
+TRAIN: 	 Epoch: 26 	 Loss: -0.006063888834502835
+TRAIN: 	 Epoch: 26 	 Loss: -0.006071406200395099
+TRAIN: 	 Epoch: 26 	 Loss: -0.006079080716396372
+TRAIN: 	 Epoch: 26 	 Loss: -0.00600229472911451
+TRAIN: 	 Epoch: 26 	 Loss: -0.005926885874941945
+VALD: 	 Epoch: 26 	 Loss: -0.0044662319123744965
+VALD: 	 Epoch: 26 	 Loss: -0.00547629501670599
+VALD: 	 Epoch: 26 	 Loss: -0.005923129462947448
+VALD: 	 Epoch: 26 	 Loss: -0.005616065389857797
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 26
+train_loss -0.005926885874941945
+val_loss -0.005616065389857797
+{'min_val_epoch': 25, 'min_val_loss': -0.0073036255236871225}
+******************************
+TRAIN: 	 Epoch: 27 	 Loss: -0.006106025539338589
+TRAIN: 	 Epoch: 27 	 Loss: -0.006709187524393201
+TRAIN: 	 Epoch: 27 	 Loss: -0.006554530933499336
+TRAIN: 	 Epoch: 27 	 Loss: -0.0063966012094169855
+TRAIN: 	 Epoch: 27 	 Loss: -0.005987615697085858
+TRAIN: 	 Epoch: 27 	 Loss: -0.005442049431925018
+TRAIN: 	 Epoch: 27 	 Loss: -0.0053347826137074405
+TRAIN: 	 Epoch: 27 	 Loss: -0.00544928660383448
+TRAIN: 	 Epoch: 27 	 Loss: -0.005548620286087195
+TRAIN: 	 Epoch: 27 	 Loss: -0.0056686620227992535
+TRAIN: 	 Epoch: 27 	 Loss: -0.00573400336063721
+TRAIN: 	 Epoch: 27 	 Loss: -0.005765404280585547
+TRAIN: 	 Epoch: 27 	 Loss: -0.005698588927491353
+TRAIN: 	 Epoch: 27 	 Loss: -0.005610059015452862
+TRAIN: 	 Epoch: 27 	 Loss: -0.005604924882451693
+TRAIN: 	 Epoch: 27 	 Loss: -0.005624166165944189
+TRAIN: 	 Epoch: 27 	 Loss: -0.005650357131592252
+VALD: 	 Epoch: 27 	 Loss: -0.0056789349764585495
+VALD: 	 Epoch: 27 	 Loss: -0.007157777436077595
+VALD: 	 Epoch: 27 	 Loss: -0.007767243931690852
+VALD: 	 Epoch: 27 	 Loss: -0.007467610393455643
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 27
+train_loss -0.005650357131592252
+val_loss -0.007467610393455643
+{'min_val_epoch': 27, 'min_val_loss': -0.007467610393455643}
+******************************
+TRAIN: 	 Epoch: 28 	 Loss: -0.006357584148645401
+TRAIN: 	 Epoch: 28 	 Loss: -0.00670763710513711
+TRAIN: 	 Epoch: 28 	 Loss: -0.0065087998906771345
+TRAIN: 	 Epoch: 28 	 Loss: -0.006287452764809132
+TRAIN: 	 Epoch: 28 	 Loss: -0.00568871614523232
+TRAIN: 	 Epoch: 28 	 Loss: -0.005362711846828461
+TRAIN: 	 Epoch: 28 	 Loss: -0.005438145981835467
+TRAIN: 	 Epoch: 28 	 Loss: -0.00557437731185928
+TRAIN: 	 Epoch: 28 	 Loss: -0.005819522517008914
+TRAIN: 	 Epoch: 28 	 Loss: -0.005870056338608265
+TRAIN: 	 Epoch: 28 	 Loss: -0.00603217085484754
+TRAIN: 	 Epoch: 28 	 Loss: -0.006118107819929719
+TRAIN: 	 Epoch: 28 	 Loss: -0.0057946952561346386
+TRAIN: 	 Epoch: 28 	 Loss: -0.005415157367159347
+TRAIN: 	 Epoch: 28 	 Loss: -0.0053236015936514985
+TRAIN: 	 Epoch: 28 	 Loss: -0.005349514876797912
+TRAIN: 	 Epoch: 28 	 Loss: -0.005384034097942552
+VALD: 	 Epoch: 28 	 Loss: -0.003672111313790083
+VALD: 	 Epoch: 28 	 Loss: -0.005669391481205821
+VALD: 	 Epoch: 28 	 Loss: -0.006492075355102618
+VALD: 	 Epoch: 28 	 Loss: -0.006190290351113873
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 28
+train_loss -0.005384034097942552
+val_loss -0.006190290351113873
+{'min_val_epoch': 27, 'min_val_loss': -0.007467610393455643}
+******************************
+TRAIN: 	 Epoch: 29 	 Loss: -0.006862505339086056
+TRAIN: 	 Epoch: 29 	 Loss: -0.00716582196764648
+TRAIN: 	 Epoch: 29 	 Loss: -0.00720619239533941
+TRAIN: 	 Epoch: 29 	 Loss: -0.006914059282280505
+TRAIN: 	 Epoch: 29 	 Loss: -0.006459966022521258
+TRAIN: 	 Epoch: 29 	 Loss: -0.0061015827426066
+TRAIN: 	 Epoch: 29 	 Loss: -0.0059952447190880775
+TRAIN: 	 Epoch: 29 	 Loss: -0.005989914061501622
+TRAIN: 	 Epoch: 29 	 Loss: -0.005944183510210779
+TRAIN: 	 Epoch: 29 	 Loss: -0.006093223579227924
+TRAIN: 	 Epoch: 29 	 Loss: -0.006240614181892438
+TRAIN: 	 Epoch: 29 	 Loss: -0.006275805605885883
+TRAIN: 	 Epoch: 29 	 Loss: -0.006221354545022433
+TRAIN: 	 Epoch: 29 	 Loss: -0.006148321154926505
+TRAIN: 	 Epoch: 29 	 Loss: -0.006165714934468269
+TRAIN: 	 Epoch: 29 	 Loss: -0.006149789929622784
+TRAIN: 	 Epoch: 29 	 Loss: -0.0061218051493845205
+VALD: 	 Epoch: 29 	 Loss: -0.005312335677444935
+VALD: 	 Epoch: 29 	 Loss: -0.00694950670003891
+VALD: 	 Epoch: 29 	 Loss: -0.007646419728795688
+VALD: 	 Epoch: 29 	 Loss: -0.0073977548205210065
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 29
+train_loss -0.0061218051493845205
+val_loss -0.0073977548205210065
+{'min_val_epoch': 27, 'min_val_loss': -0.007467610393455643}
+******************************
+TRAIN: 	 Epoch: 30 	 Loss: -0.0068503874354064465
+TRAIN: 	 Epoch: 30 	 Loss: -0.006790101062506437
+TRAIN: 	 Epoch: 30 	 Loss: -0.007007300232847531
+TRAIN: 	 Epoch: 30 	 Loss: -0.006786857498809695
+TRAIN: 	 Epoch: 30 	 Loss: -0.006340312492102385
+TRAIN: 	 Epoch: 30 	 Loss: -0.005487345314274232
+TRAIN: 	 Epoch: 30 	 Loss: -0.00531994119020445
+TRAIN: 	 Epoch: 30 	 Loss: -0.0052983080968260765
+TRAIN: 	 Epoch: 30 	 Loss: -0.0054162247106432915
+TRAIN: 	 Epoch: 30 	 Loss: -0.005539040174335241
+TRAIN: 	 Epoch: 30 	 Loss: -0.005616568198258226
+TRAIN: 	 Epoch: 30 	 Loss: -0.005747387224497895
+TRAIN: 	 Epoch: 30 	 Loss: -0.005828824718124592
+TRAIN: 	 Epoch: 30 	 Loss: -0.005809669249824115
+TRAIN: 	 Epoch: 30 	 Loss: -0.005683394676695267
+TRAIN: 	 Epoch: 30 	 Loss: -0.005645082797855139
+TRAIN: 	 Epoch: 30 	 Loss: -0.005686938099450234
+VALD: 	 Epoch: 30 	 Loss: -0.005506501998752356
+VALD: 	 Epoch: 30 	 Loss: -0.007036960916593671
+VALD: 	 Epoch: 30 	 Loss: -0.007668029361714919
+VALD: 	 Epoch: 30 	 Loss: -0.00742258021455563
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 30
+train_loss -0.005686938099450234
+val_loss -0.00742258021455563
+{'min_val_epoch': 27, 'min_val_loss': -0.007467610393455643}
+******************************
+TRAIN: 	 Epoch: 31 	 Loss: -0.007009199820458889
+TRAIN: 	 Epoch: 31 	 Loss: -0.007033912232145667
+TRAIN: 	 Epoch: 31 	 Loss: -0.006830425312121709
+TRAIN: 	 Epoch: 31 	 Loss: -0.006907188449986279
+TRAIN: 	 Epoch: 31 	 Loss: -0.007031461969017982
+TRAIN: 	 Epoch: 31 	 Loss: -0.007101959160839518
+TRAIN: 	 Epoch: 31 	 Loss: -0.006859916129282543
+TRAIN: 	 Epoch: 31 	 Loss: -0.006268382625421509
+TRAIN: 	 Epoch: 31 	 Loss: -0.006061831618555718
+TRAIN: 	 Epoch: 31 	 Loss: -0.006121990154497325
+TRAIN: 	 Epoch: 31 	 Loss: -0.0061642799992114305
+TRAIN: 	 Epoch: 31 	 Loss: -0.006248205221102883
+TRAIN: 	 Epoch: 31 	 Loss: -0.006354600531407273
+TRAIN: 	 Epoch: 31 	 Loss: -0.006405965441704861
+TRAIN: 	 Epoch: 31 	 Loss: -0.006417674648885926
+TRAIN: 	 Epoch: 31 	 Loss: -0.0063874201296130195
+TRAIN: 	 Epoch: 31 	 Loss: -0.006298611702566797
+VALD: 	 Epoch: 31 	 Loss: -0.005081376060843468
+VALD: 	 Epoch: 31 	 Loss: -0.006606619339436293
+VALD: 	 Epoch: 31 	 Loss: -0.007182143007715543
+VALD: 	 Epoch: 31 	 Loss: -0.006871255096085295
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 31
+train_loss -0.006298611702566797
+val_loss -0.006871255096085295
+{'min_val_epoch': 27, 'min_val_loss': -0.007467610393455643}
+******************************
+TRAIN: 	 Epoch: 32 	 Loss: -0.007287303917109966
+TRAIN: 	 Epoch: 32 	 Loss: -0.007214637007564306
+TRAIN: 	 Epoch: 32 	 Loss: -0.007156513320902984
+TRAIN: 	 Epoch: 32 	 Loss: -0.00747379963286221
+TRAIN: 	 Epoch: 32 	 Loss: -0.007328767422586679
+TRAIN: 	 Epoch: 32 	 Loss: -0.007042402867227793
+TRAIN: 	 Epoch: 32 	 Loss: -0.006722574587911367
+TRAIN: 	 Epoch: 32 	 Loss: -0.006422069331165403
+TRAIN: 	 Epoch: 32 	 Loss: -0.006355185113433335
+TRAIN: 	 Epoch: 32 	 Loss: -0.006292255595326424
+TRAIN: 	 Epoch: 32 	 Loss: -0.006399443923411044
+TRAIN: 	 Epoch: 32 	 Loss: -0.006497254323524733
+TRAIN: 	 Epoch: 32 	 Loss: -0.006523799760123858
+TRAIN: 	 Epoch: 32 	 Loss: -0.00653161747114999
+TRAIN: 	 Epoch: 32 	 Loss: -0.006521136903514465
+TRAIN: 	 Epoch: 32 	 Loss: -0.006377920653903857
+TRAIN: 	 Epoch: 32 	 Loss: -0.006290890078878764
+VALD: 	 Epoch: 32 	 Loss: -0.004431425593793392
+VALD: 	 Epoch: 32 	 Loss: -0.005888059735298157
+VALD: 	 Epoch: 32 	 Loss: -0.006492302753031254
+VALD: 	 Epoch: 32 	 Loss: -0.006286712939629774
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 32
+train_loss -0.006290890078878764
+val_loss -0.006286712939629774
+{'min_val_epoch': 27, 'min_val_loss': -0.007467610393455643}
+******************************
+TRAIN: 	 Epoch: 33 	 Loss: -0.005791338160634041
+TRAIN: 	 Epoch: 33 	 Loss: -0.006248904392123222
+TRAIN: 	 Epoch: 33 	 Loss: -0.006488290304938952
+TRAIN: 	 Epoch: 33 	 Loss: -0.00683116028085351
+TRAIN: 	 Epoch: 33 	 Loss: -0.006971369963139296
+TRAIN: 	 Epoch: 33 	 Loss: -0.007080787559971213
+TRAIN: 	 Epoch: 33 	 Loss: -0.007063118208731923
+TRAIN: 	 Epoch: 33 	 Loss: -0.006622248300118372
+TRAIN: 	 Epoch: 33 	 Loss: -0.006271295585773057
+TRAIN: 	 Epoch: 33 	 Loss: -0.006226879195310175
+TRAIN: 	 Epoch: 33 	 Loss: -0.006288464879617095
+TRAIN: 	 Epoch: 33 	 Loss: -0.006331438489723951
+TRAIN: 	 Epoch: 33 	 Loss: -0.006456041690678551
+TRAIN: 	 Epoch: 33 	 Loss: -0.00650637355699603
+TRAIN: 	 Epoch: 33 	 Loss: -0.00656046139386793
+TRAIN: 	 Epoch: 33 	 Loss: -0.0065264433942502365
+TRAIN: 	 Epoch: 33 	 Loss: -0.006485984576019374
+VALD: 	 Epoch: 33 	 Loss: -0.005484787747263908
+VALD: 	 Epoch: 33 	 Loss: -0.007118566893041134
+VALD: 	 Epoch: 33 	 Loss: -0.007830812906225523
+VALD: 	 Epoch: 33 	 Loss: -0.0075690156209492635
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 33
+train_loss -0.006485984576019374
+val_loss -0.0075690156209492635
+{'min_val_epoch': 33, 'min_val_loss': -0.0075690156209492635}
+******************************
+TRAIN: 	 Epoch: 34 	 Loss: -0.00750197097659111
+TRAIN: 	 Epoch: 34 	 Loss: -0.007440716028213501
+TRAIN: 	 Epoch: 34 	 Loss: -0.0073949106348057585
+TRAIN: 	 Epoch: 34 	 Loss: -0.007416734588332474
+TRAIN: 	 Epoch: 34 	 Loss: -0.007221922278404236
+TRAIN: 	 Epoch: 34 	 Loss: -0.006875165893385808
+TRAIN: 	 Epoch: 34 	 Loss: -0.006501826723771436
+TRAIN: 	 Epoch: 34 	 Loss: -0.0064901558216661215
+TRAIN: 	 Epoch: 34 	 Loss: -0.006546995602548122
+TRAIN: 	 Epoch: 34 	 Loss: -0.006680395919829607
+TRAIN: 	 Epoch: 34 	 Loss: -0.006800607016140764
+TRAIN: 	 Epoch: 34 	 Loss: -0.006859066663309932
+TRAIN: 	 Epoch: 34 	 Loss: -0.00698152485375221
+TRAIN: 	 Epoch: 34 	 Loss: -0.006874636048451066
+TRAIN: 	 Epoch: 34 	 Loss: -0.006664560378218691
+TRAIN: 	 Epoch: 34 	 Loss: -0.006518481459352188
+TRAIN: 	 Epoch: 34 	 Loss: -0.006504307642127528
+VALD: 	 Epoch: 34 	 Loss: -0.005588466767221689
+VALD: 	 Epoch: 34 	 Loss: -0.006718804826959968
+VALD: 	 Epoch: 34 	 Loss: -0.00728247423345844
+VALD: 	 Epoch: 34 	 Loss: -0.007028759953504551
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 34
+train_loss -0.006504307642127528
+val_loss -0.007028759953504551
+{'min_val_epoch': 33, 'min_val_loss': -0.0075690156209492635}
+******************************
+TRAIN: 	 Epoch: 35 	 Loss: -0.007679253816604614
+TRAIN: 	 Epoch: 35 	 Loss: -0.0077910772524774075
+TRAIN: 	 Epoch: 35 	 Loss: -0.008046364101270834
+TRAIN: 	 Epoch: 35 	 Loss: -0.00790366472210735
+TRAIN: 	 Epoch: 35 	 Loss: -0.007697299867868423
+TRAIN: 	 Epoch: 35 	 Loss: -0.007255078526213765
+TRAIN: 	 Epoch: 35 	 Loss: -0.006701324767033968
+TRAIN: 	 Epoch: 35 	 Loss: -0.006539909372804686
+TRAIN: 	 Epoch: 35 	 Loss: -0.006610010517761111
+TRAIN: 	 Epoch: 35 	 Loss: -0.006711486191488802
+TRAIN: 	 Epoch: 35 	 Loss: -0.006835199321027507
+TRAIN: 	 Epoch: 35 	 Loss: -0.006909844058100134
+TRAIN: 	 Epoch: 35 	 Loss: -0.0069661980602317135
+TRAIN: 	 Epoch: 35 	 Loss: -0.006921455447029855
+TRAIN: 	 Epoch: 35 	 Loss: -0.0069424608877549565
+TRAIN: 	 Epoch: 35 	 Loss: -0.006887227980769239
+TRAIN: 	 Epoch: 35 	 Loss: -0.006858286476044944
+VALD: 	 Epoch: 35 	 Loss: -0.005360655952244997
+VALD: 	 Epoch: 35 	 Loss: -0.007397293811663985
+VALD: 	 Epoch: 35 	 Loss: -0.008175967416415611
+VALD: 	 Epoch: 35 	 Loss: -0.00787409122832521
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 35
+train_loss -0.006858286476044944
+val_loss -0.00787409122832521
+{'min_val_epoch': 35, 'min_val_loss': -0.00787409122832521}
+******************************
+TRAIN: 	 Epoch: 36 	 Loss: -0.007691160775721073
+TRAIN: 	 Epoch: 36 	 Loss: -0.007230702321976423
+TRAIN: 	 Epoch: 36 	 Loss: -0.00703210337087512
+TRAIN: 	 Epoch: 36 	 Loss: -0.006580257439054549
+TRAIN: 	 Epoch: 36 	 Loss: -0.005884576914831996
+TRAIN: 	 Epoch: 36 	 Loss: -0.005790386310157676
+TRAIN: 	 Epoch: 36 	 Loss: -0.00601044885947236
+TRAIN: 	 Epoch: 36 	 Loss: -0.006174381443997845
+TRAIN: 	 Epoch: 36 	 Loss: -0.006420305179845955
+TRAIN: 	 Epoch: 36 	 Loss: -0.006578111904673278
+TRAIN: 	 Epoch: 36 	 Loss: -0.006600425769151611
+TRAIN: 	 Epoch: 36 	 Loss: -0.006647488354550053
+TRAIN: 	 Epoch: 36 	 Loss: -0.0066302153460968
+TRAIN: 	 Epoch: 36 	 Loss: -0.006348038358347756
+TRAIN: 	 Epoch: 36 	 Loss: -0.006205574019501606
+TRAIN: 	 Epoch: 36 	 Loss: -0.006259631656575948
+TRAIN: 	 Epoch: 36 	 Loss: -0.006293322213671424
+VALD: 	 Epoch: 36 	 Loss: -0.00629522604867816
+VALD: 	 Epoch: 36 	 Loss: -0.007622664561495185
+VALD: 	 Epoch: 36 	 Loss: -0.008250737097114325
+VALD: 	 Epoch: 36 	 Loss: -0.007968779571517974
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 36
+train_loss -0.006293322213671424
+val_loss -0.007968779571517974
+{'min_val_epoch': 36, 'min_val_loss': -0.007968779571517974}
+******************************
+TRAIN: 	 Epoch: 37 	 Loss: -0.007196475751698017
+TRAIN: 	 Epoch: 37 	 Loss: -0.007560983300209045
+TRAIN: 	 Epoch: 37 	 Loss: -0.007923681599398455
+TRAIN: 	 Epoch: 37 	 Loss: -0.008108780020847917
+TRAIN: 	 Epoch: 37 	 Loss: -0.007856461871415376
+TRAIN: 	 Epoch: 37 	 Loss: -0.0073820803469667835
+TRAIN: 	 Epoch: 37 	 Loss: -0.006810703847025122
+TRAIN: 	 Epoch: 37 	 Loss: -0.006821551360189915
+TRAIN: 	 Epoch: 37 	 Loss: -0.006922946725454595
+TRAIN: 	 Epoch: 37 	 Loss: -0.007018257211893797
+TRAIN: 	 Epoch: 37 	 Loss: -0.00714331983842633
+TRAIN: 	 Epoch: 37 	 Loss: -0.007186889803657929
+TRAIN: 	 Epoch: 37 	 Loss: -0.007141368105434454
+TRAIN: 	 Epoch: 37 	 Loss: -0.0071401173315410104
+TRAIN: 	 Epoch: 37 	 Loss: -0.007071130940069755
+TRAIN: 	 Epoch: 37 	 Loss: -0.006889646698255092
+TRAIN: 	 Epoch: 37 	 Loss: -0.00682923976670612
+VALD: 	 Epoch: 37 	 Loss: -0.005617417395114899
+VALD: 	 Epoch: 37 	 Loss: -0.006791890598833561
+VALD: 	 Epoch: 37 	 Loss: -0.007327343026796977
+VALD: 	 Epoch: 37 	 Loss: -0.007115146119199589
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 37
+train_loss -0.00682923976670612
+val_loss -0.007115146119199589
+{'min_val_epoch': 36, 'min_val_loss': -0.007968779571517974}
+******************************
+TRAIN: 	 Epoch: 38 	 Loss: -0.007186980452388525
+TRAIN: 	 Epoch: 38 	 Loss: -0.0072922296822071075
+TRAIN: 	 Epoch: 38 	 Loss: -0.0071164644323289394
+TRAIN: 	 Epoch: 38 	 Loss: -0.007304451311938465
+TRAIN: 	 Epoch: 38 	 Loss: -0.007561519462615252
+TRAIN: 	 Epoch: 38 	 Loss: -0.007558722048997879
+TRAIN: 	 Epoch: 38 	 Loss: -0.007563120951609952
+TRAIN: 	 Epoch: 38 	 Loss: -0.007280134072061628
+TRAIN: 	 Epoch: 38 	 Loss: -0.0070177156788607436
+TRAIN: 	 Epoch: 38 	 Loss: -0.006914383312687278
+TRAIN: 	 Epoch: 38 	 Loss: -0.006972580978816206
+TRAIN: 	 Epoch: 38 	 Loss: -0.006987594650126994
+TRAIN: 	 Epoch: 38 	 Loss: -0.007073531321321542
+TRAIN: 	 Epoch: 38 	 Loss: -0.007139487557911447
+TRAIN: 	 Epoch: 38 	 Loss: -0.007183007895946503
+TRAIN: 	 Epoch: 38 	 Loss: -0.007135141582693905
+TRAIN: 	 Epoch: 38 	 Loss: -0.0070903415396583805
+VALD: 	 Epoch: 38 	 Loss: -0.004405463580042124
+VALD: 	 Epoch: 38 	 Loss: -0.006889549782499671
+VALD: 	 Epoch: 38 	 Loss: -0.007834701954076687
+VALD: 	 Epoch: 38 	 Loss: -0.007594505588927431
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 38
+train_loss -0.0070903415396583805
+val_loss -0.007594505588927431
+{'min_val_epoch': 36, 'min_val_loss': -0.007968779571517974}
+******************************
+TRAIN: 	 Epoch: 39 	 Loss: -0.008250800892710686
+TRAIN: 	 Epoch: 39 	 Loss: -0.008281192276626825
+TRAIN: 	 Epoch: 39 	 Loss: -0.008015000571807226
+TRAIN: 	 Epoch: 39 	 Loss: -0.008029924239963293
+TRAIN: 	 Epoch: 39 	 Loss: -0.007476360816508531
+TRAIN: 	 Epoch: 39 	 Loss: -0.006934936158359051
+TRAIN: 	 Epoch: 39 	 Loss: -0.006852534932217428
+TRAIN: 	 Epoch: 39 	 Loss: -0.006957874400541186
+TRAIN: 	 Epoch: 39 	 Loss: -0.007019333023991849
+TRAIN: 	 Epoch: 39 	 Loss: -0.0069844278041273355
+TRAIN: 	 Epoch: 39 	 Loss: -0.007021140645850788
+TRAIN: 	 Epoch: 39 	 Loss: -0.0070338783552870154
+TRAIN: 	 Epoch: 39 	 Loss: -0.007100649715329592
+TRAIN: 	 Epoch: 39 	 Loss: -0.007083711314148137
+TRAIN: 	 Epoch: 39 	 Loss: -0.007106970281650623
+TRAIN: 	 Epoch: 39 	 Loss: -0.006988099688896909
+TRAIN: 	 Epoch: 39 	 Loss: -0.006982691952902259
+VALD: 	 Epoch: 39 	 Loss: -0.004797458648681641
+VALD: 	 Epoch: 39 	 Loss: -0.006974104791879654
+VALD: 	 Epoch: 39 	 Loss: -0.007797234070797761
+VALD: 	 Epoch: 39 	 Loss: -0.0075350349058886015
+******************************
+Epoch: dwS-zara2-analytic-lam0p03-d0p2-analytic_beta10-seed0 : 39
+train_loss -0.006982691952902259
+val_loss -0.0075350349058886015
+{'min_val_epoch': 36, 'min_val_loss': -0.007968779571517974}
+******************************

@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Best dataset-wise safety tradeoff per scene using a simple sum of collision-rate, penetration, and MinDist-p10 improvements. Positive collision columns are better.}
+\label{tab:per-dataset-best}
+\begin{tabular}{lrrrrrr}
+\toprule
+Dataset & Selected loss & ADE ratio & FDE ratio & ColRate red. \% & Pen. red. \% & MinDist-p10 +\% \\
+\midrule
+eth & ecp & 1.068 & 1.106 & 29.63 & 21.06 & 7.90 \\
+hotel & hinge & 0.916 & 0.861 & 23.39 & 23.22 & 7.73 \\
+univ & inv & 0.992 & 0.990 & -0.22 & -0.01 & 0.26 \\
+zara1 & ttc & 0.992 & 0.985 & -0.18 & 2.39 & 0.36 \\
+zara2 & hinge & 1.018 & 1.034 & 3.69 & 4.67 & 1.07 \\
+\bottomrule
+\end{tabular}
+\end{table*}

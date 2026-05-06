@@ -1,0 +1,1128 @@
+******************************
+Training initiating....
+Namespace(input_size=2, output_size=5, n_stgcnn=1, n_txpcnn=5, kernel_size=3, obs_seq_len=8, pred_seq_len=12, dataset='univ', batch_size=128, num_epochs=40, clip_grad=None, lr=0.01, lr_sh_rate=150, use_lrschd=True, tag='dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0', seed=0, collision_loss='social_mask', lambda_col=0.1, d_min=0.3, ecp_k=10, analytic_beta=10.0, ttc_threshold=2.0, ttc_beta=5.0, d_group=0.5, mask_weight=0.1, base_loss='hinge')
+Processing Data .....
+Processing Data .....
+Data and model loaded
+Checkpoint dir: ./checkpoint/dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0/
+Training started ...
+TRAIN: 	 Epoch: 0 	 Loss: 0.015506760217249393
+TRAIN: 	 Epoch: 0 	 Loss: 0.01527645019814372
+TRAIN: 	 Epoch: 0 	 Loss: 0.015071756206452847
+TRAIN: 	 Epoch: 0 	 Loss: 0.014821763383224607
+TRAIN: 	 Epoch: 0 	 Loss: 0.014588120207190514
+TRAIN: 	 Epoch: 0 	 Loss: 0.014388043899089098
+TRAIN: 	 Epoch: 0 	 Loss: 0.014177410863339901
+TRAIN: 	 Epoch: 0 	 Loss: 0.01397060020826757
+TRAIN: 	 Epoch: 0 	 Loss: 0.013770468533039093
+TRAIN: 	 Epoch: 0 	 Loss: 0.01356913596391678
+TRAIN: 	 Epoch: 0 	 Loss: 0.01339206395840103
+TRAIN: 	 Epoch: 0 	 Loss: 0.013183637522161007
+TRAIN: 	 Epoch: 0 	 Loss: 0.012987889850941988
+TRAIN: 	 Epoch: 0 	 Loss: 0.012797028957200902
+TRAIN: 	 Epoch: 0 	 Loss: 0.012591322076817353
+TRAIN: 	 Epoch: 0 	 Loss: 0.012407583883032203
+TRAIN: 	 Epoch: 0 	 Loss: 0.012362534140805518
+VALD: 	 Epoch: 0 	 Loss: 0.014975820668041706
+VALD: 	 Epoch: 0 	 Loss: 0.013787390664219856
+VALD: 	 Epoch: 0 	 Loss: 0.014137092667321364
+VALD: 	 Epoch: 0 	 Loss: 0.013077596435323358
+VALD: 	 Epoch: 0 	 Loss: 0.012995591309835327
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 0
+train_loss 0.012362534140805518
+val_loss 0.012995591309835327
+{'min_val_epoch': 0, 'min_val_loss': 0.012995591309835327}
+******************************
+TRAIN: 	 Epoch: 1 	 Loss: 0.009237493388354778
+TRAIN: 	 Epoch: 1 	 Loss: 0.008977248799055815
+TRAIN: 	 Epoch: 1 	 Loss: 0.008803145649532476
+TRAIN: 	 Epoch: 1 	 Loss: 0.008610711665824056
+TRAIN: 	 Epoch: 1 	 Loss: 0.008441286068409682
+TRAIN: 	 Epoch: 1 	 Loss: 0.008303094267224273
+TRAIN: 	 Epoch: 1 	 Loss: 0.008204821098063673
+TRAIN: 	 Epoch: 1 	 Loss: 0.008027092670090497
+TRAIN: 	 Epoch: 1 	 Loss: 0.007892368827015162
+TRAIN: 	 Epoch: 1 	 Loss: 0.007746367389336229
+TRAIN: 	 Epoch: 1 	 Loss: 0.007635916413908655
+TRAIN: 	 Epoch: 1 	 Loss: 0.007534733546587328
+TRAIN: 	 Epoch: 1 	 Loss: 0.007375866604539065
+TRAIN: 	 Epoch: 1 	 Loss: 0.0072322288927223
+TRAIN: 	 Epoch: 1 	 Loss: 0.007125486899167299
+TRAIN: 	 Epoch: 1 	 Loss: 0.007014201575657353
+TRAIN: 	 Epoch: 1 	 Loss: 0.007007066382952967
+VALD: 	 Epoch: 1 	 Loss: 0.020069967955350876
+VALD: 	 Epoch: 1 	 Loss: 0.014145498629659414
+VALD: 	 Epoch: 1 	 Loss: 0.013252653802434603
+VALD: 	 Epoch: 1 	 Loss: 0.011568507296033204
+VALD: 	 Epoch: 1 	 Loss: 0.011671909352518477
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 1
+train_loss 0.007007066382952967
+val_loss 0.011671909352518477
+{'min_val_epoch': 1, 'min_val_loss': 0.011671909352518477}
+******************************
+TRAIN: 	 Epoch: 2 	 Loss: 0.005842807237058878
+TRAIN: 	 Epoch: 2 	 Loss: 0.005403094459325075
+TRAIN: 	 Epoch: 2 	 Loss: 0.005187714472413063
+TRAIN: 	 Epoch: 2 	 Loss: 0.005231070332229137
+TRAIN: 	 Epoch: 2 	 Loss: 0.005346622411161661
+TRAIN: 	 Epoch: 2 	 Loss: 0.0052762282236168785
+TRAIN: 	 Epoch: 2 	 Loss: 0.005092156651828971
+TRAIN: 	 Epoch: 2 	 Loss: 0.004878171603195369
+TRAIN: 	 Epoch: 2 	 Loss: 0.0047288651629868485
+TRAIN: 	 Epoch: 2 	 Loss: 0.00484035222325474
+TRAIN: 	 Epoch: 2 	 Loss: 0.004908269927413626
+TRAIN: 	 Epoch: 2 	 Loss: 0.0048579705762676895
+TRAIN: 	 Epoch: 2 	 Loss: 0.004772917886909384
+TRAIN: 	 Epoch: 2 	 Loss: 0.004646534266482506
+TRAIN: 	 Epoch: 2 	 Loss: 0.0045249258788923425
+TRAIN: 	 Epoch: 2 	 Loss: 0.004506231867708266
+TRAIN: 	 Epoch: 2 	 Loss: 0.004516897633355936
+VALD: 	 Epoch: 2 	 Loss: 0.03343244642019272
+VALD: 	 Epoch: 2 	 Loss: 0.026018889620900154
+VALD: 	 Epoch: 2 	 Loss: 0.024199188376466434
+VALD: 	 Epoch: 2 	 Loss: 0.022482512053102255
+VALD: 	 Epoch: 2 	 Loss: 0.023100408967935814
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 2
+train_loss 0.004516897633355936
+val_loss 0.023100408967935814
+{'min_val_epoch': 1, 'min_val_loss': 0.011671909352518477}
+******************************
+TRAIN: 	 Epoch: 3 	 Loss: 0.004662973340600729
+TRAIN: 	 Epoch: 3 	 Loss: 0.004406199790537357
+TRAIN: 	 Epoch: 3 	 Loss: 0.0038891591442128024
+TRAIN: 	 Epoch: 3 	 Loss: 0.003584721009247005
+TRAIN: 	 Epoch: 3 	 Loss: 0.0033195205964148045
+TRAIN: 	 Epoch: 3 	 Loss: 0.0037051767576485872
+TRAIN: 	 Epoch: 3 	 Loss: 0.004033887891897133
+TRAIN: 	 Epoch: 3 	 Loss: 0.004103054408915341
+TRAIN: 	 Epoch: 3 	 Loss: 0.004066023716910018
+TRAIN: 	 Epoch: 3 	 Loss: 0.003976250323466957
+TRAIN: 	 Epoch: 3 	 Loss: 0.003876227948983962
+TRAIN: 	 Epoch: 3 	 Loss: 0.0037065422511659563
+TRAIN: 	 Epoch: 3 	 Loss: 0.003781925797319183
+TRAIN: 	 Epoch: 3 	 Loss: 0.003971317932674927
+TRAIN: 	 Epoch: 3 	 Loss: 0.004034095924968521
+TRAIN: 	 Epoch: 3 	 Loss: 0.004009957687230781
+TRAIN: 	 Epoch: 3 	 Loss: 0.003994321027099512
+VALD: 	 Epoch: 3 	 Loss: 0.018140694126486778
+VALD: 	 Epoch: 3 	 Loss: 0.011246146634221077
+VALD: 	 Epoch: 3 	 Loss: 0.009804931934922934
+VALD: 	 Epoch: 3 	 Loss: 0.008234159846324474
+VALD: 	 Epoch: 3 	 Loss: 0.008267806695317322
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 3
+train_loss 0.003994321027099512
+val_loss 0.008267806695317322
+{'min_val_epoch': 3, 'min_val_loss': 0.008267806695317322}
+******************************
+TRAIN: 	 Epoch: 4 	 Loss: 0.0025978952180594206
+TRAIN: 	 Epoch: 4 	 Loss: 0.0020802494836971164
+TRAIN: 	 Epoch: 4 	 Loss: 0.0016909651070212324
+TRAIN: 	 Epoch: 4 	 Loss: 0.0016916731256060302
+TRAIN: 	 Epoch: 4 	 Loss: 0.001958721922710538
+TRAIN: 	 Epoch: 4 	 Loss: 0.002185507987936338
+TRAIN: 	 Epoch: 4 	 Loss: 0.0022162087594291995
+TRAIN: 	 Epoch: 4 	 Loss: 0.0021044215536676347
+TRAIN: 	 Epoch: 4 	 Loss: 0.0020382116134795877
+TRAIN: 	 Epoch: 4 	 Loss: 0.002088336646556854
+TRAIN: 	 Epoch: 4 	 Loss: 0.0022065329196100884
+TRAIN: 	 Epoch: 4 	 Loss: 0.0021654993761330843
+TRAIN: 	 Epoch: 4 	 Loss: 0.0020096813465128294
+TRAIN: 	 Epoch: 4 	 Loss: 0.0019028679286878156
+TRAIN: 	 Epoch: 4 	 Loss: 0.0018314996200691287
+TRAIN: 	 Epoch: 4 	 Loss: 0.0018076194546665647
+TRAIN: 	 Epoch: 4 	 Loss: 0.0018561296819965848
+VALD: 	 Epoch: 4 	 Loss: 0.010597889311611652
+VALD: 	 Epoch: 4 	 Loss: 0.005892943823710084
+VALD: 	 Epoch: 4 	 Loss: 0.004680802036697666
+VALD: 	 Epoch: 4 	 Loss: 0.0037903937918599695
+VALD: 	 Epoch: 4 	 Loss: 0.0037942539127367846
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 4
+train_loss 0.0018561296819965848
+val_loss 0.0037942539127367846
+{'min_val_epoch': 4, 'min_val_loss': 0.0037942539127367846}
+******************************
+TRAIN: 	 Epoch: 5 	 Loss: 0.0020759415347129107
+TRAIN: 	 Epoch: 5 	 Loss: 0.0016806181520223618
+TRAIN: 	 Epoch: 5 	 Loss: 0.001278593660875534
+TRAIN: 	 Epoch: 5 	 Loss: 0.0007834502976038493
+TRAIN: 	 Epoch: 5 	 Loss: 0.0008114713069517166
+TRAIN: 	 Epoch: 5 	 Loss: 0.0017018997120127703
+TRAIN: 	 Epoch: 5 	 Loss: 0.0023121605502508047
+TRAIN: 	 Epoch: 5 	 Loss: 0.00264183739272994
+TRAIN: 	 Epoch: 5 	 Loss: 0.0027589302982151923
+TRAIN: 	 Epoch: 5 	 Loss: 0.002770577176124789
+TRAIN: 	 Epoch: 5 	 Loss: 0.002648795026206327
+TRAIN: 	 Epoch: 5 	 Loss: 0.0024440934588104333
+TRAIN: 	 Epoch: 5 	 Loss: 0.002233779123903682
+TRAIN: 	 Epoch: 5 	 Loss: 0.002058710325010387
+TRAIN: 	 Epoch: 5 	 Loss: 0.001937080286249208
+TRAIN: 	 Epoch: 5 	 Loss: 0.002036517968917906
+TRAIN: 	 Epoch: 5 	 Loss: 0.0020407970145933318
+VALD: 	 Epoch: 5 	 Loss: 0.004009129013866186
+VALD: 	 Epoch: 5 	 Loss: 0.0021457517868839204
+VALD: 	 Epoch: 5 	 Loss: 0.001562525809276849
+VALD: 	 Epoch: 5 	 Loss: 0.0011597166758292587
+VALD: 	 Epoch: 5 	 Loss: 0.0012651665048357451
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 5
+train_loss 0.0020407970145933318
+val_loss 0.0012651665048357451
+{'min_val_epoch': 5, 'min_val_loss': 0.0012651665048357451}
+******************************
+TRAIN: 	 Epoch: 6 	 Loss: 0.0011846714187413454
+TRAIN: 	 Epoch: 6 	 Loss: 0.0006113225699664326
+TRAIN: 	 Epoch: 6 	 Loss: 0.00035634595284742926
+TRAIN: 	 Epoch: 6 	 Loss: 2.036547175521264e-05
+TRAIN: 	 Epoch: 6 	 Loss: 6.424666280508972e-05
+TRAIN: 	 Epoch: 6 	 Loss: 0.0009014597386946358
+TRAIN: 	 Epoch: 6 	 Loss: 0.0011845782059286389
+TRAIN: 	 Epoch: 6 	 Loss: 0.0012701616819867922
+TRAIN: 	 Epoch: 6 	 Loss: 0.0011927173363801558
+TRAIN: 	 Epoch: 6 	 Loss: 0.0010158193665120053
+TRAIN: 	 Epoch: 6 	 Loss: 0.0008974294618052558
+TRAIN: 	 Epoch: 6 	 Loss: 0.0007211862748590647
+TRAIN: 	 Epoch: 6 	 Loss: 0.0005587538485437668
+TRAIN: 	 Epoch: 6 	 Loss: 0.0007321793914992927
+TRAIN: 	 Epoch: 6 	 Loss: 0.0009872154577654632
+TRAIN: 	 Epoch: 6 	 Loss: 0.001092065672537501
+TRAIN: 	 Epoch: 6 	 Loss: 0.0010993718046260735
+VALD: 	 Epoch: 6 	 Loss: 0.003349290695041418
+VALD: 	 Epoch: 6 	 Loss: 0.001720772710541496
+VALD: 	 Epoch: 6 	 Loss: 0.0011754038229507084
+VALD: 	 Epoch: 6 	 Loss: 0.0007928083468868863
+VALD: 	 Epoch: 6 	 Loss: 0.0008494889152781018
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 6
+train_loss 0.0010993718046260735
+val_loss 0.0008494889152781018
+{'min_val_epoch': 6, 'min_val_loss': 0.0008494889152781018}
+******************************
+TRAIN: 	 Epoch: 7 	 Loss: 0.0012947253417223692
+TRAIN: 	 Epoch: 7 	 Loss: 0.0007426835582009517
+TRAIN: 	 Epoch: 7 	 Loss: 0.00037196541961748153
+TRAIN: 	 Epoch: 7 	 Loss: -1.919322312460281e-05
+TRAIN: 	 Epoch: 7 	 Loss: -0.0002140204218449071
+TRAIN: 	 Epoch: 7 	 Loss: -0.00037238752944783
+TRAIN: 	 Epoch: 7 	 Loss: -0.00042535522827945115
+TRAIN: 	 Epoch: 7 	 Loss: -0.0003792652846641431
+TRAIN: 	 Epoch: 7 	 Loss: -0.00020238006780143932
+TRAIN: 	 Epoch: 7 	 Loss: -8.004353039723356e-05
+TRAIN: 	 Epoch: 7 	 Loss: -0.00016556330857301046
+TRAIN: 	 Epoch: 7 	 Loss: -0.00023009934041814026
+TRAIN: 	 Epoch: 7 	 Loss: -0.0003574835710214057
+TRAIN: 	 Epoch: 7 	 Loss: -0.0003485864885338482
+TRAIN: 	 Epoch: 7 	 Loss: -0.00012176606420932027
+TRAIN: 	 Epoch: 7 	 Loss: -9.495854578744911e-05
+TRAIN: 	 Epoch: 7 	 Loss: -0.00011135197153964542
+VALD: 	 Epoch: 7 	 Loss: 0.001666313037276268
+VALD: 	 Epoch: 7 	 Loss: -0.0005069066537544131
+VALD: 	 Epoch: 7 	 Loss: -0.001133553683757782
+VALD: 	 Epoch: 7 	 Loss: -0.0016001448966562748
+VALD: 	 Epoch: 7 	 Loss: -0.0015536943802012587
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 7
+train_loss -0.00011135197153964542
+val_loss -0.0015536943802012587
+{'min_val_epoch': 7, 'min_val_loss': -0.0015536943802012587}
+******************************
+TRAIN: 	 Epoch: 8 	 Loss: -0.0009853622177615762
+TRAIN: 	 Epoch: 8 	 Loss: -0.0010852791019715369
+TRAIN: 	 Epoch: 8 	 Loss: -0.0013338250961775582
+TRAIN: 	 Epoch: 8 	 Loss: -0.0012977637525182217
+TRAIN: 	 Epoch: 8 	 Loss: -0.00112325306981802
+TRAIN: 	 Epoch: 8 	 Loss: -0.0002934749936684966
+TRAIN: 	 Epoch: 8 	 Loss: -0.00014653653904263462
+TRAIN: 	 Epoch: 8 	 Loss: -0.00022164670372148976
+TRAIN: 	 Epoch: 8 	 Loss: -0.0003753875498659909
+TRAIN: 	 Epoch: 8 	 Loss: -0.0005493928270880133
+TRAIN: 	 Epoch: 8 	 Loss: -0.0007011489360593259
+TRAIN: 	 Epoch: 8 	 Loss: -0.0008256207850839322
+TRAIN: 	 Epoch: 8 	 Loss: -0.00038681041825419437
+TRAIN: 	 Epoch: 8 	 Loss: -0.00012490349971423193
+TRAIN: 	 Epoch: 8 	 Loss: 8.828489032263557e-05
+TRAIN: 	 Epoch: 8 	 Loss: 0.00020688734002760611
+TRAIN: 	 Epoch: 8 	 Loss: 0.00022412444104176726
+VALD: 	 Epoch: 8 	 Loss: 0.0020317339804023504
+VALD: 	 Epoch: 8 	 Loss: 0.0009174888546112925
+VALD: 	 Epoch: 8 	 Loss: 0.0005442823263971756
+VALD: 	 Epoch: 8 	 Loss: 0.00029700593586312607
+VALD: 	 Epoch: 8 	 Loss: 0.00033259840576716187
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 8
+train_loss 0.00022412444104176726
+val_loss 0.00033259840576716187
+{'min_val_epoch': 7, 'min_val_loss': -0.0015536943802012587}
+******************************
+TRAIN: 	 Epoch: 9 	 Loss: 0.0004948319401592016
+TRAIN: 	 Epoch: 9 	 Loss: 0.0002739333085628459
+TRAIN: 	 Epoch: 9 	 Loss: -0.00011897685059617895
+TRAIN: 	 Epoch: 9 	 Loss: -0.0005625096409858088
+TRAIN: 	 Epoch: 9 	 Loss: -0.0010127878304047044
+TRAIN: 	 Epoch: 9 	 Loss: -0.0011280055641691433
+TRAIN: 	 Epoch: 9 	 Loss: -0.0006690304409338361
+TRAIN: 	 Epoch: 9 	 Loss: -0.00013553645248975954
+TRAIN: 	 Epoch: 9 	 Loss: 9.6412426096827e-05
+TRAIN: 	 Epoch: 9 	 Loss: 0.00013260712912597228
+TRAIN: 	 Epoch: 9 	 Loss: 8.51552315659567e-06
+TRAIN: 	 Epoch: 9 	 Loss: -0.00015916720288563133
+TRAIN: 	 Epoch: 9 	 Loss: -0.00038586863481144135
+TRAIN: 	 Epoch: 9 	 Loss: -0.0004549581236850437
+TRAIN: 	 Epoch: 9 	 Loss: -0.000484217461538113
+TRAIN: 	 Epoch: 9 	 Loss: -0.000551294985370987
+TRAIN: 	 Epoch: 9 	 Loss: -0.0005921056098887887
+VALD: 	 Epoch: 9 	 Loss: 0.004886022303253412
+VALD: 	 Epoch: 9 	 Loss: 7.242872379720211e-05
+VALD: 	 Epoch: 9 	 Loss: -0.0012939566125472386
+VALD: 	 Epoch: 9 	 Loss: -0.002056603319942951
+VALD: 	 Epoch: 9 	 Loss: -0.0019378121028531272
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 9
+train_loss -0.0005921056098887887
+val_loss -0.0019378121028531272
+{'min_val_epoch': 9, 'min_val_loss': -0.0019378121028531272}
+******************************
+TRAIN: 	 Epoch: 10 	 Loss: -0.0030869855545461178
+TRAIN: 	 Epoch: 10 	 Loss: -0.0033291945001110435
+TRAIN: 	 Epoch: 10 	 Loss: -0.002682429311486582
+TRAIN: 	 Epoch: 10 	 Loss: -0.0006624566449318081
+TRAIN: 	 Epoch: 10 	 Loss: -0.0003191296942532063
+TRAIN: 	 Epoch: 10 	 Loss: -0.00030349787266459316
+TRAIN: 	 Epoch: 10 	 Loss: -0.00044364399426350635
+TRAIN: 	 Epoch: 10 	 Loss: -0.0005956600543868262
+TRAIN: 	 Epoch: 10 	 Loss: -0.0007765891916480743
+TRAIN: 	 Epoch: 10 	 Loss: -0.0010135474760318175
+TRAIN: 	 Epoch: 10 	 Loss: -0.0011349262124647132
+TRAIN: 	 Epoch: 10 	 Loss: -0.0009895229716979277
+TRAIN: 	 Epoch: 10 	 Loss: -0.0007460047781933099
+TRAIN: 	 Epoch: 10 	 Loss: -0.0007536838093074039
+TRAIN: 	 Epoch: 10 	 Loss: -0.0008304426659985135
+TRAIN: 	 Epoch: 10 	 Loss: -0.0009577332439221209
+TRAIN: 	 Epoch: 10 	 Loss: -0.000992377898754527
+VALD: 	 Epoch: 10 	 Loss: 0.005813348572701216
+VALD: 	 Epoch: 10 	 Loss: 0.0006439709104597569
+VALD: 	 Epoch: 10 	 Loss: -0.0009039069215456644
+VALD: 	 Epoch: 10 	 Loss: -0.0016232929192483425
+VALD: 	 Epoch: 10 	 Loss: -0.0014398229009700272
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 10
+train_loss -0.000992377898754527
+val_loss -0.0014398229009700272
+{'min_val_epoch': 9, 'min_val_loss': -0.0019378121028531272}
+******************************
+TRAIN: 	 Epoch: 11 	 Loss: -0.004060609731823206
+TRAIN: 	 Epoch: 11 	 Loss: -0.003912696847692132
+TRAIN: 	 Epoch: 11 	 Loss: -0.0032329336972907186
+TRAIN: 	 Epoch: 11 	 Loss: -0.0015983311750460416
+TRAIN: 	 Epoch: 11 	 Loss: -0.0012120852363295854
+TRAIN: 	 Epoch: 11 	 Loss: -0.0012314825338156272
+TRAIN: 	 Epoch: 11 	 Loss: -0.0013353122215318894
+TRAIN: 	 Epoch: 11 	 Loss: -0.0016024272263166495
+TRAIN: 	 Epoch: 11 	 Loss: -0.0018039248017076817
+TRAIN: 	 Epoch: 11 	 Loss: -0.0018487254448700697
+TRAIN: 	 Epoch: 11 	 Loss: -0.0019657061572863972
+TRAIN: 	 Epoch: 11 	 Loss: -0.0018603790231281891
+TRAIN: 	 Epoch: 11 	 Loss: -0.0018077532608563511
+TRAIN: 	 Epoch: 11 	 Loss: -0.0018616525714086102
+TRAIN: 	 Epoch: 11 	 Loss: -0.0019569744006730618
+TRAIN: 	 Epoch: 11 	 Loss: -0.002051986022706842
+TRAIN: 	 Epoch: 11 	 Loss: -0.0020519033314836048
+VALD: 	 Epoch: 11 	 Loss: 0.002731486689299345
+VALD: 	 Epoch: 11 	 Loss: -0.0014585372991859913
+VALD: 	 Epoch: 11 	 Loss: -0.0026460851853092513
+VALD: 	 Epoch: 11 	 Loss: -0.003270823392085731
+VALD: 	 Epoch: 11 	 Loss: -0.003162748352097312
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 11
+train_loss -0.0020519033314836048
+val_loss -0.003162748352097312
+{'min_val_epoch': 11, 'min_val_loss': -0.003162748352097312}
+******************************
+TRAIN: 	 Epoch: 12 	 Loss: -0.0039368318393826485
+TRAIN: 	 Epoch: 12 	 Loss: -0.0043347959872335196
+TRAIN: 	 Epoch: 12 	 Loss: -0.00363110665542384
+TRAIN: 	 Epoch: 12 	 Loss: -0.0025718684191815555
+TRAIN: 	 Epoch: 12 	 Loss: -0.0014767943881452083
+TRAIN: 	 Epoch: 12 	 Loss: -0.001389721311473598
+TRAIN: 	 Epoch: 12 	 Loss: -0.0014573227048718504
+TRAIN: 	 Epoch: 12 	 Loss: -0.0016454522119602188
+TRAIN: 	 Epoch: 12 	 Loss: -0.001771179791022506
+TRAIN: 	 Epoch: 12 	 Loss: -0.0020286518498323857
+TRAIN: 	 Epoch: 12 	 Loss: -0.0021758920364928517
+TRAIN: 	 Epoch: 12 	 Loss: -0.0022599104850087315
+TRAIN: 	 Epoch: 12 	 Loss: -0.002290299045853317
+TRAIN: 	 Epoch: 12 	 Loss: -0.0021892799372186084
+TRAIN: 	 Epoch: 12 	 Loss: -0.0020979110888826352
+TRAIN: 	 Epoch: 12 	 Loss: -0.0021261686306388583
+TRAIN: 	 Epoch: 12 	 Loss: -0.002122515591798146
+VALD: 	 Epoch: 12 	 Loss: 0.00010324560571461916
+VALD: 	 Epoch: 12 	 Loss: -0.0025138079072348773
+VALD: 	 Epoch: 12 	 Loss: -0.0032784592282647886
+VALD: 	 Epoch: 12 	 Loss: -0.003804927080636844
+VALD: 	 Epoch: 12 	 Loss: -0.0037517527434623465
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 12
+train_loss -0.002122515591798146
+val_loss -0.0037517527434623465
+{'min_val_epoch': 12, 'min_val_loss': -0.0037517527434623465}
+******************************
+TRAIN: 	 Epoch: 13 	 Loss: -0.0032528815791010857
+TRAIN: 	 Epoch: 13 	 Loss: -0.003257538308389485
+TRAIN: 	 Epoch: 13 	 Loss: -0.003026256492982308
+TRAIN: 	 Epoch: 13 	 Loss: -0.001772860821802169
+TRAIN: 	 Epoch: 13 	 Loss: -0.0010742419864982367
+TRAIN: 	 Epoch: 13 	 Loss: -0.0008958871961416056
+TRAIN: 	 Epoch: 13 	 Loss: -0.0009491440723650157
+TRAIN: 	 Epoch: 13 	 Loss: -0.0011622774545685388
+TRAIN: 	 Epoch: 13 	 Loss: -0.0014386671763430866
+TRAIN: 	 Epoch: 13 	 Loss: -0.0016341313079465182
+TRAIN: 	 Epoch: 13 	 Loss: -0.001825835201254284
+TRAIN: 	 Epoch: 13 	 Loss: -0.0019226122385589406
+TRAIN: 	 Epoch: 13 	 Loss: -0.0017441835661884397
+TRAIN: 	 Epoch: 13 	 Loss: -0.0017049517045961693
+TRAIN: 	 Epoch: 13 	 Loss: -0.0017568532590909551
+TRAIN: 	 Epoch: 13 	 Loss: -0.0018485214441170683
+TRAIN: 	 Epoch: 13 	 Loss: -0.0018678129002853855
+VALD: 	 Epoch: 13 	 Loss: 0.001219925587065518
+VALD: 	 Epoch: 13 	 Loss: -0.0024831811315380037
+VALD: 	 Epoch: 13 	 Loss: -0.003516084475753208
+VALD: 	 Epoch: 13 	 Loss: -0.00411900386097841
+VALD: 	 Epoch: 13 	 Loss: -0.004051981177532448
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 13
+train_loss -0.0018678129002853855
+val_loss -0.004051981177532448
+{'min_val_epoch': 13, 'min_val_loss': -0.004051981177532448}
+******************************
+TRAIN: 	 Epoch: 14 	 Loss: -0.003921848256140947
+TRAIN: 	 Epoch: 14 	 Loss: -0.0040740626864135265
+TRAIN: 	 Epoch: 14 	 Loss: -0.0038460038291911283
+TRAIN: 	 Epoch: 14 	 Loss: -0.003769915085285902
+TRAIN: 	 Epoch: 14 	 Loss: -0.0033486436819657683
+TRAIN: 	 Epoch: 14 	 Loss: -0.002988875455533465
+TRAIN: 	 Epoch: 14 	 Loss: -0.00287531572394073
+TRAIN: 	 Epoch: 14 	 Loss: -0.003013272274984047
+TRAIN: 	 Epoch: 14 	 Loss: -0.0031707496640996802
+TRAIN: 	 Epoch: 14 	 Loss: -0.0032811818411573766
+TRAIN: 	 Epoch: 14 	 Loss: -0.003105684553950348
+TRAIN: 	 Epoch: 14 	 Loss: -0.0026219061401207
+TRAIN: 	 Epoch: 14 	 Loss: -0.0025461790545915183
+TRAIN: 	 Epoch: 14 	 Loss: -0.002554187584402306
+TRAIN: 	 Epoch: 14 	 Loss: -0.002604667469859123
+TRAIN: 	 Epoch: 14 	 Loss: -0.0026826705870917067
+TRAIN: 	 Epoch: 14 	 Loss: -0.002696493687197882
+VALD: 	 Epoch: 14 	 Loss: 0.004450362175703049
+VALD: 	 Epoch: 14 	 Loss: -0.0003070083912461996
+VALD: 	 Epoch: 14 	 Loss: -0.001539778895676136
+VALD: 	 Epoch: 14 	 Loss: -0.0019257760723121464
+VALD: 	 Epoch: 14 	 Loss: -0.0016648212974926212
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 14
+train_loss -0.002696493687197882
+val_loss -0.0016648212974926212
+{'min_val_epoch': 13, 'min_val_loss': -0.004051981177532448}
+******************************
+TRAIN: 	 Epoch: 15 	 Loss: -0.005029352847486734
+TRAIN: 	 Epoch: 15 	 Loss: -0.0050732234958559275
+TRAIN: 	 Epoch: 15 	 Loss: -0.004835955022523801
+TRAIN: 	 Epoch: 15 	 Loss: -0.004424892656970769
+TRAIN: 	 Epoch: 15 	 Loss: -0.0037062780116684734
+TRAIN: 	 Epoch: 15 	 Loss: -0.003305434026212121
+TRAIN: 	 Epoch: 15 	 Loss: -0.003376940872320639
+TRAIN: 	 Epoch: 15 	 Loss: -0.003405596136872191
+TRAIN: 	 Epoch: 15 	 Loss: -0.0034614576401913334
+TRAIN: 	 Epoch: 15 	 Loss: -0.0035455796925816683
+TRAIN: 	 Epoch: 15 	 Loss: -0.003635938411620869
+TRAIN: 	 Epoch: 15 	 Loss: -0.003625072854144188
+TRAIN: 	 Epoch: 15 	 Loss: -0.003512113162567123
+TRAIN: 	 Epoch: 15 	 Loss: -0.0033764181633679463
+TRAIN: 	 Epoch: 15 	 Loss: -0.003377180084741364
+TRAIN: 	 Epoch: 15 	 Loss: -0.003409346511034528
+TRAIN: 	 Epoch: 15 	 Loss: -0.003428741790684432
+VALD: 	 Epoch: 15 	 Loss: -0.00018299603834748268
+VALD: 	 Epoch: 15 	 Loss: -0.003728386713191867
+VALD: 	 Epoch: 15 	 Loss: -0.004616371976832549
+VALD: 	 Epoch: 15 	 Loss: -0.005153903388418257
+VALD: 	 Epoch: 15 	 Loss: -0.005125221820934764
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 15
+train_loss -0.003428741790684432
+val_loss -0.005125221820934764
+{'min_val_epoch': 15, 'min_val_loss': -0.005125221820934764}
+******************************
+TRAIN: 	 Epoch: 16 	 Loss: -0.003674798645079136
+TRAIN: 	 Epoch: 16 	 Loss: -0.004487057449296117
+TRAIN: 	 Epoch: 16 	 Loss: -0.00446399658297499
+TRAIN: 	 Epoch: 16 	 Loss: -0.0026927313301712275
+TRAIN: 	 Epoch: 16 	 Loss: -0.0022627273690886797
+TRAIN: 	 Epoch: 16 	 Loss: -0.002147900202544406
+TRAIN: 	 Epoch: 16 	 Loss: -0.002152309112716466
+TRAIN: 	 Epoch: 16 	 Loss: -0.00242693363543367
+TRAIN: 	 Epoch: 16 	 Loss: -0.0026504203560762107
+TRAIN: 	 Epoch: 16 	 Loss: -0.0028605605650227515
+TRAIN: 	 Epoch: 16 	 Loss: -0.003027959107633003
+TRAIN: 	 Epoch: 16 	 Loss: -0.0031368743463341766
+TRAIN: 	 Epoch: 16 	 Loss: -0.003189781228474413
+TRAIN: 	 Epoch: 16 	 Loss: -0.003133725287625566
+TRAIN: 	 Epoch: 16 	 Loss: -0.003018568359160175
+TRAIN: 	 Epoch: 16 	 Loss: -0.0030270961397036444
+TRAIN: 	 Epoch: 16 	 Loss: -0.0030452428611716783
+VALD: 	 Epoch: 16 	 Loss: -0.0013913823058828712
+VALD: 	 Epoch: 16 	 Loss: -0.003935057146009058
+VALD: 	 Epoch: 16 	 Loss: -0.0046800624501581
+VALD: 	 Epoch: 16 	 Loss: -0.0050066633557435125
+VALD: 	 Epoch: 16 	 Loss: -0.004997313106959721
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 16
+train_loss -0.0030452428611716783
+val_loss -0.004997313106959721
+{'min_val_epoch': 15, 'min_val_loss': -0.005125221820934764}
+******************************
+TRAIN: 	 Epoch: 17 	 Loss: -0.004569906275719404
+TRAIN: 	 Epoch: 17 	 Loss: -0.004770426778122783
+TRAIN: 	 Epoch: 17 	 Loss: -0.004848821554332972
+TRAIN: 	 Epoch: 17 	 Loss: -0.0046790235210210085
+TRAIN: 	 Epoch: 17 	 Loss: -0.004232404660433531
+TRAIN: 	 Epoch: 17 	 Loss: -0.003965946069608132
+TRAIN: 	 Epoch: 17 	 Loss: -0.003990738719169583
+TRAIN: 	 Epoch: 17 	 Loss: -0.004178089089691639
+TRAIN: 	 Epoch: 17 	 Loss: -0.004331804604993926
+TRAIN: 	 Epoch: 17 	 Loss: -0.004407832399010658
+TRAIN: 	 Epoch: 17 	 Loss: -0.004432177044112574
+TRAIN: 	 Epoch: 17 	 Loss: -0.00434221364169692
+TRAIN: 	 Epoch: 17 	 Loss: -0.004107438403969774
+TRAIN: 	 Epoch: 17 	 Loss: -0.004049660654605499
+TRAIN: 	 Epoch: 17 	 Loss: -0.0040700534824281934
+TRAIN: 	 Epoch: 17 	 Loss: -0.0041290107619715855
+TRAIN: 	 Epoch: 17 	 Loss: -0.004151132008014157
+VALD: 	 Epoch: 17 	 Loss: -0.0002692654961720109
+VALD: 	 Epoch: 17 	 Loss: -0.004343325097579509
+VALD: 	 Epoch: 17 	 Loss: -0.0053980985733990865
+VALD: 	 Epoch: 17 	 Loss: -0.005947626807028428
+VALD: 	 Epoch: 17 	 Loss: -0.005933684574545554
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 17
+train_loss -0.004151132008014157
+val_loss -0.005933684574545554
+{'min_val_epoch': 17, 'min_val_loss': -0.005933684574545554}
+******************************
+TRAIN: 	 Epoch: 18 	 Loss: -0.003911948762834072
+TRAIN: 	 Epoch: 18 	 Loss: -0.004963352344930172
+TRAIN: 	 Epoch: 18 	 Loss: -0.00476633586610357
+TRAIN: 	 Epoch: 18 	 Loss: -0.004116758413147181
+TRAIN: 	 Epoch: 18 	 Loss: -0.0031405351357534526
+TRAIN: 	 Epoch: 18 	 Loss: -0.0031356773300406835
+TRAIN: 	 Epoch: 18 	 Loss: -0.0032211123533280833
+TRAIN: 	 Epoch: 18 	 Loss: -0.0034786003379849717
+TRAIN: 	 Epoch: 18 	 Loss: -0.0036816144129261374
+TRAIN: 	 Epoch: 18 	 Loss: -0.0038993839523755016
+TRAIN: 	 Epoch: 18 	 Loss: -0.004017086265693334
+TRAIN: 	 Epoch: 18 	 Loss: -0.004104752704733983
+TRAIN: 	 Epoch: 18 	 Loss: -0.003924833682294075
+TRAIN: 	 Epoch: 18 	 Loss: -0.003631053348986565
+TRAIN: 	 Epoch: 18 	 Loss: -0.003558583532382424
+TRAIN: 	 Epoch: 18 	 Loss: -0.003583197923944681
+TRAIN: 	 Epoch: 18 	 Loss: -0.0036022147802575017
+VALD: 	 Epoch: 18 	 Loss: -0.001747142756357789
+VALD: 	 Epoch: 18 	 Loss: -0.004216065746732056
+VALD: 	 Epoch: 18 	 Loss: -0.004876181250438094
+VALD: 	 Epoch: 18 	 Loss: -0.005174966005142778
+VALD: 	 Epoch: 18 	 Loss: -0.005164794314582393
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 18
+train_loss -0.0036022147802575017
+val_loss -0.005164794314582393
+{'min_val_epoch': 17, 'min_val_loss': -0.005933684574545554}
+******************************
+TRAIN: 	 Epoch: 19 	 Loss: -0.004639640916138887
+TRAIN: 	 Epoch: 19 	 Loss: -0.005185839952901006
+TRAIN: 	 Epoch: 19 	 Loss: -0.005359940541287263
+TRAIN: 	 Epoch: 19 	 Loss: -0.005251080612652004
+TRAIN: 	 Epoch: 19 	 Loss: -0.005193822737783194
+TRAIN: 	 Epoch: 19 	 Loss: -0.004814158504207929
+TRAIN: 	 Epoch: 19 	 Loss: -0.004179466336998823
+TRAIN: 	 Epoch: 19 	 Loss: -0.0039175619203888346
+TRAIN: 	 Epoch: 19 	 Loss: -0.003916917126237725
+TRAIN: 	 Epoch: 19 	 Loss: -0.003987874803715386
+TRAIN: 	 Epoch: 19 	 Loss: -0.004059429039691829
+TRAIN: 	 Epoch: 19 	 Loss: -0.004208645174609653
+TRAIN: 	 Epoch: 19 	 Loss: -0.0043497005446205056
+TRAIN: 	 Epoch: 19 	 Loss: -0.004487448947786886
+TRAIN: 	 Epoch: 19 	 Loss: -0.004560117495323842
+TRAIN: 	 Epoch: 19 	 Loss: -0.004427687041243189
+TRAIN: 	 Epoch: 19 	 Loss: -0.004327860746984881
+VALD: 	 Epoch: 19 	 Loss: -6.167696847114712e-05
+VALD: 	 Epoch: 19 	 Loss: -0.0018854486479540356
+VALD: 	 Epoch: 19 	 Loss: -0.0020710065776559836
+VALD: 	 Epoch: 19 	 Loss: -0.002308691186044598
+VALD: 	 Epoch: 19 	 Loss: -0.0022557756564808343
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 19
+train_loss -0.004327860746984881
+val_loss -0.0022557756564808343
+{'min_val_epoch': 17, 'min_val_loss': -0.005933684574545554}
+******************************
+TRAIN: 	 Epoch: 20 	 Loss: -0.002714252332225442
+TRAIN: 	 Epoch: 20 	 Loss: -0.003704319358803332
+TRAIN: 	 Epoch: 20 	 Loss: -0.004259970582400759
+TRAIN: 	 Epoch: 20 	 Loss: -0.004804305091965944
+TRAIN: 	 Epoch: 20 	 Loss: -0.005150325922295451
+TRAIN: 	 Epoch: 20 	 Loss: -0.004889429973748823
+TRAIN: 	 Epoch: 20 	 Loss: -0.0036622530980301754
+TRAIN: 	 Epoch: 20 	 Loss: -0.0033538215357111767
+TRAIN: 	 Epoch: 20 	 Loss: -0.0032550869897628822
+TRAIN: 	 Epoch: 20 	 Loss: -0.0032932654139585793
+TRAIN: 	 Epoch: 20 	 Loss: -0.00339344432789155
+TRAIN: 	 Epoch: 20 	 Loss: -0.0035838129794380316
+TRAIN: 	 Epoch: 20 	 Loss: -0.0037319111870601773
+TRAIN: 	 Epoch: 20 	 Loss: -0.0038795146642119755
+TRAIN: 	 Epoch: 20 	 Loss: -0.0039585958312576015
+TRAIN: 	 Epoch: 20 	 Loss: -0.003919324786693323
+TRAIN: 	 Epoch: 20 	 Loss: -0.0039162825441314535
+VALD: 	 Epoch: 20 	 Loss: -0.0011566391913220286
+VALD: 	 Epoch: 20 	 Loss: -0.0036937023396603763
+VALD: 	 Epoch: 20 	 Loss: -0.004340303402083616
+VALD: 	 Epoch: 20 	 Loss: -0.004686519241658971
+VALD: 	 Epoch: 20 	 Loss: -0.004648321543662053
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 20
+train_loss -0.0039162825441314535
+val_loss -0.004648321543662053
+{'min_val_epoch': 17, 'min_val_loss': -0.005933684574545554}
+******************************
+TRAIN: 	 Epoch: 21 	 Loss: -0.004655900411307812
+TRAIN: 	 Epoch: 21 	 Loss: -0.004895774880424142
+TRAIN: 	 Epoch: 21 	 Loss: -0.005289001545558373
+TRAIN: 	 Epoch: 21 	 Loss: -0.005324042169377208
+TRAIN: 	 Epoch: 21 	 Loss: -0.00454104037489742
+TRAIN: 	 Epoch: 21 	 Loss: -0.0035518179453598955
+TRAIN: 	 Epoch: 21 	 Loss: -0.003446751623414457
+TRAIN: 	 Epoch: 21 	 Loss: -0.0034990444110007957
+TRAIN: 	 Epoch: 21 	 Loss: -0.00369584106374532
+TRAIN: 	 Epoch: 21 	 Loss: -0.003792841185349971
+TRAIN: 	 Epoch: 21 	 Loss: -0.00390228101010011
+TRAIN: 	 Epoch: 21 	 Loss: -0.004023267742013559
+TRAIN: 	 Epoch: 21 	 Loss: -0.0041431142823197525
+TRAIN: 	 Epoch: 21 	 Loss: -0.004259379655455372
+TRAIN: 	 Epoch: 21 	 Loss: -0.0043449158237005275
+TRAIN: 	 Epoch: 21 	 Loss: -0.004284053800802212
+TRAIN: 	 Epoch: 21 	 Loss: -0.004262691496482015
+VALD: 	 Epoch: 21 	 Loss: 0.00017625393229536712
+VALD: 	 Epoch: 21 	 Loss: -0.0028120813803980127
+VALD: 	 Epoch: 21 	 Loss: -0.003480237995972857
+VALD: 	 Epoch: 21 	 Loss: -0.0037837851050426252
+VALD: 	 Epoch: 21 	 Loss: -0.003777260255982291
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 21
+train_loss -0.004262691496482015
+val_loss -0.003777260255982291
+{'min_val_epoch': 17, 'min_val_loss': -0.005933684574545554}
+******************************
+TRAIN: 	 Epoch: 22 	 Loss: -0.004028835333883762
+TRAIN: 	 Epoch: 22 	 Loss: -0.00449908641166985
+TRAIN: 	 Epoch: 22 	 Loss: -0.005065315868705511
+TRAIN: 	 Epoch: 22 	 Loss: -0.005253917654044926
+TRAIN: 	 Epoch: 22 	 Loss: -0.0049531884957104925
+TRAIN: 	 Epoch: 22 	 Loss: -0.0044565073524912195
+TRAIN: 	 Epoch: 22 	 Loss: -0.004168530393924032
+TRAIN: 	 Epoch: 22 	 Loss: -0.004216370056383312
+TRAIN: 	 Epoch: 22 	 Loss: -0.004355212983985742
+TRAIN: 	 Epoch: 22 	 Loss: -0.004548407159745693
+TRAIN: 	 Epoch: 22 	 Loss: -0.004710880065844817
+TRAIN: 	 Epoch: 22 	 Loss: -0.004830230803539355
+TRAIN: 	 Epoch: 22 	 Loss: -0.004870634096173139
+TRAIN: 	 Epoch: 22 	 Loss: -0.004703371253396783
+TRAIN: 	 Epoch: 22 	 Loss: -0.004531030900155505
+TRAIN: 	 Epoch: 22 	 Loss: -0.004549706281977706
+TRAIN: 	 Epoch: 22 	 Loss: -0.004576959254252428
+VALD: 	 Epoch: 22 	 Loss: -0.0025431860703974962
+VALD: 	 Epoch: 22 	 Loss: -0.005202009459026158
+VALD: 	 Epoch: 22 	 Loss: -0.005956634025399883
+VALD: 	 Epoch: 22 	 Loss: -0.00629103317623958
+VALD: 	 Epoch: 22 	 Loss: -0.006286294181954186
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 22
+train_loss -0.004576959254252428
+val_loss -0.006286294181954186
+{'min_val_epoch': 22, 'min_val_loss': -0.006286294181954186}
+******************************
+TRAIN: 	 Epoch: 23 	 Loss: -0.0061216712929308414
+TRAIN: 	 Epoch: 23 	 Loss: -0.006231440231204033
+TRAIN: 	 Epoch: 23 	 Loss: -0.006256349695225556
+TRAIN: 	 Epoch: 23 	 Loss: -0.006190313026309013
+TRAIN: 	 Epoch: 23 	 Loss: -0.005693297181278467
+TRAIN: 	 Epoch: 23 	 Loss: -0.004564975349542995
+TRAIN: 	 Epoch: 23 	 Loss: -0.004349990980699658
+TRAIN: 	 Epoch: 23 	 Loss: -0.004406879161251709
+TRAIN: 	 Epoch: 23 	 Loss: -0.004504618053841922
+TRAIN: 	 Epoch: 23 	 Loss: -0.004621701850555837
+TRAIN: 	 Epoch: 23 	 Loss: -0.004840044876221906
+TRAIN: 	 Epoch: 23 	 Loss: -0.0048735199379734695
+TRAIN: 	 Epoch: 23 	 Loss: -0.004950626412979686
+TRAIN: 	 Epoch: 23 	 Loss: -0.0050350793337981615
+TRAIN: 	 Epoch: 23 	 Loss: -0.004942997405305505
+TRAIN: 	 Epoch: 23 	 Loss: -0.004831336933420971
+TRAIN: 	 Epoch: 23 	 Loss: -0.004808381077813735
+VALD: 	 Epoch: 23 	 Loss: -0.0014962229179218411
+VALD: 	 Epoch: 23 	 Loss: -0.003926749399397522
+VALD: 	 Epoch: 23 	 Loss: -0.004705544599952797
+VALD: 	 Epoch: 23 	 Loss: -0.004905730049358681
+VALD: 	 Epoch: 23 	 Loss: -0.004943307193945039
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 23
+train_loss -0.004808381077813735
+val_loss -0.004943307193945039
+{'min_val_epoch': 22, 'min_val_loss': -0.006286294181954186}
+******************************
+TRAIN: 	 Epoch: 24 	 Loss: -0.004286698065698147
+TRAIN: 	 Epoch: 24 	 Loss: -0.005043330602347851
+TRAIN: 	 Epoch: 24 	 Loss: -0.005467952073862155
+TRAIN: 	 Epoch: 24 	 Loss: -0.005649700644426048
+TRAIN: 	 Epoch: 24 	 Loss: -0.005697936750948429
+TRAIN: 	 Epoch: 24 	 Loss: -0.0056569672500093775
+TRAIN: 	 Epoch: 24 	 Loss: -0.005785753351769277
+TRAIN: 	 Epoch: 24 	 Loss: -0.005698484950698912
+TRAIN: 	 Epoch: 24 	 Loss: -0.005672846455127001
+TRAIN: 	 Epoch: 24 	 Loss: -0.005673773493617773
+TRAIN: 	 Epoch: 24 	 Loss: -0.00558044896884398
+TRAIN: 	 Epoch: 24 	 Loss: -0.005481028036835293
+TRAIN: 	 Epoch: 24 	 Loss: -0.0053852073704967135
+TRAIN: 	 Epoch: 24 	 Loss: -0.005365952383726835
+TRAIN: 	 Epoch: 24 	 Loss: -0.005344153878589471
+TRAIN: 	 Epoch: 24 	 Loss: -0.005381301511079073
+TRAIN: 	 Epoch: 24 	 Loss: -0.005382321825204327
+VALD: 	 Epoch: 24 	 Loss: -0.002449992811307311
+VALD: 	 Epoch: 24 	 Loss: -0.005576377618126571
+VALD: 	 Epoch: 24 	 Loss: -0.006281141114110748
+VALD: 	 Epoch: 24 	 Loss: -0.006729777145665139
+VALD: 	 Epoch: 24 	 Loss: -0.0066866126684647685
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 24
+train_loss -0.005382321825204327
+val_loss -0.0066866126684647685
+{'min_val_epoch': 24, 'min_val_loss': -0.0066866126684647685}
+******************************
+TRAIN: 	 Epoch: 25 	 Loss: -0.006574342492967844
+TRAIN: 	 Epoch: 25 	 Loss: -0.006247718119993806
+TRAIN: 	 Epoch: 25 	 Loss: -0.005623041496922572
+TRAIN: 	 Epoch: 25 	 Loss: -0.0049525576760061085
+TRAIN: 	 Epoch: 25 	 Loss: -0.0049974060151726
+TRAIN: 	 Epoch: 25 	 Loss: -0.0051632734248414636
+TRAIN: 	 Epoch: 25 	 Loss: -0.005403661534988454
+TRAIN: 	 Epoch: 25 	 Loss: -0.005576646217377856
+TRAIN: 	 Epoch: 25 	 Loss: -0.0056288178441011244
+TRAIN: 	 Epoch: 25 	 Loss: -0.0057559555163607
+TRAIN: 	 Epoch: 25 	 Loss: -0.00577914268201725
+TRAIN: 	 Epoch: 25 	 Loss: -0.005337166449559542
+TRAIN: 	 Epoch: 25 	 Loss: -0.005181852625145649
+TRAIN: 	 Epoch: 25 	 Loss: -0.00517777689882288
+TRAIN: 	 Epoch: 25 	 Loss: -0.005242271973596265
+TRAIN: 	 Epoch: 25 	 Loss: -0.005275808860460529
+TRAIN: 	 Epoch: 25 	 Loss: -0.005283826387887516
+VALD: 	 Epoch: 25 	 Loss: -0.0013884174404665828
+VALD: 	 Epoch: 25 	 Loss: -0.004950290487613529
+VALD: 	 Epoch: 25 	 Loss: -0.0058914835487181945
+VALD: 	 Epoch: 25 	 Loss: -0.0061802407435607165
+VALD: 	 Epoch: 25 	 Loss: -0.0062219498292455135
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 25
+train_loss -0.005283826387887516
+val_loss -0.0062219498292455135
+{'min_val_epoch': 24, 'min_val_loss': -0.0066866126684647685}
+******************************
+TRAIN: 	 Epoch: 26 	 Loss: -0.006981096230447292
+TRAIN: 	 Epoch: 26 	 Loss: -0.006867051823064685
+TRAIN: 	 Epoch: 26 	 Loss: -0.007205760261664788
+TRAIN: 	 Epoch: 26 	 Loss: -0.006826318800449371
+TRAIN: 	 Epoch: 26 	 Loss: -0.006718765571713447
+TRAIN: 	 Epoch: 26 	 Loss: -0.0063085344930489855
+TRAIN: 	 Epoch: 26 	 Loss: -0.005575501858921987
+TRAIN: 	 Epoch: 26 	 Loss: -0.0053943599632475525
+TRAIN: 	 Epoch: 26 	 Loss: -0.005429709407811363
+TRAIN: 	 Epoch: 26 	 Loss: -0.005388848925940692
+TRAIN: 	 Epoch: 26 	 Loss: -0.005446666999804703
+TRAIN: 	 Epoch: 26 	 Loss: -0.0056302721495740116
+TRAIN: 	 Epoch: 26 	 Loss: -0.005756808247847052
+TRAIN: 	 Epoch: 26 	 Loss: -0.005701312312989363
+TRAIN: 	 Epoch: 26 	 Loss: -0.00547097073867917
+TRAIN: 	 Epoch: 26 	 Loss: -0.005342126954928972
+TRAIN: 	 Epoch: 26 	 Loss: -0.005342715199110825
+VALD: 	 Epoch: 26 	 Loss: -0.0034171019215136766
+VALD: 	 Epoch: 26 	 Loss: -0.005504070664756
+VALD: 	 Epoch: 26 	 Loss: -0.006012151871497433
+VALD: 	 Epoch: 26 	 Loss: -0.006259820249397308
+VALD: 	 Epoch: 26 	 Loss: -0.006256273402920309
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 26
+train_loss -0.005342715199110825
+val_loss -0.006256273402920309
+{'min_val_epoch': 24, 'min_val_loss': -0.0066866126684647685}
+******************************
+TRAIN: 	 Epoch: 27 	 Loss: -0.005680284462869167
+TRAIN: 	 Epoch: 27 	 Loss: -0.006097645964473486
+TRAIN: 	 Epoch: 27 	 Loss: -0.006346820232768853
+TRAIN: 	 Epoch: 27 	 Loss: -0.006333591532893479
+TRAIN: 	 Epoch: 27 	 Loss: -0.006339181773364544
+TRAIN: 	 Epoch: 27 	 Loss: -0.006255581509321928
+TRAIN: 	 Epoch: 27 	 Loss: -0.005841993294390184
+TRAIN: 	 Epoch: 27 	 Loss: -0.005287926411256194
+TRAIN: 	 Epoch: 27 	 Loss: -0.005178770774768459
+TRAIN: 	 Epoch: 27 	 Loss: -0.005225285096094013
+TRAIN: 	 Epoch: 27 	 Loss: -0.00532326673750173
+TRAIN: 	 Epoch: 27 	 Loss: -0.0054672570355857415
+TRAIN: 	 Epoch: 27 	 Loss: -0.005585704965946766
+TRAIN: 	 Epoch: 27 	 Loss: -0.00571840422760163
+TRAIN: 	 Epoch: 27 	 Loss: -0.005730506343146165
+TRAIN: 	 Epoch: 27 	 Loss: -0.005688908917363733
+TRAIN: 	 Epoch: 27 	 Loss: -0.005665986161671852
+VALD: 	 Epoch: 27 	 Loss: 0.0009879516437649727
+VALD: 	 Epoch: 27 	 Loss: -0.002542303642258048
+VALD: 	 Epoch: 27 	 Loss: -0.003609222980837027
+VALD: 	 Epoch: 27 	 Loss: -0.0037858433788642287
+VALD: 	 Epoch: 27 	 Loss: -0.003884346698814968
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 27
+train_loss -0.005665986161671852
+val_loss -0.003884346698814968
+{'min_val_epoch': 24, 'min_val_loss': -0.0066866126684647685}
+******************************
+TRAIN: 	 Epoch: 28 	 Loss: -0.004449106752872467
+TRAIN: 	 Epoch: 28 	 Loss: -0.005266894353553653
+TRAIN: 	 Epoch: 28 	 Loss: -0.005683937110006809
+TRAIN: 	 Epoch: 28 	 Loss: -0.0061239475617185235
+TRAIN: 	 Epoch: 28 	 Loss: -0.006242958456277847
+TRAIN: 	 Epoch: 28 	 Loss: -0.0061771611993511515
+TRAIN: 	 Epoch: 28 	 Loss: -0.006062578143818038
+TRAIN: 	 Epoch: 28 	 Loss: -0.005810115835629404
+TRAIN: 	 Epoch: 28 	 Loss: -0.005546274853663312
+TRAIN: 	 Epoch: 28 	 Loss: -0.005674041016027332
+TRAIN: 	 Epoch: 28 	 Loss: -0.0057826300405643205
+TRAIN: 	 Epoch: 28 	 Loss: -0.005944378790445626
+TRAIN: 	 Epoch: 28 	 Loss: -0.005992158065335109
+TRAIN: 	 Epoch: 28 	 Loss: -0.0060157876661313435
+TRAIN: 	 Epoch: 28 	 Loss: -0.0060608762005964914
+TRAIN: 	 Epoch: 28 	 Loss: -0.006003436050377786
+TRAIN: 	 Epoch: 28 	 Loss: -0.006015383927348951
+VALD: 	 Epoch: 28 	 Loss: -0.0014067349256947637
+VALD: 	 Epoch: 28 	 Loss: -0.0052053784602321684
+VALD: 	 Epoch: 28 	 Loss: -0.0060514423142497735
+VALD: 	 Epoch: 28 	 Loss: -0.006444250844651833
+VALD: 	 Epoch: 28 	 Loss: -0.006443773083529382
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 28
+train_loss -0.006015383927348951
+val_loss -0.006443773083529382
+{'min_val_epoch': 24, 'min_val_loss': -0.0066866126684647685}
+******************************
+TRAIN: 	 Epoch: 29 	 Loss: -0.00702657038345933
+TRAIN: 	 Epoch: 29 	 Loss: -0.007092987187206745
+TRAIN: 	 Epoch: 29 	 Loss: -0.006552103285988172
+TRAIN: 	 Epoch: 29 	 Loss: -0.005797255260404199
+TRAIN: 	 Epoch: 29 	 Loss: -0.00569431628100574
+TRAIN: 	 Epoch: 29 	 Loss: -0.0057258203548068804
+TRAIN: 	 Epoch: 29 	 Loss: -0.006002082256600261
+TRAIN: 	 Epoch: 29 	 Loss: -0.00597943618777208
+TRAIN: 	 Epoch: 29 	 Loss: -0.006043186488871773
+TRAIN: 	 Epoch: 29 	 Loss: -0.006019398686476052
+TRAIN: 	 Epoch: 29 	 Loss: -0.005902451695874333
+TRAIN: 	 Epoch: 29 	 Loss: -0.005742482355951021
+TRAIN: 	 Epoch: 29 	 Loss: -0.005742411326187162
+TRAIN: 	 Epoch: 29 	 Loss: -0.00581660056819341
+TRAIN: 	 Epoch: 29 	 Loss: -0.0058689947084834175
+TRAIN: 	 Epoch: 29 	 Loss: -0.006014378755935468
+TRAIN: 	 Epoch: 29 	 Loss: -0.006032144453426777
+VALD: 	 Epoch: 29 	 Loss: -0.0003176707832608372
+VALD: 	 Epoch: 29 	 Loss: -0.005047139435191639
+VALD: 	 Epoch: 29 	 Loss: -0.0062277029598287
+VALD: 	 Epoch: 29 	 Loss: -0.006573043392563704
+VALD: 	 Epoch: 29 	 Loss: -0.00660117359234477
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 29
+train_loss -0.006032144453426777
+val_loss -0.00660117359234477
+{'min_val_epoch': 24, 'min_val_loss': -0.0066866126684647685}
+******************************
+TRAIN: 	 Epoch: 30 	 Loss: -0.007646549493074417
+TRAIN: 	 Epoch: 30 	 Loss: -0.007533513708040118
+TRAIN: 	 Epoch: 30 	 Loss: -0.006466649938374758
+TRAIN: 	 Epoch: 30 	 Loss: -0.005633394583128393
+TRAIN: 	 Epoch: 30 	 Loss: -0.0055220057256519794
+TRAIN: 	 Epoch: 30 	 Loss: -0.0057131618571778136
+TRAIN: 	 Epoch: 30 	 Loss: -0.0060228896992547175
+TRAIN: 	 Epoch: 30 	 Loss: -0.006127414642833173
+TRAIN: 	 Epoch: 30 	 Loss: -0.006234910183896621
+TRAIN: 	 Epoch: 30 	 Loss: -0.006170329544693232
+TRAIN: 	 Epoch: 30 	 Loss: -0.0060619713992557745
+TRAIN: 	 Epoch: 30 	 Loss: -0.00586771914580216
+TRAIN: 	 Epoch: 30 	 Loss: -0.005844361614435911
+TRAIN: 	 Epoch: 30 	 Loss: -0.005925787479749748
+TRAIN: 	 Epoch: 30 	 Loss: -0.006070597097277641
+TRAIN: 	 Epoch: 30 	 Loss: -0.006177425821078941
+TRAIN: 	 Epoch: 30 	 Loss: -0.00619021130578596
+VALD: 	 Epoch: 30 	 Loss: 0.0002994224487338215
+VALD: 	 Epoch: 30 	 Loss: -0.0050465634994907305
+VALD: 	 Epoch: 30 	 Loss: -0.006384918960975483
+VALD: 	 Epoch: 30 	 Loss: -0.0068475952357403
+VALD: 	 Epoch: 30 	 Loss: -0.006927309332872337
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 30
+train_loss -0.00619021130578596
+val_loss -0.006927309332872337
+{'min_val_epoch': 30, 'min_val_loss': -0.006927309332872337}
+******************************
+TRAIN: 	 Epoch: 31 	 Loss: -0.0073094493709504604
+TRAIN: 	 Epoch: 31 	 Loss: -0.007519369479268789
+TRAIN: 	 Epoch: 31 	 Loss: -0.007540358230471611
+TRAIN: 	 Epoch: 31 	 Loss: -0.00701192463748157
+TRAIN: 	 Epoch: 31 	 Loss: -0.006144137308001518
+TRAIN: 	 Epoch: 31 	 Loss: -0.005914787218595545
+TRAIN: 	 Epoch: 31 	 Loss: -0.005978720794831004
+TRAIN: 	 Epoch: 31 	 Loss: -0.006055336096324027
+TRAIN: 	 Epoch: 31 	 Loss: -0.006256224173638556
+TRAIN: 	 Epoch: 31 	 Loss: -0.006424048263579607
+TRAIN: 	 Epoch: 31 	 Loss: -0.006546558007936586
+TRAIN: 	 Epoch: 31 	 Loss: -0.00655589116892467
+TRAIN: 	 Epoch: 31 	 Loss: -0.006580020121943492
+TRAIN: 	 Epoch: 31 	 Loss: -0.0065420025826564854
+TRAIN: 	 Epoch: 31 	 Loss: -0.0065148105844855305
+TRAIN: 	 Epoch: 31 	 Loss: -0.006450415385188535
+TRAIN: 	 Epoch: 31 	 Loss: -0.006433345398978691
+VALD: 	 Epoch: 31 	 Loss: -0.0030027711763978004
+VALD: 	 Epoch: 31 	 Loss: -0.005940585397183895
+VALD: 	 Epoch: 31 	 Loss: -0.006609480517605941
+VALD: 	 Epoch: 31 	 Loss: -0.006983008235692978
+VALD: 	 Epoch: 31 	 Loss: -0.006985320853737166
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 31
+train_loss -0.006433345398978691
+val_loss -0.006985320853737166
+{'min_val_epoch': 31, 'min_val_loss': -0.006985320853737166}
+******************************
+TRAIN: 	 Epoch: 32 	 Loss: -0.006356365047395229
+TRAIN: 	 Epoch: 32 	 Loss: -0.006752668181434274
+TRAIN: 	 Epoch: 32 	 Loss: -0.007089109160006046
+TRAIN: 	 Epoch: 32 	 Loss: -0.007444541668519378
+TRAIN: 	 Epoch: 32 	 Loss: -0.007354101818054915
+TRAIN: 	 Epoch: 32 	 Loss: -0.0066778340842574835
+TRAIN: 	 Epoch: 32 	 Loss: -0.00570916153602801
+TRAIN: 	 Epoch: 32 	 Loss: -0.0054867245662535424
+TRAIN: 	 Epoch: 32 	 Loss: -0.005490513792513714
+TRAIN: 	 Epoch: 32 	 Loss: -0.005595786417688942
+TRAIN: 	 Epoch: 32 	 Loss: -0.005692069939290046
+TRAIN: 	 Epoch: 32 	 Loss: -0.0057676748177376185
+TRAIN: 	 Epoch: 32 	 Loss: -0.005898770063000624
+TRAIN: 	 Epoch: 32 	 Loss: -0.006036367510075381
+TRAIN: 	 Epoch: 32 	 Loss: -0.0061425629474494295
+TRAIN: 	 Epoch: 32 	 Loss: -0.006275586676110834
+TRAIN: 	 Epoch: 32 	 Loss: -0.006305618754898508
+VALD: 	 Epoch: 32 	 Loss: -0.00036211684346199036
+VALD: 	 Epoch: 32 	 Loss: -0.005511894356459379
+VALD: 	 Epoch: 32 	 Loss: -0.006677241064608097
+VALD: 	 Epoch: 32 	 Loss: -0.007201537257060409
+VALD: 	 Epoch: 32 	 Loss: -0.00723012756064253
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 32
+train_loss -0.006305618754898508
+val_loss -0.00723012756064253
+{'min_val_epoch': 32, 'min_val_loss': -0.00723012756064253}
+******************************
+TRAIN: 	 Epoch: 33 	 Loss: -0.00834430567920208
+TRAIN: 	 Epoch: 33 	 Loss: -0.007920055650174618
+TRAIN: 	 Epoch: 33 	 Loss: -0.008200214865307013
+TRAIN: 	 Epoch: 33 	 Loss: -0.007222605403512716
+TRAIN: 	 Epoch: 33 	 Loss: -0.006048334483057261
+TRAIN: 	 Epoch: 33 	 Loss: -0.005829715247576435
+TRAIN: 	 Epoch: 33 	 Loss: -0.0059075990159596714
+TRAIN: 	 Epoch: 33 	 Loss: -0.006038779567461461
+TRAIN: 	 Epoch: 33 	 Loss: -0.006122181761182017
+TRAIN: 	 Epoch: 33 	 Loss: -0.006251913076266646
+TRAIN: 	 Epoch: 33 	 Loss: -0.006358973724259572
+TRAIN: 	 Epoch: 33 	 Loss: -0.006450911595796545
+TRAIN: 	 Epoch: 33 	 Loss: -0.006410127613120354
+TRAIN: 	 Epoch: 33 	 Loss: -0.006199074642998832
+TRAIN: 	 Epoch: 33 	 Loss: -0.00607675239443779
+TRAIN: 	 Epoch: 33 	 Loss: -0.0060953471402172
+TRAIN: 	 Epoch: 33 	 Loss: -0.006109532485635294
+VALD: 	 Epoch: 33 	 Loss: -0.0032241553999483585
+VALD: 	 Epoch: 33 	 Loss: -0.00645302957855165
+VALD: 	 Epoch: 33 	 Loss: -0.007295343559235334
+VALD: 	 Epoch: 33 	 Loss: -0.007666901336051524
+VALD: 	 Epoch: 33 	 Loss: -0.0076937308570124065
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 33
+train_loss -0.006109532485635294
+val_loss -0.0076937308570124065
+{'min_val_epoch': 33, 'min_val_loss': -0.0076937308570124065}
+******************************
+TRAIN: 	 Epoch: 34 	 Loss: -0.007384215481579304
+TRAIN: 	 Epoch: 34 	 Loss: -0.007719025947153568
+TRAIN: 	 Epoch: 34 	 Loss: -0.007941214678188166
+TRAIN: 	 Epoch: 34 	 Loss: -0.007972030900418758
+TRAIN: 	 Epoch: 34 	 Loss: -0.007747413776814938
+TRAIN: 	 Epoch: 34 	 Loss: -0.006957038460920255
+TRAIN: 	 Epoch: 34 	 Loss: -0.006675005624336856
+TRAIN: 	 Epoch: 34 	 Loss: -0.00671592605067417
+TRAIN: 	 Epoch: 34 	 Loss: -0.006757979281246662
+TRAIN: 	 Epoch: 34 	 Loss: -0.006739452295005321
+TRAIN: 	 Epoch: 34 	 Loss: -0.0067757011645219545
+TRAIN: 	 Epoch: 34 	 Loss: -0.00681952297842751
+TRAIN: 	 Epoch: 34 	 Loss: -0.006929000445569937
+TRAIN: 	 Epoch: 34 	 Loss: -0.006992618786171079
+TRAIN: 	 Epoch: 34 	 Loss: -0.006830344535410404
+TRAIN: 	 Epoch: 34 	 Loss: -0.00655539876606781
+TRAIN: 	 Epoch: 34 	 Loss: -0.006533379119198217
+VALD: 	 Epoch: 34 	 Loss: -0.0025718871038407087
+VALD: 	 Epoch: 34 	 Loss: -0.004752249806188047
+VALD: 	 Epoch: 34 	 Loss: -0.005323113951211174
+VALD: 	 Epoch: 34 	 Loss: -0.005518649879377335
+VALD: 	 Epoch: 34 	 Loss: -0.005516725427137231
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 34
+train_loss -0.006533379119198217
+val_loss -0.005516725427137231
+{'min_val_epoch': 33, 'min_val_loss': -0.0076937308570124065}
+******************************
+TRAIN: 	 Epoch: 35 	 Loss: -0.005517339333891869
+TRAIN: 	 Epoch: 35 	 Loss: -0.006440234836190939
+TRAIN: 	 Epoch: 35 	 Loss: -0.006808212337394555
+TRAIN: 	 Epoch: 35 	 Loss: -0.007045557606033981
+TRAIN: 	 Epoch: 35 	 Loss: -0.007068252936005592
+TRAIN: 	 Epoch: 35 	 Loss: -0.007151584606617689
+TRAIN: 	 Epoch: 35 	 Loss: -0.007258502367351737
+TRAIN: 	 Epoch: 35 	 Loss: -0.007320989796426147
+TRAIN: 	 Epoch: 35 	 Loss: -0.007272672425541613
+TRAIN: 	 Epoch: 35 	 Loss: -0.0069534115493297575
+TRAIN: 	 Epoch: 35 	 Loss: -0.006612752606584268
+TRAIN: 	 Epoch: 35 	 Loss: -0.006629625451751053
+TRAIN: 	 Epoch: 35 	 Loss: -0.00666165086798943
+TRAIN: 	 Epoch: 35 	 Loss: -0.00674440898001194
+TRAIN: 	 Epoch: 35 	 Loss: -0.0068129265060027444
+TRAIN: 	 Epoch: 35 	 Loss: -0.0068894713767804205
+TRAIN: 	 Epoch: 35 	 Loss: -0.006871404940969453
+VALD: 	 Epoch: 35 	 Loss: -0.003101411974057555
+VALD: 	 Epoch: 35 	 Loss: -0.006974494899623096
+VALD: 	 Epoch: 35 	 Loss: -0.007866404562567672
+VALD: 	 Epoch: 35 	 Loss: -0.008245508826803416
+VALD: 	 Epoch: 35 	 Loss: -0.00825123188068282
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 35
+train_loss -0.006871404940969453
+val_loss -0.00825123188068282
+{'min_val_epoch': 35, 'min_val_loss': -0.00825123188068282}
+******************************
+TRAIN: 	 Epoch: 36 	 Loss: -0.007807369343936443
+TRAIN: 	 Epoch: 36 	 Loss: -0.007550558773800731
+TRAIN: 	 Epoch: 36 	 Loss: -0.007609863765537739
+TRAIN: 	 Epoch: 36 	 Loss: -0.006937595899216831
+TRAIN: 	 Epoch: 36 	 Loss: -0.0063895340077579025
+TRAIN: 	 Epoch: 36 	 Loss: -0.006404540191094081
+TRAIN: 	 Epoch: 36 	 Loss: -0.006537719762751034
+TRAIN: 	 Epoch: 36 	 Loss: -0.006727810949087143
+TRAIN: 	 Epoch: 36 	 Loss: -0.006800661329180002
+TRAIN: 	 Epoch: 36 	 Loss: -0.006905913399532437
+TRAIN: 	 Epoch: 36 	 Loss: -0.0069097810086201535
+TRAIN: 	 Epoch: 36 	 Loss: -0.006968293998700877
+TRAIN: 	 Epoch: 36 	 Loss: -0.0068927852150339345
+TRAIN: 	 Epoch: 36 	 Loss: -0.006733604274424059
+TRAIN: 	 Epoch: 36 	 Loss: -0.006678232364356518
+TRAIN: 	 Epoch: 36 	 Loss: -0.006710937013849616
+TRAIN: 	 Epoch: 36 	 Loss: -0.006734923339360941
+VALD: 	 Epoch: 36 	 Loss: -0.003240992082282901
+VALD: 	 Epoch: 36 	 Loss: -0.006727322353981435
+VALD: 	 Epoch: 36 	 Loss: -0.007601352330918114
+VALD: 	 Epoch: 36 	 Loss: -0.007927886152174324
+VALD: 	 Epoch: 36 	 Loss: -0.007939479036151238
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 36
+train_loss -0.006734923339360941
+val_loss -0.007939479036151238
+{'min_val_epoch': 35, 'min_val_loss': -0.00825123188068282}
+******************************
+TRAIN: 	 Epoch: 37 	 Loss: -0.00788554735481739
+TRAIN: 	 Epoch: 37 	 Loss: -0.008147943299263716
+TRAIN: 	 Epoch: 37 	 Loss: -0.008219924755394459
+TRAIN: 	 Epoch: 37 	 Loss: -0.008090252173133194
+TRAIN: 	 Epoch: 37 	 Loss: -0.008132676500827074
+TRAIN: 	 Epoch: 37 	 Loss: -0.008178102395807704
+TRAIN: 	 Epoch: 37 	 Loss: -0.008046913426369429
+TRAIN: 	 Epoch: 37 	 Loss: -0.007716537860687822
+TRAIN: 	 Epoch: 37 	 Loss: -0.007311543656720055
+TRAIN: 	 Epoch: 37 	 Loss: -0.007069595111534
+TRAIN: 	 Epoch: 37 	 Loss: -0.007036082996902141
+TRAIN: 	 Epoch: 37 	 Loss: -0.007080107772101958
+TRAIN: 	 Epoch: 37 	 Loss: -0.007177101734739084
+TRAIN: 	 Epoch: 37 	 Loss: -0.007269829844257661
+TRAIN: 	 Epoch: 37 	 Loss: -0.00739349809785684
+TRAIN: 	 Epoch: 37 	 Loss: -0.007489245210308582
+TRAIN: 	 Epoch: 37 	 Loss: -0.007480936465867452
+VALD: 	 Epoch: 37 	 Loss: -0.0021805688738822937
+VALD: 	 Epoch: 37 	 Loss: -0.0067129782401025295
+VALD: 	 Epoch: 37 	 Loss: -0.007653197273612022
+VALD: 	 Epoch: 37 	 Loss: -0.008225199300795794
+VALD: 	 Epoch: 37 	 Loss: -0.00817843754336519
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 37
+train_loss -0.007480936465867452
+val_loss -0.00817843754336519
+{'min_val_epoch': 35, 'min_val_loss': -0.00825123188068282}
+******************************
+TRAIN: 	 Epoch: 38 	 Loss: -0.007994115352630615
+TRAIN: 	 Epoch: 38 	 Loss: -0.0077766659669578075
+TRAIN: 	 Epoch: 38 	 Loss: -0.007689488430817922
+TRAIN: 	 Epoch: 38 	 Loss: -0.007077766116708517
+TRAIN: 	 Epoch: 38 	 Loss: -0.006573157757520676
+TRAIN: 	 Epoch: 38 	 Loss: -0.006586834477881591
+TRAIN: 	 Epoch: 38 	 Loss: -0.006772463342973164
+TRAIN: 	 Epoch: 38 	 Loss: -0.006975485477596521
+TRAIN: 	 Epoch: 38 	 Loss: -0.007128158791197671
+TRAIN: 	 Epoch: 38 	 Loss: -0.007228202372789383
+TRAIN: 	 Epoch: 38 	 Loss: -0.007349686612459746
+TRAIN: 	 Epoch: 38 	 Loss: -0.007441197677205007
+TRAIN: 	 Epoch: 38 	 Loss: -0.007340160699991079
+TRAIN: 	 Epoch: 38 	 Loss: -0.007096097272421632
+TRAIN: 	 Epoch: 38 	 Loss: -0.007018493736783663
+TRAIN: 	 Epoch: 38 	 Loss: -0.0070376190124079585
+TRAIN: 	 Epoch: 38 	 Loss: -0.007046161452756911
+VALD: 	 Epoch: 38 	 Loss: -0.003993441350758076
+VALD: 	 Epoch: 38 	 Loss: -0.007337011396884918
+VALD: 	 Epoch: 38 	 Loss: -0.008106661339600882
+VALD: 	 Epoch: 38 	 Loss: -0.00845484551973641
+VALD: 	 Epoch: 38 	 Loss: -0.008473958075046539
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 38
+train_loss -0.007046161452756911
+val_loss -0.008473958075046539
+{'min_val_epoch': 38, 'min_val_loss': -0.008473958075046539}
+******************************
+TRAIN: 	 Epoch: 39 	 Loss: -0.008142332546412945
+TRAIN: 	 Epoch: 39 	 Loss: -0.008594738319516182
+TRAIN: 	 Epoch: 39 	 Loss: -0.008396057101587454
+TRAIN: 	 Epoch: 39 	 Loss: -0.008202584460377693
+TRAIN: 	 Epoch: 39 	 Loss: -0.007463069818913937
+TRAIN: 	 Epoch: 39 	 Loss: -0.0068303596538801985
+TRAIN: 	 Epoch: 39 	 Loss: -0.006723590128655944
+TRAIN: 	 Epoch: 39 	 Loss: -0.006890855438541621
+TRAIN: 	 Epoch: 39 	 Loss: -0.0070544145483937525
+TRAIN: 	 Epoch: 39 	 Loss: -0.00713199214078486
+TRAIN: 	 Epoch: 39 	 Loss: -0.007260626901618459
+TRAIN: 	 Epoch: 39 	 Loss: -0.00738979282323271
+TRAIN: 	 Epoch: 39 	 Loss: -0.0073371507728902195
+TRAIN: 	 Epoch: 39 	 Loss: -0.007251151405008776
+TRAIN: 	 Epoch: 39 	 Loss: -0.007188004348427058
+TRAIN: 	 Epoch: 39 	 Loss: -0.007204389636171982
+TRAIN: 	 Epoch: 39 	 Loss: -0.007218846351425083
+VALD: 	 Epoch: 39 	 Loss: -0.0012887697666883469
+VALD: 	 Epoch: 39 	 Loss: -0.005978610832244158
+VALD: 	 Epoch: 39 	 Loss: -0.007192556746304035
+VALD: 	 Epoch: 39 	 Loss: -0.007663096766918898
+VALD: 	 Epoch: 39 	 Loss: -0.0077330520130553335
+******************************
+Epoch: dwS-univ-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 39
+train_loss -0.007218846351425083
+val_loss -0.0077330520130553335
+{'min_val_epoch': 38, 'min_val_loss': -0.008473958075046539}
+******************************

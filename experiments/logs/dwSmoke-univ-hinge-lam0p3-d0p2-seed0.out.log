@@ -1,0 +1,64 @@
+******************************
+Training initiating....
+Namespace(input_size=2, output_size=5, n_stgcnn=1, n_txpcnn=5, kernel_size=3, obs_seq_len=8, pred_seq_len=12, dataset='univ', batch_size=128, num_epochs=2, clip_grad=None, lr=0.01, lr_sh_rate=150, use_lrschd=True, tag='dwSmoke-univ-hinge-lam0p3-d0p2-seed0', seed=0, collision_loss='hinge', lambda_col=0.3, d_min=0.2, ecp_k=10, analytic_beta=10.0, ttc_threshold=2.0, ttc_beta=5.0, d_group=0.5, mask_weight=0.1, base_loss='hinge')
+Processing Data .....
+Processing Data .....
+Data and model loaded
+Checkpoint dir: ./checkpoint/dwSmoke-univ-hinge-lam0p3-d0p2-seed0/
+Training started ...
+TRAIN: 	 Epoch: 0 	 Loss: 0.015506688505411148
+TRAIN: 	 Epoch: 0 	 Loss: 0.015276366844773293
+TRAIN: 	 Epoch: 0 	 Loss: 0.015071661832431952
+TRAIN: 	 Epoch: 0 	 Loss: 0.014821661869063973
+TRAIN: 	 Epoch: 0 	 Loss: 0.014588011614978313
+TRAIN: 	 Epoch: 0 	 Loss: 0.014387941143165031
+TRAIN: 	 Epoch: 0 	 Loss: 0.014177316134529454
+TRAIN: 	 Epoch: 0 	 Loss: 0.013970504398457706
+TRAIN: 	 Epoch: 0 	 Loss: 0.013770373227695623
+TRAIN: 	 Epoch: 0 	 Loss: 0.013569041714072227
+TRAIN: 	 Epoch: 0 	 Loss: 0.013391971757466143
+TRAIN: 	 Epoch: 0 	 Loss: 0.013183542139207324
+TRAIN: 	 Epoch: 0 	 Loss: 0.012987790772548089
+TRAIN: 	 Epoch: 0 	 Loss: 0.012796931035284485
+TRAIN: 	 Epoch: 0 	 Loss: 0.012591218203306198
+TRAIN: 	 Epoch: 0 	 Loss: 0.01240747538395226
+TRAIN: 	 Epoch: 0 	 Loss: 0.012362424291397564
+VALD: 	 Epoch: 0 	 Loss: 0.014973565936088562
+VALD: 	 Epoch: 0 	 Loss: 0.013785891234874725
+VALD: 	 Epoch: 0 	 Loss: 0.01413576491177082
+VALD: 	 Epoch: 0 	 Loss: 0.013076415285468102
+VALD: 	 Epoch: 0 	 Loss: 0.012994404474519335
+******************************
+Epoch: dwSmoke-univ-hinge-lam0p3-d0p2-seed0 : 0
+train_loss 0.012362424291397564
+val_loss 0.012994404474519335
+{'min_val_epoch': 0, 'min_val_loss': 0.012994404474519335}
+******************************
+TRAIN: 	 Epoch: 1 	 Loss: 0.009237255901098251
+TRAIN: 	 Epoch: 1 	 Loss: 0.008977051824331284
+TRAIN: 	 Epoch: 1 	 Loss: 0.008802956901490688
+TRAIN: 	 Epoch: 1 	 Loss: 0.008610567077994347
+TRAIN: 	 Epoch: 1 	 Loss: 0.008441144600510597
+TRAIN: 	 Epoch: 1 	 Loss: 0.008302944401899973
+TRAIN: 	 Epoch: 1 	 Loss: 0.008204651597355093
+TRAIN: 	 Epoch: 1 	 Loss: 0.008026921132113785
+TRAIN: 	 Epoch: 1 	 Loss: 0.007892196635819144
+TRAIN: 	 Epoch: 1 	 Loss: 0.007746206130832434
+TRAIN: 	 Epoch: 1 	 Loss: 0.007635772016576745
+TRAIN: 	 Epoch: 1 	 Loss: 0.007534577821691831
+TRAIN: 	 Epoch: 1 	 Loss: 0.007375708709542568
+TRAIN: 	 Epoch: 1 	 Loss: 0.007232057196753365
+TRAIN: 	 Epoch: 1 	 Loss: 0.007125213369727134
+TRAIN: 	 Epoch: 1 	 Loss: 0.0070131363172549754
+TRAIN: 	 Epoch: 1 	 Loss: 0.007006008041617039
+VALD: 	 Epoch: 1 	 Loss: 0.020120417699217796
+VALD: 	 Epoch: 1 	 Loss: 0.014164339285343885
+VALD: 	 Epoch: 1 	 Loss: 0.01326410969098409
+VALD: 	 Epoch: 1 	 Loss: 0.011571420938707888
+VALD: 	 Epoch: 1 	 Loss: 0.011673568835798299
+******************************
+Epoch: dwSmoke-univ-hinge-lam0p3-d0p2-seed0 : 1
+train_loss 0.007006008041617039
+val_loss 0.011673568835798299
+{'min_val_epoch': 1, 'min_val_loss': 0.011673568835798299}
+******************************

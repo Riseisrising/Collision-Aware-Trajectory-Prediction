@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Experimental roadmap. The main claims use only full 250-epoch K=20 test evaluations; short runs are used for validation selection only.}
+\label{tab:experiment-roadmap}
+\begin{tabular}{llll}
+\toprule
+Study & Purpose & Scale & Role in report \\
+\midrule
+Baseline reproduction & same-code Social-STGCNN reference & 5 full runs & primary comparator \\
+Global UNIV tuning & one shared config per loss tuned on UNIV & 40 full runs & controlled global-config comparison \\
+Dataset-wise tuning & loss/dataset-specific validation selection & 120 short + 12 full confirmations & main quantitative result \\
+Colab reproduction & independent runtime and K sensitivity & K=20/K=100 runs & robustness discussion, not main claim \\
+\bottomrule
+\end{tabular}
+\end{table*}

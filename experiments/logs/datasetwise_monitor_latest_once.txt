@@ -1,0 +1,17 @@
+2026-05-01 20:08:32
+runner_alive=False
+dwF_flags=12
+dwF_checkpoints=12
+error_hits=0
+dwF-eth-analytic-lam0p03-d0p3-analytic_beta10p0-seed0 epoch=249/250
+dwF-eth-ecp-lam0p03-d0p2-ecp_k10p0-seed0 epoch=249/250
+dwF-eth-social_mask-lam0p1-d0p3-d_group0p5-mask_weight0p1-base_losshinge-seed0 epoch=249/250
+dwF-hotel-gauss-lam0p1-d0p2-seed0 epoch=249/250
+dwF-hotel-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 epoch=249/250
+dwF-univ-hinge-lam0p3-d0p3-seed0 epoch=249/250
+dwF-univ-ttc-lam0p03-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 epoch=249/250
+dwF-zara1-gauss-lam0p1-d0p2-seed0 epoch=249/250
+dwF-zara2-analytic-lam0p03-d0p3-analytic_beta10p0-seed0 epoch=249/250
+dwF-zara2-gauss-lam0p1-d0p2-seed0 epoch=249/250
+dwF-zara2-inv-lam0p1-d0p2-seed0 epoch=249/250
+dwF-zara2-ttc-lam0p1-d0p2-ttc_threshold1p0-ttc_beta5p0-seed0 epoch=249/250

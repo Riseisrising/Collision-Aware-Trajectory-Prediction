@@ -1,0 +1,11 @@
+[2026-04-27 20:05:30] queued 18 Stage 2 d_min-scan jobs
+[2026-04-27 20:05:30] MaxParallel=3 ThreadsPerRun=4
+[2026-04-27 20:05:30] start stage2-dmin-eth-gauss-lam0p03-d0p15-rep0
+[2026-04-27 20:05:30] start stage2-dmin-eth-gauss-lam0p03-d0p3-rep0
+[2026-04-27 20:05:30] start stage2-dmin-eth-gauss-lam0p03-d0p5-rep0
+[2026-04-27 20:29:30] start stage2-dmin-eth-inv-lam1p0-d0p15-rep0
+[2026-04-27 20:29:30] start stage2-dmin-eth-inv-lam1p0-d0p3-rep0
+[2026-04-27 20:29:30] start stage2-dmin-eth-inv-lam1p0-d0p5-rep0
+[2026-04-27 20:54:31] start stage2-dmin-eth-analytic-lam0p1-d0p15-rep0
+[2026-04-27 20:54:31] start stage2-dmin-eth-analytic-lam0p1-d0p3-rep0
+[2026-04-27 20:54:31] start stage2-dmin-eth-analytic-lam0p1-d0p5-rep0

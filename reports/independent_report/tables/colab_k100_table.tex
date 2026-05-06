@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Colab K=100 reproduction summary. These runs are used as a sensitivity check rather than the main claim.}
+\label{tab:colab-k100}
+\begin{tabular}{lrrrrr}
+\toprule
+Method & ADE ratio & FDE ratio & ColRate red. \% & Pen. red. \% & MinDist-p10 +\% \\
+\midrule
+ecp & 0.993 & 0.989 & -0.20 & -0.12 & 1.13 \\
+hinge & 1.005 & 1.001 & 0.57 & 1.41 & 1.06 \\
+analytic & 0.984 & 0.986 & -0.62 & -0.36 & 1.07 \\
+gauss & 1.002 & 1.010 & 0.95 & 1.93 & 0.66 \\
+exp & 0.998 & 1.016 & 1.31 & 2.24 & 2.59 \\
+inv & 0.986 & 1.015 & 1.29 & 2.42 & 1.29 \\
+social\_mask & 0.999 & 0.997 & 0.11 & 0.50 & 0.48 \\
+ttc & 1.023 & 1.033 & 0.45 & 1.05 & 1.93 \\
+\bottomrule
+\end{tabular}
+\end{table*}

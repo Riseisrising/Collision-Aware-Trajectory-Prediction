@@ -1,0 +1,50 @@
+\noindent\textbf{Local completion of Protocol A.}
+The Protocol A table above is kept exactly as in the group draft. Table~\ref{tab:protocol_a_local_completion} only adds missing rows from our local full 250-epoch, K=20, seed-0 runs. Overlapping UNIV/ZARA2 rows already present in the group table are intentionally not replaced.
+
+\begin{table*}[htbp]
+\centering
+\tiny
+\renewcommand{\arraystretch}{0.98}
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{|l|l|c|c|c|c|c|c|l|}
+\hline
+Dataset & Loss & $\lambda$ & $d_{\min}$ & ADE & FDE & ColRate$_{avg}$ & ColRate$_{minADE}$ & Note \\
+\hline\hline
+ETH & Baseline & -- & -- & 0.716 & 1.391 & 0.058 & 0.029 & Local reference \\
+HOTEL & Baseline & -- & -- & 0.511 & 0.844 & 0.153 & 0.146 & Local reference \\
+ZARA1 & Baseline & -- & -- & 0.386 & 0.677 & 0.137 & 0.121 & Local reference \\
+ETH & Hinge & 0.300 & 0.200 & 0.752 & 1.525 & 0.049 & 0.043 & Safer, ADE tradeoff \\
+HOTEL & Hinge & 0.300 & 0.200 & 0.468 & 0.726 & 0.117 & 0.076 & ColRate gain \\
+ZARA1 & Hinge & 0.300 & 0.200 & 0.388 & 0.676 & 0.140 & 0.095 & Similar ColRate \\
+ETH & Exp & 0.300 & 0.200 & 0.708 & 1.400 & 0.058 & 0.086 & Similar ColRate \\
+HOTEL & Exp & 0.300 & 0.200 & 0.450 & 0.690 & 0.127 & 0.116 & ColRate gain \\
+ZARA1 & Exp & 0.300 & 0.200 & 0.388 & 0.681 & 0.143 & 0.131 & ColRate worse \\
+ETH & Inv & 0.300 & 0.200 & 0.741 & 1.533 & 0.057 & 0.029 & Similar ColRate \\
+HOTEL & Inv & 0.300 & 0.200 & 0.448 & 0.681 & 0.135 & 0.143 & ColRate gain \\
+ZARA1 & Inv & 0.300 & 0.200 & 0.388 & 0.682 & 0.139 & 0.121 & Similar ColRate \\
+ETH & Gauss & 0.100 & 0.300 & 0.771 & 1.580 & 0.043 & 0.043 & Safer, ADE tradeoff \\
+HOTEL & Gauss & 0.100 & 0.300 & 0.470 & 0.743 & 0.136 & 0.156 & ColRate gain \\
+ZARA1 & Gauss & 0.100 & 0.300 & 0.390 & 0.683 & 0.139 & 0.133 & Similar ColRate \\
+ETH & ECP & 0.100 & 0.200 & 0.736 & 1.494 & 0.044 & 0.043 & ColRate gain \\
+HOTEL & ECP & 0.100 & 0.200 & 0.469 & 0.739 & 0.133 & 0.116 & ColRate gain \\
+ZARA1 & ECP & 0.100 & 0.200 & 0.382 & 0.663 & 0.141 & 0.141 & Similar ColRate \\
+ETH & Analytic & 0.030 & 0.200 & 0.755 & 1.544 & 0.044 & 0.071 & Safer, ADE tradeoff \\
+HOTEL & Analytic & 0.030 & 0.200 & 0.458 & 0.708 & 0.127 & 0.130 & ColRate gain \\
+UNIV & Analytic & 0.030 & 0.200 & 0.467 & 0.859 & 0.862 & 0.851 & Similar ColRate \\
+ZARA1 & Analytic & 0.030 & 0.200 & 0.379 & 0.653 & 0.142 & 0.123 & ColRate worse \\
+ZARA2 & Analytic & 0.030 & 0.200 & 0.306 & 0.489 & 0.445 & 0.434 & ColRate gain \\
+ETH & TTC & 0.030 & 0.200 & 0.719 & 1.416 & 0.070 & 0.071 & ColRate worse \\
+HOTEL & TTC & 0.030 & 0.200 & 0.463 & 0.717 & 0.135 & 0.126 & ColRate gain \\
+UNIV & TTC & 0.030 & 0.200 & 0.476 & 0.858 & 0.877 & 0.864 & ColRate worse \\
+ZARA1 & TTC & 0.030 & 0.200 & 0.383 & 0.667 & 0.137 & 0.125 & Similar ColRate \\
+ZARA2 & TTC & 0.030 & 0.200 & 0.312 & 0.501 & 0.436 & 0.417 & ColRate gain \\
+ETH & Social-mask & 0.100 & 0.200 & 0.707 & 1.397 & 0.054 & 0.071 & Similar ColRate \\
+HOTEL & Social-mask & 0.100 & 0.200 & 0.453 & 0.721 & 0.148 & 0.136 & Similar ColRate \\
+UNIV & Social-mask & 0.100 & 0.200 & 0.467 & 0.866 & 0.866 & 0.853 & ColRate worse \\
+ZARA1 & Social-mask & 0.100 & 0.200 & 0.377 & 0.650 & 0.138 & 0.136 & Similar ColRate \\
+ZARA2 & Social-mask & 0.100 & 0.200 & 0.307 & 0.487 & 0.450 & 0.416 & Similar ColRate \\
+\hline
+\end{tabular}
+\caption{Protocol A local completion from local full 250-epoch K=20 runs. This table supplements missing dataset/loss combinations without replacing rows already present in the group draft.}
+\label{tab:protocol_a_local_completion}
+\end{table*}

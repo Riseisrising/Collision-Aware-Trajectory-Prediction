@@ -1,0 +1,6 @@
+stage,scene,loss,lambda_col,d_min,seed,tag,config_id
+localA,eth,none,0.0,0.2,0,localA-eth-none-lam0p0-d0p2-seed0,none-lam0p0-d0p2
+localA,hotel,none,0.0,0.2,0,localA-hotel-none-lam0p0-d0p2-seed0,none-lam0p0-d0p2
+localA,univ,none,0.0,0.2,0,localA-univ-none-lam0p0-d0p2-seed0,none-lam0p0-d0p2
+localA,zara1,none,0.0,0.2,0,localA-zara1-none-lam0p0-d0p2-seed0,none-lam0p0-d0p2
+localA,zara2,none,0.0,0.2,0,localA-zara2-none-lam0p0-d0p2-seed0,none-lam0p0-d0p2

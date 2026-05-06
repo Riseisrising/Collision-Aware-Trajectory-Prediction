@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime caches
+experiments/.mplconfig/
+
+# LaTeX intermediates
+reports/**/*.aux
+reports/**/*.blg
+reports/**/*.brf
+reports/**/*.log
+reports/**/*.out
+reports/**/*.synctex.gz
+

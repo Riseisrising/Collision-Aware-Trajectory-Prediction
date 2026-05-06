@@ -1,0 +1,1288 @@
+******************************
+Training initiating....
+Namespace(input_size=2, output_size=5, n_stgcnn=1, n_txpcnn=5, kernel_size=3, obs_seq_len=8, pred_seq_len=12, dataset='hotel', batch_size=128, num_epochs=40, clip_grad=None, lr=0.01, lr_sh_rate=150, use_lrschd=True, tag='dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0', seed=0, collision_loss='social_mask', lambda_col=0.03, d_min=0.2, ecp_k=10, analytic_beta=10.0, ttc_threshold=2.0, ttc_beta=5.0, d_group=0.5, mask_weight=0.1, base_loss='hinge')
+Processing Data .....
+Processing Data .....
+Data and model loaded
+Checkpoint dir: ./checkpoint/dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0/
+Training started ...
+TRAIN: 	 Epoch: 0 	 Loss: 0.015624786727130413
+TRAIN: 	 Epoch: 0 	 Loss: 0.01532714394852519
+TRAIN: 	 Epoch: 0 	 Loss: 0.015018210125466188
+TRAIN: 	 Epoch: 0 	 Loss: 0.014760577585548162
+TRAIN: 	 Epoch: 0 	 Loss: 0.014490308985114098
+TRAIN: 	 Epoch: 0 	 Loss: 0.014242978921780983
+TRAIN: 	 Epoch: 0 	 Loss: 0.014018433567668711
+TRAIN: 	 Epoch: 0 	 Loss: 0.013787549803964794
+TRAIN: 	 Epoch: 0 	 Loss: 0.01355640341838201
+TRAIN: 	 Epoch: 0 	 Loss: 0.013340047653764486
+TRAIN: 	 Epoch: 0 	 Loss: 0.013132488185709173
+TRAIN: 	 Epoch: 0 	 Loss: 0.012922292808070779
+TRAIN: 	 Epoch: 0 	 Loss: 0.012711181806830259
+TRAIN: 	 Epoch: 0 	 Loss: 0.01250605205340045
+TRAIN: 	 Epoch: 0 	 Loss: 0.012279796972870826
+TRAIN: 	 Epoch: 0 	 Loss: 0.012064228008966893
+TRAIN: 	 Epoch: 0 	 Loss: 0.011849092045689331
+TRAIN: 	 Epoch: 0 	 Loss: 0.01164687549074491
+TRAIN: 	 Epoch: 0 	 Loss: 0.011457106980838273
+TRAIN: 	 Epoch: 0 	 Loss: 0.011264411173760891
+TRAIN: 	 Epoch: 0 	 Loss: 0.011202150040989026
+VALD: 	 Epoch: 0 	 Loss: 0.01280674897134304
+VALD: 	 Epoch: 0 	 Loss: 0.011480479501187801
+VALD: 	 Epoch: 0 	 Loss: 0.010359674071272215
+VALD: 	 Epoch: 0 	 Loss: 0.009579997858963907
+VALD: 	 Epoch: 0 	 Loss: 0.00946775659462872
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 0
+train_loss 0.011202150040989026
+val_loss 0.00946775659462872
+{'min_val_epoch': 0, 'min_val_loss': 0.00946775659462872}
+******************************
+TRAIN: 	 Epoch: 1 	 Loss: 0.00714846421033144
+TRAIN: 	 Epoch: 1 	 Loss: 0.006911524571478367
+TRAIN: 	 Epoch: 1 	 Loss: 0.006774052356680234
+TRAIN: 	 Epoch: 1 	 Loss: 0.006698358687572181
+TRAIN: 	 Epoch: 1 	 Loss: 0.0065843346528708935
+TRAIN: 	 Epoch: 1 	 Loss: 0.006450742405528824
+TRAIN: 	 Epoch: 1 	 Loss: 0.00640521344861814
+TRAIN: 	 Epoch: 1 	 Loss: 0.006382002728059888
+TRAIN: 	 Epoch: 1 	 Loss: 0.006256826791084475
+TRAIN: 	 Epoch: 1 	 Loss: 0.0061296154744923115
+TRAIN: 	 Epoch: 1 	 Loss: 0.006030136126686226
+TRAIN: 	 Epoch: 1 	 Loss: 0.005910482024773955
+TRAIN: 	 Epoch: 1 	 Loss: 0.005850175682168741
+TRAIN: 	 Epoch: 1 	 Loss: 0.005887592976380672
+TRAIN: 	 Epoch: 1 	 Loss: 0.005856351461261511
+TRAIN: 	 Epoch: 1 	 Loss: 0.00579070023377426
+TRAIN: 	 Epoch: 1 	 Loss: 0.005688592298504184
+TRAIN: 	 Epoch: 1 	 Loss: 0.0055629450232825344
+TRAIN: 	 Epoch: 1 	 Loss: 0.0054299794627647655
+TRAIN: 	 Epoch: 1 	 Loss: 0.005331298778764903
+TRAIN: 	 Epoch: 1 	 Loss: 0.0052914570502896625
+VALD: 	 Epoch: 1 	 Loss: 0.014417139813303947
+VALD: 	 Epoch: 1 	 Loss: 0.00827762030530721
+VALD: 	 Epoch: 1 	 Loss: 0.007504402427002788
+VALD: 	 Epoch: 1 	 Loss: 0.006303686823230237
+VALD: 	 Epoch: 1 	 Loss: 0.007187340714505329
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 1
+train_loss 0.0052914570502896625
+val_loss 0.007187340714505329
+{'min_val_epoch': 1, 'min_val_loss': 0.007187340714505329}
+******************************
+TRAIN: 	 Epoch: 2 	 Loss: 0.0027770320884883404
+TRAIN: 	 Epoch: 2 	 Loss: 0.002972228336147964
+TRAIN: 	 Epoch: 2 	 Loss: 0.0035055254120379686
+TRAIN: 	 Epoch: 2 	 Loss: 0.0043465447961352766
+TRAIN: 	 Epoch: 2 	 Loss: 0.004552665213122964
+TRAIN: 	 Epoch: 2 	 Loss: 0.004489853240860005
+TRAIN: 	 Epoch: 2 	 Loss: 0.004309074986459953
+TRAIN: 	 Epoch: 2 	 Loss: 0.0040457033610437065
+TRAIN: 	 Epoch: 2 	 Loss: 0.0037989725953795845
+TRAIN: 	 Epoch: 2 	 Loss: 0.003697702067438513
+TRAIN: 	 Epoch: 2 	 Loss: 0.004066549717787315
+TRAIN: 	 Epoch: 2 	 Loss: 0.0042616070034758495
+TRAIN: 	 Epoch: 2 	 Loss: 0.00433174586102653
+TRAIN: 	 Epoch: 2 	 Loss: 0.004286076565871814
+TRAIN: 	 Epoch: 2 	 Loss: 0.004159099430156251
+TRAIN: 	 Epoch: 2 	 Loss: 0.00399523042869987
+TRAIN: 	 Epoch: 2 	 Loss: 0.0038838623817462254
+TRAIN: 	 Epoch: 2 	 Loss: 0.004023097280878574
+TRAIN: 	 Epoch: 2 	 Loss: 0.0041063275053410935
+TRAIN: 	 Epoch: 2 	 Loss: 0.004131486645201221
+TRAIN: 	 Epoch: 2 	 Loss: 0.004124557101092342
+VALD: 	 Epoch: 2 	 Loss: 0.005711167119443417
+VALD: 	 Epoch: 2 	 Loss: 0.0037590728024952114
+VALD: 	 Epoch: 2 	 Loss: 0.0033927527644361057
+VALD: 	 Epoch: 2 	 Loss: 0.0028535992023535073
+VALD: 	 Epoch: 2 	 Loss: 0.002865645140649424
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 2
+train_loss 0.004124557101092342
+val_loss 0.002865645140649424
+{'min_val_epoch': 2, 'min_val_loss': 0.002865645140649424}
+******************************
+TRAIN: 	 Epoch: 3 	 Loss: 0.0031056837178766727
+TRAIN: 	 Epoch: 3 	 Loss: 0.0024285835679620504
+TRAIN: 	 Epoch: 3 	 Loss: 0.0019161463909161587
+TRAIN: 	 Epoch: 3 	 Loss: 0.0016723696753615513
+TRAIN: 	 Epoch: 3 	 Loss: 0.0016716929036192595
+TRAIN: 	 Epoch: 3 	 Loss: 0.0020157133209674307
+TRAIN: 	 Epoch: 3 	 Loss: 0.002137830140002604
+TRAIN: 	 Epoch: 3 	 Loss: 0.0019651698603411205
+TRAIN: 	 Epoch: 3 	 Loss: 0.0018360323997007476
+TRAIN: 	 Epoch: 3 	 Loss: 0.001721435401123017
+TRAIN: 	 Epoch: 3 	 Loss: 0.0017985503337430682
+TRAIN: 	 Epoch: 3 	 Loss: 0.0020868691984408847
+TRAIN: 	 Epoch: 3 	 Loss: 0.002259869191150826
+TRAIN: 	 Epoch: 3 	 Loss: 0.002300326304975897
+TRAIN: 	 Epoch: 3 	 Loss: 0.0022730419877916574
+TRAIN: 	 Epoch: 3 	 Loss: 0.002200980219640769
+TRAIN: 	 Epoch: 3 	 Loss: 0.00204761148950852
+TRAIN: 	 Epoch: 3 	 Loss: 0.0018928837218684042
+TRAIN: 	 Epoch: 3 	 Loss: 0.0017591796839903843
+TRAIN: 	 Epoch: 3 	 Loss: 0.001882931508589536
+TRAIN: 	 Epoch: 3 	 Loss: 0.001952488409066623
+VALD: 	 Epoch: 3 	 Loss: 0.008293477818369865
+VALD: 	 Epoch: 3 	 Loss: 0.007302802288904786
+VALD: 	 Epoch: 3 	 Loss: 0.006979089695960283
+VALD: 	 Epoch: 3 	 Loss: 0.006889901356771588
+VALD: 	 Epoch: 3 	 Loss: 0.007073705994948481
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 3
+train_loss 0.001952488409066623
+val_loss 0.007073705994948481
+{'min_val_epoch': 2, 'min_val_loss': 0.002865645140649424}
+******************************
+TRAIN: 	 Epoch: 4 	 Loss: 0.006665040273219347
+TRAIN: 	 Epoch: 4 	 Loss: 0.006290632067248225
+TRAIN: 	 Epoch: 4 	 Loss: 0.005845112881312768
+TRAIN: 	 Epoch: 4 	 Loss: 0.005441752495244145
+TRAIN: 	 Epoch: 4 	 Loss: 0.00501610767096281
+TRAIN: 	 Epoch: 4 	 Loss: 0.004478801100049168
+TRAIN: 	 Epoch: 4 	 Loss: 0.003957271850335279
+TRAIN: 	 Epoch: 4 	 Loss: 0.0034286540940229315
+TRAIN: 	 Epoch: 4 	 Loss: 0.0030491229699691758
+TRAIN: 	 Epoch: 4 	 Loss: 0.002860717695148196
+TRAIN: 	 Epoch: 4 	 Loss: 0.002836263472669419
+TRAIN: 	 Epoch: 4 	 Loss: 0.0027026371669004825
+TRAIN: 	 Epoch: 4 	 Loss: 0.0024879366481819977
+TRAIN: 	 Epoch: 4 	 Loss: 0.0021946156547138734
+TRAIN: 	 Epoch: 4 	 Loss: 0.0019939381745643914
+TRAIN: 	 Epoch: 4 	 Loss: 0.001820176767068915
+TRAIN: 	 Epoch: 4 	 Loss: 0.0016844833855215898
+TRAIN: 	 Epoch: 4 	 Loss: 0.0017051322938641533
+TRAIN: 	 Epoch: 4 	 Loss: 0.0016899928067639273
+TRAIN: 	 Epoch: 4 	 Loss: 0.0015989304272807203
+TRAIN: 	 Epoch: 4 	 Loss: 0.0015615881991528876
+VALD: 	 Epoch: 4 	 Loss: 0.002749939914792776
+VALD: 	 Epoch: 4 	 Loss: -0.00031705619767308235
+VALD: 	 Epoch: 4 	 Loss: -0.0009949990392973025
+VALD: 	 Epoch: 4 	 Loss: -0.001729487965349108
+VALD: 	 Epoch: 4 	 Loss: -0.001144834906582671
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 4
+train_loss 0.0015615881991528876
+val_loss -0.001144834906582671
+{'min_val_epoch': 4, 'min_val_loss': -0.001144834906582671}
+******************************
+TRAIN: 	 Epoch: 5 	 Loss: -0.001443514134734869
+TRAIN: 	 Epoch: 5 	 Loss: -0.0016546810511499643
+TRAIN: 	 Epoch: 5 	 Loss: -0.0012031556689180434
+TRAIN: 	 Epoch: 5 	 Loss: 0.0002369079302297905
+TRAIN: 	 Epoch: 5 	 Loss: 0.0006185870268382132
+TRAIN: 	 Epoch: 5 	 Loss: 0.0006188763363752514
+TRAIN: 	 Epoch: 5 	 Loss: 0.0004470771611002939
+TRAIN: 	 Epoch: 5 	 Loss: 0.00019086277461610734
+TRAIN: 	 Epoch: 5 	 Loss: -5.338741983804438e-05
+TRAIN: 	 Epoch: 5 	 Loss: -0.00014047365984879435
+TRAIN: 	 Epoch: 5 	 Loss: 0.0005630727656270293
+TRAIN: 	 Epoch: 5 	 Loss: 0.0009180419971623147
+TRAIN: 	 Epoch: 5 	 Loss: 0.0011466461672590901
+TRAIN: 	 Epoch: 5 	 Loss: 0.001287841791054234
+TRAIN: 	 Epoch: 5 	 Loss: 0.0012996879833129546
+TRAIN: 	 Epoch: 5 	 Loss: 0.001239075985722593
+TRAIN: 	 Epoch: 5 	 Loss: 0.0011408120660823496
+TRAIN: 	 Epoch: 5 	 Loss: 0.00099822511159194
+TRAIN: 	 Epoch: 5 	 Loss: 0.000842901593147728
+TRAIN: 	 Epoch: 5 	 Loss: 0.000666321229073219
+TRAIN: 	 Epoch: 5 	 Loss: 0.0006667365820514025
+VALD: 	 Epoch: 5 	 Loss: 0.001967841060832143
+VALD: 	 Epoch: 5 	 Loss: -0.0009080505697056651
+VALD: 	 Epoch: 5 	 Loss: -0.0016677652020007372
+VALD: 	 Epoch: 5 	 Loss: -0.0020393880549818277
+VALD: 	 Epoch: 5 	 Loss: -0.001420829319147672
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 5
+train_loss 0.0006667365820514025
+val_loss -0.001420829319147672
+{'min_val_epoch': 5, 'min_val_loss': -0.001420829319147672}
+******************************
+TRAIN: 	 Epoch: 6 	 Loss: -0.0017013598699122667
+TRAIN: 	 Epoch: 6 	 Loss: -0.001467568741645664
+TRAIN: 	 Epoch: 6 	 Loss: 5.254184361547232e-05
+TRAIN: 	 Epoch: 6 	 Loss: 3.24386478496308e-05
+TRAIN: 	 Epoch: 6 	 Loss: -0.0002609479601233033
+TRAIN: 	 Epoch: 6 	 Loss: -0.0006422007290893816
+TRAIN: 	 Epoch: 6 	 Loss: -0.0008872638248119204
+TRAIN: 	 Epoch: 6 	 Loss: -0.0008331782707955426
+TRAIN: 	 Epoch: 6 	 Loss: -0.0004052273359573317
+TRAIN: 	 Epoch: 6 	 Loss: -0.0002666103862793534
+TRAIN: 	 Epoch: 6 	 Loss: -0.0002577805907177125
+TRAIN: 	 Epoch: 6 	 Loss: -0.0003846297578699402
+TRAIN: 	 Epoch: 6 	 Loss: -0.0005471881868288619
+TRAIN: 	 Epoch: 6 	 Loss: -0.0007323784649478122
+TRAIN: 	 Epoch: 6 	 Loss: -0.0008555837095627794
+TRAIN: 	 Epoch: 6 	 Loss: -0.0009387313006072873
+TRAIN: 	 Epoch: 6 	 Loss: -0.0008066708793622264
+TRAIN: 	 Epoch: 6 	 Loss: -0.0006851027690370554
+TRAIN: 	 Epoch: 6 	 Loss: -0.00068929673532119
+TRAIN: 	 Epoch: 6 	 Loss: -0.0007411039349790371
+TRAIN: 	 Epoch: 6 	 Loss: -0.0007548993937175724
+VALD: 	 Epoch: 6 	 Loss: -0.0005130519857630134
+VALD: 	 Epoch: 6 	 Loss: -0.0025429741363041103
+VALD: 	 Epoch: 6 	 Loss: -0.0031489425261194506
+VALD: 	 Epoch: 6 	 Loss: -0.0036041954008396715
+VALD: 	 Epoch: 6 	 Loss: -0.0033389682163170956
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 6
+train_loss -0.0007548993937175724
+val_loss -0.0033389682163170956
+{'min_val_epoch': 6, 'min_val_loss': -0.0033389682163170956}
+******************************
+TRAIN: 	 Epoch: 7 	 Loss: -0.0035146588925272226
+TRAIN: 	 Epoch: 7 	 Loss: -0.003354793065227568
+TRAIN: 	 Epoch: 7 	 Loss: -0.0034102417218188443
+TRAIN: 	 Epoch: 7 	 Loss: -0.0028011993563268334
+TRAIN: 	 Epoch: 7 	 Loss: -0.0013266148278489708
+TRAIN: 	 Epoch: 7 	 Loss: -0.0007457066676579416
+TRAIN: 	 Epoch: 7 	 Loss: -0.00045323885777699094
+TRAIN: 	 Epoch: 7 	 Loss: -0.00045202529872767627
+TRAIN: 	 Epoch: 7 	 Loss: -0.0005514182978206211
+TRAIN: 	 Epoch: 7 	 Loss: -0.0006826599943451584
+TRAIN: 	 Epoch: 7 	 Loss: -0.0008838779441165653
+TRAIN: 	 Epoch: 7 	 Loss: -0.0010504401579964906
+TRAIN: 	 Epoch: 7 	 Loss: -0.0010960263540395177
+TRAIN: 	 Epoch: 7 	 Loss: -0.0006917732285468706
+TRAIN: 	 Epoch: 7 	 Loss: -0.0005249619328727325
+TRAIN: 	 Epoch: 7 	 Loss: -0.0004651309882319765
+TRAIN: 	 Epoch: 7 	 Loss: -0.0004549970001201419
+TRAIN: 	 Epoch: 7 	 Loss: -0.0005295099949257241
+TRAIN: 	 Epoch: 7 	 Loss: -0.0006573834873147701
+TRAIN: 	 Epoch: 7 	 Loss: -0.0007866708328947425
+TRAIN: 	 Epoch: 7 	 Loss: -0.0008230474716484685
+VALD: 	 Epoch: 7 	 Loss: -0.001448251772671938
+VALD: 	 Epoch: 7 	 Loss: -0.003651441540569067
+VALD: 	 Epoch: 7 	 Loss: -0.00422533539434274
+VALD: 	 Epoch: 7 	 Loss: -0.004605435649864376
+VALD: 	 Epoch: 7 	 Loss: -0.004197386535853388
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 7
+train_loss -0.0008230474716484685
+val_loss -0.004197386535853388
+{'min_val_epoch': 7, 'min_val_loss': -0.004197386535853388}
+******************************
+TRAIN: 	 Epoch: 8 	 Loss: -0.0041445167735219
+TRAIN: 	 Epoch: 8 	 Loss: -0.0038198446854948997
+TRAIN: 	 Epoch: 8 	 Loss: -0.003902801778167486
+TRAIN: 	 Epoch: 8 	 Loss: -0.0038192254141904414
+TRAIN: 	 Epoch: 8 	 Loss: -0.0038228831253945827
+TRAIN: 	 Epoch: 8 	 Loss: -0.0037545431405305862
+TRAIN: 	 Epoch: 8 	 Loss: -0.0029347704590431283
+TRAIN: 	 Epoch: 8 	 Loss: -0.0022841231257189065
+TRAIN: 	 Epoch: 8 	 Loss: -0.00198632244589842
+TRAIN: 	 Epoch: 8 	 Loss: -0.0018690435332246124
+TRAIN: 	 Epoch: 8 	 Loss: -0.0018789028135043654
+TRAIN: 	 Epoch: 8 	 Loss: -0.001990098321887975
+TRAIN: 	 Epoch: 8 	 Loss: -0.0021185480111923357
+TRAIN: 	 Epoch: 8 	 Loss: -0.0022609737019852866
+TRAIN: 	 Epoch: 8 	 Loss: -0.0023544719365114967
+TRAIN: 	 Epoch: 8 	 Loss: -0.002401350582658779
+TRAIN: 	 Epoch: 8 	 Loss: -0.002259753731884891
+TRAIN: 	 Epoch: 8 	 Loss: -0.002167242325413099
+TRAIN: 	 Epoch: 8 	 Loss: -0.002197141187839167
+TRAIN: 	 Epoch: 8 	 Loss: -0.002260180380926613
+TRAIN: 	 Epoch: 8 	 Loss: -0.002281961560557376
+VALD: 	 Epoch: 8 	 Loss: 0.0005345898098312318
+VALD: 	 Epoch: 8 	 Loss: -0.002623735024826601
+VALD: 	 Epoch: 8 	 Loss: -0.0031562793883495033
+VALD: 	 Epoch: 8 	 Loss: -0.00351814461464528
+VALD: 	 Epoch: 8 	 Loss: -0.002744568226897966
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 8
+train_loss -0.002281961560557376
+val_loss -0.002744568226897966
+{'min_val_epoch': 7, 'min_val_loss': -0.004197386535853388}
+******************************
+TRAIN: 	 Epoch: 9 	 Loss: -0.004027246963232756
+TRAIN: 	 Epoch: 9 	 Loss: -0.004263431765139103
+TRAIN: 	 Epoch: 9 	 Loss: -0.004367144778370857
+TRAIN: 	 Epoch: 9 	 Loss: -0.0035735283163376153
+TRAIN: 	 Epoch: 9 	 Loss: -0.0018554737325757742
+TRAIN: 	 Epoch: 9 	 Loss: -0.0015203831280814484
+TRAIN: 	 Epoch: 9 	 Loss: -0.0014341797338732118
+TRAIN: 	 Epoch: 9 	 Loss: -0.0015045446743897628
+TRAIN: 	 Epoch: 9 	 Loss: -0.0017395966214179578
+TRAIN: 	 Epoch: 9 	 Loss: -0.001954090627259575
+TRAIN: 	 Epoch: 9 	 Loss: -0.0021707866293251177
+TRAIN: 	 Epoch: 9 	 Loss: -0.002320832948801884
+TRAIN: 	 Epoch: 9 	 Loss: -0.0022195968844103985
+TRAIN: 	 Epoch: 9 	 Loss: -0.0016966506435502587
+TRAIN: 	 Epoch: 9 	 Loss: -0.0015763152681756766
+TRAIN: 	 Epoch: 9 	 Loss: -0.001527456153780804
+TRAIN: 	 Epoch: 9 	 Loss: -0.0015564448806210695
+TRAIN: 	 Epoch: 9 	 Loss: -0.0016332214727299288
+TRAIN: 	 Epoch: 9 	 Loss: -0.0017623721551468694
+TRAIN: 	 Epoch: 9 	 Loss: -0.0019224104777094907
+TRAIN: 	 Epoch: 9 	 Loss: -0.001963436541793065
+VALD: 	 Epoch: 9 	 Loss: -0.00017768627731129527
+VALD: 	 Epoch: 9 	 Loss: -0.0035158357059117407
+VALD: 	 Epoch: 9 	 Loss: -0.004081244017773618
+VALD: 	 Epoch: 9 	 Loss: -0.004461473828996532
+VALD: 	 Epoch: 9 	 Loss: -0.003852209403223078
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 9
+train_loss -0.001963436541793065
+val_loss -0.003852209403223078
+{'min_val_epoch': 7, 'min_val_loss': -0.004197386535853388}
+******************************
+TRAIN: 	 Epoch: 10 	 Loss: -0.005266144871711731
+TRAIN: 	 Epoch: 10 	 Loss: -0.0049189068377017975
+TRAIN: 	 Epoch: 10 	 Loss: -0.004957933599750201
+TRAIN: 	 Epoch: 10 	 Loss: -0.004653853946365416
+TRAIN: 	 Epoch: 10 	 Loss: -0.0037508056964725258
+TRAIN: 	 Epoch: 10 	 Loss: -0.003377850380881379
+TRAIN: 	 Epoch: 10 	 Loss: -0.003361318010969886
+TRAIN: 	 Epoch: 10 	 Loss: -0.003438984407694079
+TRAIN: 	 Epoch: 10 	 Loss: -0.0035862987472986183
+TRAIN: 	 Epoch: 10 	 Loss: -0.0037418015883304177
+TRAIN: 	 Epoch: 10 	 Loss: -0.003793919554234228
+TRAIN: 	 Epoch: 10 	 Loss: -0.003041665661536778
+TRAIN: 	 Epoch: 10 	 Loss: -0.0025257923228379628
+TRAIN: 	 Epoch: 10 	 Loss: -0.0021375331146243426
+TRAIN: 	 Epoch: 10 	 Loss: -0.0018817241924504438
+TRAIN: 	 Epoch: 10 	 Loss: -0.0016972253797575831
+TRAIN: 	 Epoch: 10 	 Loss: -0.0016014556206167018
+TRAIN: 	 Epoch: 10 	 Loss: -0.001552890727907652
+TRAIN: 	 Epoch: 10 	 Loss: -0.001562153400108831
+TRAIN: 	 Epoch: 10 	 Loss: -0.0016353945891751209
+TRAIN: 	 Epoch: 10 	 Loss: -0.0016523547353525987
+VALD: 	 Epoch: 10 	 Loss: -0.0029353939462453127
+VALD: 	 Epoch: 10 	 Loss: -0.0042139008874073625
+VALD: 	 Epoch: 10 	 Loss: -0.004493114460880558
+VALD: 	 Epoch: 10 	 Loss: -0.004646120185498148
+VALD: 	 Epoch: 10 	 Loss: -0.004387022936401736
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 10
+train_loss -0.0016523547353525987
+val_loss -0.004387022936401736
+{'min_val_epoch': 10, 'min_val_loss': -0.004387022936401736}
+******************************
+TRAIN: 	 Epoch: 11 	 Loss: -0.003715408267453313
+TRAIN: 	 Epoch: 11 	 Loss: -0.004132079076953232
+TRAIN: 	 Epoch: 11 	 Loss: -0.004377726698294282
+TRAIN: 	 Epoch: 11 	 Loss: -0.004408038861583918
+TRAIN: 	 Epoch: 11 	 Loss: -0.004612122615799308
+TRAIN: 	 Epoch: 11 	 Loss: -0.004758017409282426
+TRAIN: 	 Epoch: 11 	 Loss: -0.004306173201517335
+TRAIN: 	 Epoch: 11 	 Loss: -0.0031446621142094955
+TRAIN: 	 Epoch: 11 	 Loss: -0.002924112590133316
+TRAIN: 	 Epoch: 11 	 Loss: -0.002869340556208044
+TRAIN: 	 Epoch: 11 	 Loss: -0.0028867649485949764
+TRAIN: 	 Epoch: 11 	 Loss: -0.002999653370352462
+TRAIN: 	 Epoch: 11 	 Loss: -0.0031391815909256157
+TRAIN: 	 Epoch: 11 	 Loss: -0.0032370585665505913
+TRAIN: 	 Epoch: 11 	 Loss: -0.003377812223819395
+TRAIN: 	 Epoch: 11 	 Loss: -0.0034795180181390606
+TRAIN: 	 Epoch: 11 	 Loss: -0.0034728081937988892
+TRAIN: 	 Epoch: 11 	 Loss: -0.00317115435609594
+TRAIN: 	 Epoch: 11 	 Loss: -0.003019253213240422
+TRAIN: 	 Epoch: 11 	 Loss: -0.002968961086298805
+TRAIN: 	 Epoch: 11 	 Loss: -0.0029765228276286753
+VALD: 	 Epoch: 11 	 Loss: -0.002989780390635133
+VALD: 	 Epoch: 11 	 Loss: -0.004000618704594672
+VALD: 	 Epoch: 11 	 Loss: -0.004238612096135815
+VALD: 	 Epoch: 11 	 Loss: -0.004396580334287137
+VALD: 	 Epoch: 11 	 Loss: -0.0042016858927869565
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 11
+train_loss -0.0029765228276286753
+val_loss -0.0042016858927869565
+{'min_val_epoch': 10, 'min_val_loss': -0.004387022936401736}
+******************************
+TRAIN: 	 Epoch: 12 	 Loss: -0.00370192201808095
+TRAIN: 	 Epoch: 12 	 Loss: -0.004142730263993144
+TRAIN: 	 Epoch: 12 	 Loss: -0.004551317077130079
+TRAIN: 	 Epoch: 12 	 Loss: -0.004908907343633473
+TRAIN: 	 Epoch: 12 	 Loss: -0.004977354966104031
+TRAIN: 	 Epoch: 12 	 Loss: -0.0050121577611813945
+TRAIN: 	 Epoch: 12 	 Loss: -0.005159608288002866
+TRAIN: 	 Epoch: 12 	 Loss: -0.005071323073934764
+TRAIN: 	 Epoch: 12 	 Loss: -0.004755410029449397
+TRAIN: 	 Epoch: 12 	 Loss: -0.00444292175816372
+TRAIN: 	 Epoch: 12 	 Loss: -0.0043959791285239835
+TRAIN: 	 Epoch: 12 	 Loss: -0.004443361899272229
+TRAIN: 	 Epoch: 12 	 Loss: -0.0045248656623208755
+TRAIN: 	 Epoch: 12 	 Loss: -0.0045977391585308525
+TRAIN: 	 Epoch: 12 	 Loss: -0.004671188513748347
+TRAIN: 	 Epoch: 12 	 Loss: -0.004720726668892894
+TRAIN: 	 Epoch: 12 	 Loss: -0.0044946513953618705
+TRAIN: 	 Epoch: 12 	 Loss: -0.0042244438777237926
+TRAIN: 	 Epoch: 12 	 Loss: -0.004155084103235583
+TRAIN: 	 Epoch: 12 	 Loss: -0.004150856965861749
+TRAIN: 	 Epoch: 12 	 Loss: -0.0041653244133604975
+VALD: 	 Epoch: 12 	 Loss: -0.004328078590333462
+VALD: 	 Epoch: 12 	 Loss: -0.005683281924575567
+VALD: 	 Epoch: 12 	 Loss: -0.005912699581434329
+VALD: 	 Epoch: 12 	 Loss: -0.006066375062800944
+VALD: 	 Epoch: 12 	 Loss: -0.005769238955732705
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 12
+train_loss -0.0041653244133604975
+val_loss -0.005769238955732705
+{'min_val_epoch': 12, 'min_val_loss': -0.005769238955732705}
+******************************
+TRAIN: 	 Epoch: 13 	 Loss: -0.005484011024236679
+TRAIN: 	 Epoch: 13 	 Loss: -0.005773407639935613
+TRAIN: 	 Epoch: 13 	 Loss: -0.005978631787002087
+TRAIN: 	 Epoch: 13 	 Loss: -0.0061317626386880875
+TRAIN: 	 Epoch: 13 	 Loss: -0.006008186098188162
+TRAIN: 	 Epoch: 13 	 Loss: -0.005621923599392176
+TRAIN: 	 Epoch: 13 	 Loss: -0.004632982026253428
+TRAIN: 	 Epoch: 13 	 Loss: -0.00421281429589726
+TRAIN: 	 Epoch: 13 	 Loss: -0.004018334490764473
+TRAIN: 	 Epoch: 13 	 Loss: -0.00402650807518512
+TRAIN: 	 Epoch: 13 	 Loss: -0.004094822099432349
+TRAIN: 	 Epoch: 13 	 Loss: -0.004191296698991209
+TRAIN: 	 Epoch: 13 	 Loss: -0.0043339201858123904
+TRAIN: 	 Epoch: 13 	 Loss: -0.004443915976610567
+TRAIN: 	 Epoch: 13 	 Loss: -0.004531613908087214
+TRAIN: 	 Epoch: 13 	 Loss: -0.004487117694225162
+TRAIN: 	 Epoch: 13 	 Loss: -0.00431399921174435
+TRAIN: 	 Epoch: 13 	 Loss: -0.004215857479721308
+TRAIN: 	 Epoch: 13 	 Loss: -0.004251265898346901
+TRAIN: 	 Epoch: 13 	 Loss: -0.004329525958746671
+TRAIN: 	 Epoch: 13 	 Loss: -0.004359070926835745
+VALD: 	 Epoch: 13 	 Loss: -0.004811735823750496
+VALD: 	 Epoch: 13 	 Loss: -0.006569500081241131
+VALD: 	 Epoch: 13 	 Loss: -0.006803425184140603
+VALD: 	 Epoch: 13 	 Loss: -0.0068862695479765534
+VALD: 	 Epoch: 13 	 Loss: -0.006387277357820151
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 13
+train_loss -0.004359070926835745
+val_loss -0.006387277357820151
+{'min_val_epoch': 13, 'min_val_loss': -0.006387277357820151}
+******************************
+TRAIN: 	 Epoch: 14 	 Loss: -0.006158686242997646
+TRAIN: 	 Epoch: 14 	 Loss: -0.005885683232918382
+TRAIN: 	 Epoch: 14 	 Loss: -0.0053915465250611305
+TRAIN: 	 Epoch: 14 	 Loss: -0.004103747331100749
+TRAIN: 	 Epoch: 14 	 Loss: -0.0036267966177547352
+TRAIN: 	 Epoch: 14 	 Loss: -0.0037015192331940248
+TRAIN: 	 Epoch: 14 	 Loss: -0.0038883221173559184
+TRAIN: 	 Epoch: 14 	 Loss: -0.00412910077466222
+TRAIN: 	 Epoch: 14 	 Loss: -0.004335397396870475
+TRAIN: 	 Epoch: 14 	 Loss: -0.004537167919625063
+TRAIN: 	 Epoch: 14 	 Loss: -0.004662281755537895
+TRAIN: 	 Epoch: 14 	 Loss: -0.0046161083021919085
+TRAIN: 	 Epoch: 14 	 Loss: -0.004289379465402677
+TRAIN: 	 Epoch: 14 	 Loss: -0.004176873594198176
+TRAIN: 	 Epoch: 14 	 Loss: -0.0041583198869678505
+TRAIN: 	 Epoch: 14 	 Loss: -0.004232769232658029
+TRAIN: 	 Epoch: 14 	 Loss: -0.004321479304481353
+TRAIN: 	 Epoch: 14 	 Loss: -0.004452142202353571
+TRAIN: 	 Epoch: 14 	 Loss: -0.004521717523426847
+TRAIN: 	 Epoch: 14 	 Loss: -0.00462104667458334
+TRAIN: 	 Epoch: 14 	 Loss: -0.004638637337078245
+VALD: 	 Epoch: 14 	 Loss: -0.0056752609089016914
+VALD: 	 Epoch: 14 	 Loss: -0.0076577747240662575
+VALD: 	 Epoch: 14 	 Loss: -0.0078316330909729
+VALD: 	 Epoch: 14 	 Loss: -0.007852664683014154
+VALD: 	 Epoch: 14 	 Loss: -0.007223831426694197
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 14
+train_loss -0.004638637337078245
+val_loss -0.007223831426694197
+{'min_val_epoch': 14, 'min_val_loss': -0.007223831426694197}
+******************************
+TRAIN: 	 Epoch: 15 	 Loss: -0.006721336394548416
+TRAIN: 	 Epoch: 15 	 Loss: -0.006749238120391965
+TRAIN: 	 Epoch: 15 	 Loss: -0.0065840561874210835
+TRAIN: 	 Epoch: 15 	 Loss: -0.006154858041554689
+TRAIN: 	 Epoch: 15 	 Loss: -0.0049078995871241204
+TRAIN: 	 Epoch: 15 	 Loss: -0.004429473778145621
+TRAIN: 	 Epoch: 15 	 Loss: -0.004375339954484454
+TRAIN: 	 Epoch: 15 	 Loss: -0.004488739886255644
+TRAIN: 	 Epoch: 15 	 Loss: -0.0046443478228563135
+TRAIN: 	 Epoch: 15 	 Loss: -0.004839059712685412
+TRAIN: 	 Epoch: 15 	 Loss: -0.005000289870209103
+TRAIN: 	 Epoch: 15 	 Loss: -0.005124283995125249
+TRAIN: 	 Epoch: 15 	 Loss: -0.005177990499270471
+TRAIN: 	 Epoch: 15 	 Loss: -0.005057911889057972
+TRAIN: 	 Epoch: 15 	 Loss: -0.004822078045981471
+TRAIN: 	 Epoch: 15 	 Loss: -0.004831808889775857
+TRAIN: 	 Epoch: 15 	 Loss: -0.004896910540564396
+TRAIN: 	 Epoch: 15 	 Loss: -0.004963272672790077
+TRAIN: 	 Epoch: 15 	 Loss: -0.005017082042621424
+TRAIN: 	 Epoch: 15 	 Loss: -0.005123163813186693
+TRAIN: 	 Epoch: 15 	 Loss: -0.005131007660806478
+VALD: 	 Epoch: 15 	 Loss: -0.005261105950921774
+VALD: 	 Epoch: 15 	 Loss: -0.007220299215987325
+VALD: 	 Epoch: 15 	 Loss: -0.007391488800446193
+VALD: 	 Epoch: 15 	 Loss: -0.0074004941852763295
+VALD: 	 Epoch: 15 	 Loss: -0.006780707365840722
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 15
+train_loss -0.005131007660806478
+val_loss -0.006780707365840722
+{'min_val_epoch': 14, 'min_val_loss': -0.007223831426694197}
+******************************
+TRAIN: 	 Epoch: 16 	 Loss: -0.00716760428622365
+TRAIN: 	 Epoch: 16 	 Loss: -0.006844490068033338
+TRAIN: 	 Epoch: 16 	 Loss: -0.006577753772338231
+TRAIN: 	 Epoch: 16 	 Loss: -0.0050726658664643764
+TRAIN: 	 Epoch: 16 	 Loss: -0.0037844824371859433
+TRAIN: 	 Epoch: 16 	 Loss: -0.00368130721229439
+TRAIN: 	 Epoch: 16 	 Loss: -0.003712968485030745
+TRAIN: 	 Epoch: 16 	 Loss: -0.0038972593465587124
+TRAIN: 	 Epoch: 16 	 Loss: -0.004077959223650396
+TRAIN: 	 Epoch: 16 	 Loss: -0.004327555641066283
+TRAIN: 	 Epoch: 16 	 Loss: -0.004577184254726903
+TRAIN: 	 Epoch: 16 	 Loss: -0.004802363953785971
+TRAIN: 	 Epoch: 16 	 Loss: -0.005007172710835361
+TRAIN: 	 Epoch: 16 	 Loss: -0.005139058148155787
+TRAIN: 	 Epoch: 16 	 Loss: -0.00502495007434239
+TRAIN: 	 Epoch: 16 	 Loss: -0.004653945543395821
+TRAIN: 	 Epoch: 16 	 Loss: -0.004599374794291661
+TRAIN: 	 Epoch: 16 	 Loss: -0.004598992456319845
+TRAIN: 	 Epoch: 16 	 Loss: -0.004674272728152573
+TRAIN: 	 Epoch: 16 	 Loss: -0.004745662183267996
+TRAIN: 	 Epoch: 16 	 Loss: -0.004762633267787207
+VALD: 	 Epoch: 16 	 Loss: -0.005762677174061537
+VALD: 	 Epoch: 16 	 Loss: -0.007294643437489867
+VALD: 	 Epoch: 16 	 Loss: -0.0075041538414855795
+VALD: 	 Epoch: 16 	 Loss: -0.007516102748923004
+VALD: 	 Epoch: 16 	 Loss: -0.006987274077011575
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 16
+train_loss -0.004762633267787207
+val_loss -0.006987274077011575
+{'min_val_epoch': 14, 'min_val_loss': -0.007223831426694197}
+******************************
+TRAIN: 	 Epoch: 17 	 Loss: -0.006389687769114971
+TRAIN: 	 Epoch: 17 	 Loss: -0.006695970427244902
+TRAIN: 	 Epoch: 17 	 Loss: -0.006906991514066855
+TRAIN: 	 Epoch: 17 	 Loss: -0.006487086764536798
+TRAIN: 	 Epoch: 17 	 Loss: -0.0052795177150983365
+TRAIN: 	 Epoch: 17 	 Loss: -0.004941985578625463
+TRAIN: 	 Epoch: 17 	 Loss: -0.005040342075517401
+TRAIN: 	 Epoch: 17 	 Loss: -0.005152548215846764
+TRAIN: 	 Epoch: 17 	 Loss: -0.00529303636156126
+TRAIN: 	 Epoch: 17 	 Loss: -0.005423335792147555
+TRAIN: 	 Epoch: 17 	 Loss: -0.005578525843289258
+TRAIN: 	 Epoch: 17 	 Loss: -0.005688508829431764
+TRAIN: 	 Epoch: 17 	 Loss: -0.005812863364833622
+TRAIN: 	 Epoch: 17 	 Loss: -0.005855826737907981
+TRAIN: 	 Epoch: 17 	 Loss: -0.005923945093915487
+TRAIN: 	 Epoch: 17 	 Loss: -0.00583567965986731
+TRAIN: 	 Epoch: 17 	 Loss: -0.0056697437488337
+TRAIN: 	 Epoch: 17 	 Loss: -0.005558817694287023
+TRAIN: 	 Epoch: 17 	 Loss: -0.005553890578755129
+TRAIN: 	 Epoch: 17 	 Loss: -0.005596862146921922
+TRAIN: 	 Epoch: 17 	 Loss: -0.005613754726745297
+VALD: 	 Epoch: 17 	 Loss: -0.006603389512747526
+VALD: 	 Epoch: 17 	 Loss: -0.008074175333604217
+VALD: 	 Epoch: 17 	 Loss: -0.008188179849336544
+VALD: 	 Epoch: 17 	 Loss: -0.008216917864046991
+VALD: 	 Epoch: 17 	 Loss: -0.007736846828614264
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 17
+train_loss -0.005613754726745297
+val_loss -0.007736846828614264
+{'min_val_epoch': 17, 'min_val_loss': -0.007736846828614264}
+******************************
+TRAIN: 	 Epoch: 18 	 Loss: -0.0076286764815449715
+TRAIN: 	 Epoch: 18 	 Loss: -0.007067993516102433
+TRAIN: 	 Epoch: 18 	 Loss: -0.006826846084247033
+TRAIN: 	 Epoch: 18 	 Loss: -0.0063717017183080316
+TRAIN: 	 Epoch: 18 	 Loss: -0.005933821015059948
+TRAIN: 	 Epoch: 18 	 Loss: -0.005727059052636226
+TRAIN: 	 Epoch: 18 	 Loss: -0.005851733298706157
+TRAIN: 	 Epoch: 18 	 Loss: -0.005987074342556298
+TRAIN: 	 Epoch: 18 	 Loss: -0.00614716454098622
+TRAIN: 	 Epoch: 18 	 Loss: -0.0062715908046811816
+TRAIN: 	 Epoch: 18 	 Loss: -0.00624349924989722
+TRAIN: 	 Epoch: 18 	 Loss: -0.005848887163059165
+TRAIN: 	 Epoch: 18 	 Loss: -0.005657041749845331
+TRAIN: 	 Epoch: 18 	 Loss: -0.005640810438697892
+TRAIN: 	 Epoch: 18 	 Loss: -0.005687056435272097
+TRAIN: 	 Epoch: 18 	 Loss: -0.0057213606050936505
+TRAIN: 	 Epoch: 18 	 Loss: -0.005784066270708162
+TRAIN: 	 Epoch: 18 	 Loss: -0.0058364685133306515
+TRAIN: 	 Epoch: 18 	 Loss: -0.005832283059135079
+TRAIN: 	 Epoch: 18 	 Loss: -0.00580401144688949
+TRAIN: 	 Epoch: 18 	 Loss: -0.005802985944238735
+VALD: 	 Epoch: 18 	 Loss: -0.0062441593036055565
+VALD: 	 Epoch: 18 	 Loss: -0.007322914432734251
+VALD: 	 Epoch: 18 	 Loss: -0.007438650509963433
+VALD: 	 Epoch: 18 	 Loss: -0.007488557719625533
+VALD: 	 Epoch: 18 	 Loss: -0.007116780380887878
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 18
+train_loss -0.005802985944238735
+val_loss -0.007116780380887878
+{'min_val_epoch': 17, 'min_val_loss': -0.007736846828614264}
+******************************
+TRAIN: 	 Epoch: 19 	 Loss: -0.006286446936428547
+TRAIN: 	 Epoch: 19 	 Loss: -0.006841139169409871
+TRAIN: 	 Epoch: 19 	 Loss: -0.007017938730617364
+TRAIN: 	 Epoch: 19 	 Loss: -0.006876725354231894
+TRAIN: 	 Epoch: 19 	 Loss: -0.006410102732479573
+TRAIN: 	 Epoch: 19 	 Loss: -0.00584004291643699
+TRAIN: 	 Epoch: 19 	 Loss: -0.00577228216986571
+TRAIN: 	 Epoch: 19 	 Loss: -0.005849239008966833
+TRAIN: 	 Epoch: 19 	 Loss: -0.00600315739090244
+TRAIN: 	 Epoch: 19 	 Loss: -0.006121837487444282
+TRAIN: 	 Epoch: 19 	 Loss: -0.006181780333546075
+TRAIN: 	 Epoch: 19 	 Loss: -0.006319200542444984
+TRAIN: 	 Epoch: 19 	 Loss: -0.006387777626514435
+TRAIN: 	 Epoch: 19 	 Loss: -0.006118008351352598
+TRAIN: 	 Epoch: 19 	 Loss: -0.005919375596567989
+TRAIN: 	 Epoch: 19 	 Loss: -0.0059182238328503445
+TRAIN: 	 Epoch: 19 	 Loss: -0.005959843518212438
+TRAIN: 	 Epoch: 19 	 Loss: -0.0060422805577723514
+TRAIN: 	 Epoch: 19 	 Loss: -0.006132656549054541
+TRAIN: 	 Epoch: 19 	 Loss: -0.006170094234403223
+TRAIN: 	 Epoch: 19 	 Loss: -0.006194567969880291
+VALD: 	 Epoch: 19 	 Loss: -0.007212879601866007
+VALD: 	 Epoch: 19 	 Loss: -0.009005131898447871
+VALD: 	 Epoch: 19 	 Loss: -0.00915484425301353
+VALD: 	 Epoch: 19 	 Loss: -0.009073241031728685
+VALD: 	 Epoch: 19 	 Loss: -0.008418737690229923
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 19
+train_loss -0.006194567969880291
+val_loss -0.008418737690229923
+{'min_val_epoch': 19, 'min_val_loss': -0.008418737690229923}
+******************************
+TRAIN: 	 Epoch: 20 	 Loss: -0.007779563311487436
+TRAIN: 	 Epoch: 20 	 Loss: -0.00813171244226396
+TRAIN: 	 Epoch: 20 	 Loss: -0.007750552923729022
+TRAIN: 	 Epoch: 20 	 Loss: -0.007610752247273922
+TRAIN: 	 Epoch: 20 	 Loss: -0.007363518979400396
+TRAIN: 	 Epoch: 20 	 Loss: -0.006666918207580845
+TRAIN: 	 Epoch: 20 	 Loss: -0.00627304008230567
+TRAIN: 	 Epoch: 20 	 Loss: -0.006293245649430901
+TRAIN: 	 Epoch: 20 	 Loss: -0.006348914001137018
+TRAIN: 	 Epoch: 20 	 Loss: -0.00650288206525147
+TRAIN: 	 Epoch: 20 	 Loss: -0.0065844801085239105
+TRAIN: 	 Epoch: 20 	 Loss: -0.006681634074387451
+TRAIN: 	 Epoch: 20 	 Loss: -0.006744348229123996
+TRAIN: 	 Epoch: 20 	 Loss: -0.006729351123794913
+TRAIN: 	 Epoch: 20 	 Loss: -0.006530271004885435
+TRAIN: 	 Epoch: 20 	 Loss: -0.006479389761807397
+TRAIN: 	 Epoch: 20 	 Loss: -0.006506300366976682
+TRAIN: 	 Epoch: 20 	 Loss: -0.0065362264350470566
+TRAIN: 	 Epoch: 20 	 Loss: -0.006600826537530673
+TRAIN: 	 Epoch: 20 	 Loss: -0.006644710223190487
+TRAIN: 	 Epoch: 20 	 Loss: -0.0066336944940555255
+VALD: 	 Epoch: 20 	 Loss: -0.007348310202360153
+VALD: 	 Epoch: 20 	 Loss: -0.009027120657265186
+VALD: 	 Epoch: 20 	 Loss: -0.009247615312536558
+VALD: 	 Epoch: 20 	 Loss: -0.009141625370830297
+VALD: 	 Epoch: 20 	 Loss: -0.008353419158001836
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 20
+train_loss -0.0066336944940555255
+val_loss -0.008353419158001836
+{'min_val_epoch': 19, 'min_val_loss': -0.008418737690229923}
+******************************
+TRAIN: 	 Epoch: 21 	 Loss: -0.007732112426310778
+TRAIN: 	 Epoch: 21 	 Loss: -0.007600742159411311
+TRAIN: 	 Epoch: 21 	 Loss: -0.007065208628773689
+TRAIN: 	 Epoch: 21 	 Loss: -0.0068507271353155375
+TRAIN: 	 Epoch: 21 	 Loss: -0.0061811751686036585
+TRAIN: 	 Epoch: 21 	 Loss: -0.006129856298988064
+TRAIN: 	 Epoch: 21 	 Loss: -0.006276458501815796
+TRAIN: 	 Epoch: 21 	 Loss: -0.006392204144503921
+TRAIN: 	 Epoch: 21 	 Loss: -0.006554184843682581
+TRAIN: 	 Epoch: 21 	 Loss: -0.006671444093808532
+TRAIN: 	 Epoch: 21 	 Loss: -0.006824819159440019
+TRAIN: 	 Epoch: 21 	 Loss: -0.006674338520194094
+TRAIN: 	 Epoch: 21 	 Loss: -0.0061104990353879444
+TRAIN: 	 Epoch: 21 	 Loss: -0.0059107458343662855
+TRAIN: 	 Epoch: 21 	 Loss: -0.005874278376965473
+TRAIN: 	 Epoch: 21 	 Loss: -0.005899953725020168
+TRAIN: 	 Epoch: 21 	 Loss: -0.005978782644139274
+TRAIN: 	 Epoch: 21 	 Loss: -0.006096553455184524
+TRAIN: 	 Epoch: 21 	 Loss: -0.006191850477510965
+TRAIN: 	 Epoch: 21 	 Loss: -0.006259678801870905
+TRAIN: 	 Epoch: 21 	 Loss: -0.006285049288362012
+VALD: 	 Epoch: 21 	 Loss: -0.007115068379789591
+VALD: 	 Epoch: 21 	 Loss: -0.009113149484619498
+VALD: 	 Epoch: 21 	 Loss: -0.009270720028628906
+VALD: 	 Epoch: 21 	 Loss: -0.009262237348593771
+VALD: 	 Epoch: 21 	 Loss: -0.00860483270144501
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 21
+train_loss -0.006285049288362012
+val_loss -0.00860483270144501
+{'min_val_epoch': 21, 'min_val_loss': -0.00860483270144501}
+******************************
+TRAIN: 	 Epoch: 22 	 Loss: -0.007757490500807762
+TRAIN: 	 Epoch: 22 	 Loss: -0.007454083766788244
+TRAIN: 	 Epoch: 22 	 Loss: -0.0077421752115090685
+TRAIN: 	 Epoch: 22 	 Loss: -0.007682994240894914
+TRAIN: 	 Epoch: 22 	 Loss: -0.006352930958382785
+TRAIN: 	 Epoch: 22 	 Loss: -0.005444053182145581
+TRAIN: 	 Epoch: 22 	 Loss: -0.00530226037205596
+TRAIN: 	 Epoch: 22 	 Loss: -0.005327581144229043
+TRAIN: 	 Epoch: 22 	 Loss: -0.005508502900031292
+TRAIN: 	 Epoch: 22 	 Loss: -0.005695840396219865
+TRAIN: 	 Epoch: 22 	 Loss: -0.005868333820465275
+TRAIN: 	 Epoch: 22 	 Loss: -0.006001323738018982
+TRAIN: 	 Epoch: 22 	 Loss: -0.00606586000111957
+TRAIN: 	 Epoch: 22 	 Loss: -0.006051195955868545
+TRAIN: 	 Epoch: 22 	 Loss: -0.006059460004325956
+TRAIN: 	 Epoch: 22 	 Loss: -0.006110879770858446
+TRAIN: 	 Epoch: 22 	 Loss: -0.00620995760854224
+TRAIN: 	 Epoch: 22 	 Loss: -0.006332136202319007
+TRAIN: 	 Epoch: 22 	 Loss: -0.006408256579705171
+TRAIN: 	 Epoch: 22 	 Loss: -0.00645151206117589
+TRAIN: 	 Epoch: 22 	 Loss: -0.006456751347668096
+VALD: 	 Epoch: 22 	 Loss: -0.0076441518031060696
+VALD: 	 Epoch: 22 	 Loss: -0.009393827291205525
+VALD: 	 Epoch: 22 	 Loss: -0.009647154404471317
+VALD: 	 Epoch: 22 	 Loss: -0.009649699437431991
+VALD: 	 Epoch: 22 	 Loss: -0.009011837115418316
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 22
+train_loss -0.006456751347668096
+val_loss -0.009011837115418316
+{'min_val_epoch': 22, 'min_val_loss': -0.009011837115418316}
+******************************
+TRAIN: 	 Epoch: 23 	 Loss: -0.007992148399353027
+TRAIN: 	 Epoch: 23 	 Loss: -0.008155166171491146
+TRAIN: 	 Epoch: 23 	 Loss: -0.008238692147036394
+TRAIN: 	 Epoch: 23 	 Loss: -0.007602988509461284
+TRAIN: 	 Epoch: 23 	 Loss: -0.0064190071541816
+TRAIN: 	 Epoch: 23 	 Loss: -0.006120660536301632
+TRAIN: 	 Epoch: 23 	 Loss: -0.00619240414484271
+TRAIN: 	 Epoch: 23 	 Loss: -0.006340559368254617
+TRAIN: 	 Epoch: 23 	 Loss: -0.006500691046110458
+TRAIN: 	 Epoch: 23 	 Loss: -0.006660798727534711
+TRAIN: 	 Epoch: 23 	 Loss: -0.006880056345835328
+TRAIN: 	 Epoch: 23 	 Loss: -0.006957953000285973
+TRAIN: 	 Epoch: 23 	 Loss: -0.006910786946089222
+TRAIN: 	 Epoch: 23 	 Loss: -0.006852059176058641
+TRAIN: 	 Epoch: 23 	 Loss: -0.006757066973174612
+TRAIN: 	 Epoch: 23 	 Loss: -0.006786722500692122
+TRAIN: 	 Epoch: 23 	 Loss: -0.0068102958201266385
+TRAIN: 	 Epoch: 23 	 Loss: -0.006881989784435266
+TRAIN: 	 Epoch: 23 	 Loss: -0.006935597091030918
+TRAIN: 	 Epoch: 23 	 Loss: -0.00696872171247378
+TRAIN: 	 Epoch: 23 	 Loss: -0.006984786911018095
+VALD: 	 Epoch: 23 	 Loss: -0.007659144699573517
+VALD: 	 Epoch: 23 	 Loss: -0.009700568858534098
+VALD: 	 Epoch: 23 	 Loss: -0.009804838337004185
+VALD: 	 Epoch: 23 	 Loss: -0.009763420326635242
+VALD: 	 Epoch: 23 	 Loss: -0.009046087326442945
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 23
+train_loss -0.006984786911018095
+val_loss -0.009046087326442945
+{'min_val_epoch': 23, 'min_val_loss': -0.009046087326442945}
+******************************
+TRAIN: 	 Epoch: 24 	 Loss: -0.007720194291323423
+TRAIN: 	 Epoch: 24 	 Loss: -0.00794816599227488
+TRAIN: 	 Epoch: 24 	 Loss: -0.007584954301516215
+TRAIN: 	 Epoch: 24 	 Loss: -0.006401748687494546
+TRAIN: 	 Epoch: 24 	 Loss: -0.0058792292606085535
+TRAIN: 	 Epoch: 24 	 Loss: -0.006051305099390447
+TRAIN: 	 Epoch: 24 	 Loss: -0.006264813676742571
+TRAIN: 	 Epoch: 24 	 Loss: -0.00641217126394622
+TRAIN: 	 Epoch: 24 	 Loss: -0.006611408225985037
+TRAIN: 	 Epoch: 24 	 Loss: -0.006736647873185575
+TRAIN: 	 Epoch: 24 	 Loss: -0.006810539169237018
+TRAIN: 	 Epoch: 24 	 Loss: -0.006964406561261664
+TRAIN: 	 Epoch: 24 	 Loss: -0.0070122075804437585
+TRAIN: 	 Epoch: 24 	 Loss: -0.0070105533481442505
+TRAIN: 	 Epoch: 24 	 Loss: -0.006870019948109984
+TRAIN: 	 Epoch: 24 	 Loss: -0.006788357728510164
+TRAIN: 	 Epoch: 24 	 Loss: -0.006824077695936841
+TRAIN: 	 Epoch: 24 	 Loss: -0.0069116198638868
+TRAIN: 	 Epoch: 24 	 Loss: -0.006978998144500349
+TRAIN: 	 Epoch: 24 	 Loss: -0.007022276881616563
+TRAIN: 	 Epoch: 24 	 Loss: -0.007053748876109156
+VALD: 	 Epoch: 24 	 Loss: -0.007598244119435549
+VALD: 	 Epoch: 24 	 Loss: -0.009484643349424005
+VALD: 	 Epoch: 24 	 Loss: -0.009634046349674463
+VALD: 	 Epoch: 24 	 Loss: -0.009610101231373847
+VALD: 	 Epoch: 24 	 Loss: -0.00893635325577716
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 24
+train_loss -0.007053748876109156
+val_loss -0.00893635325577716
+{'min_val_epoch': 23, 'min_val_loss': -0.009046087326442945}
+******************************
+TRAIN: 	 Epoch: 25 	 Loss: -0.008950475603342056
+TRAIN: 	 Epoch: 25 	 Loss: -0.008535624947398901
+TRAIN: 	 Epoch: 25 	 Loss: -0.007901330012828112
+TRAIN: 	 Epoch: 25 	 Loss: -0.007389943697489798
+TRAIN: 	 Epoch: 25 	 Loss: -0.006796441599726677
+TRAIN: 	 Epoch: 25 	 Loss: -0.00677125637109081
+TRAIN: 	 Epoch: 25 	 Loss: -0.0068798173618103775
+TRAIN: 	 Epoch: 25 	 Loss: -0.007058712712023407
+TRAIN: 	 Epoch: 25 	 Loss: -0.00727112658528818
+TRAIN: 	 Epoch: 25 	 Loss: -0.007518915785476565
+TRAIN: 	 Epoch: 25 	 Loss: -0.007645858324725519
+TRAIN: 	 Epoch: 25 	 Loss: -0.0076557795982807875
+TRAIN: 	 Epoch: 25 	 Loss: -0.00750720389903738
+TRAIN: 	 Epoch: 25 	 Loss: -0.007250087635059442
+TRAIN: 	 Epoch: 25 	 Loss: -0.0071699893722931545
+TRAIN: 	 Epoch: 25 	 Loss: -0.00721660244744271
+TRAIN: 	 Epoch: 25 	 Loss: -0.007240784327116083
+TRAIN: 	 Epoch: 25 	 Loss: -0.007323066885065701
+TRAIN: 	 Epoch: 25 	 Loss: -0.00737036017112826
+TRAIN: 	 Epoch: 25 	 Loss: -0.00739831926766783
+TRAIN: 	 Epoch: 25 	 Loss: -0.007358853919927028
+VALD: 	 Epoch: 25 	 Loss: -0.007452740333974361
+VALD: 	 Epoch: 25 	 Loss: -0.009182238951325417
+VALD: 	 Epoch: 25 	 Loss: -0.009483346715569496
+VALD: 	 Epoch: 25 	 Loss: -0.00944342091679573
+VALD: 	 Epoch: 25 	 Loss: -0.00878667591466612
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 25
+train_loss -0.007358853919927028
+val_loss -0.00878667591466612
+{'min_val_epoch': 23, 'min_val_loss': -0.009046087326442945}
+******************************
+TRAIN: 	 Epoch: 26 	 Loss: -0.008450273424386978
+TRAIN: 	 Epoch: 26 	 Loss: -0.008316476829349995
+TRAIN: 	 Epoch: 26 	 Loss: -0.00808783279110988
+TRAIN: 	 Epoch: 26 	 Loss: -0.007724645081907511
+TRAIN: 	 Epoch: 26 	 Loss: -0.007263680174946785
+TRAIN: 	 Epoch: 26 	 Loss: -0.007306301112597187
+TRAIN: 	 Epoch: 26 	 Loss: -0.007473179471812078
+TRAIN: 	 Epoch: 26 	 Loss: -0.007676867360714823
+TRAIN: 	 Epoch: 26 	 Loss: -0.007698610580215852
+TRAIN: 	 Epoch: 26 	 Loss: -0.0077013879548758265
+TRAIN: 	 Epoch: 26 	 Loss: -0.007737726523456248
+TRAIN: 	 Epoch: 26 	 Loss: -0.00756259976575772
+TRAIN: 	 Epoch: 26 	 Loss: -0.0073539764763644105
+TRAIN: 	 Epoch: 26 	 Loss: -0.007300995556371552
+TRAIN: 	 Epoch: 26 	 Loss: -0.007334998498360316
+TRAIN: 	 Epoch: 26 	 Loss: -0.007399826368782669
+TRAIN: 	 Epoch: 26 	 Loss: -0.0074690005139392964
+TRAIN: 	 Epoch: 26 	 Loss: -0.007534652637938659
+TRAIN: 	 Epoch: 26 	 Loss: -0.007519329113787727
+TRAIN: 	 Epoch: 26 	 Loss: -0.007419760804623365
+TRAIN: 	 Epoch: 26 	 Loss: -0.007374503361829539
+VALD: 	 Epoch: 26 	 Loss: -0.004538074601441622
+VALD: 	 Epoch: 26 	 Loss: -0.0061456309631466866
+VALD: 	 Epoch: 26 	 Loss: -0.006467281840741634
+VALD: 	 Epoch: 26 	 Loss: -0.0065608941949903965
+VALD: 	 Epoch: 26 	 Loss: -0.00602176771071798
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 26
+train_loss -0.007374503361829539
+val_loss -0.00602176771071798
+{'min_val_epoch': 23, 'min_val_loss': -0.009046087326442945}
+******************************
+TRAIN: 	 Epoch: 27 	 Loss: -0.0063130720518529415
+TRAIN: 	 Epoch: 27 	 Loss: -0.006962751969695091
+TRAIN: 	 Epoch: 27 	 Loss: -0.007442996526757876
+TRAIN: 	 Epoch: 27 	 Loss: -0.007762152934446931
+TRAIN: 	 Epoch: 27 	 Loss: -0.007838140614330769
+TRAIN: 	 Epoch: 27 	 Loss: -0.008146076928824186
+TRAIN: 	 Epoch: 27 	 Loss: -0.008207815034048898
+TRAIN: 	 Epoch: 27 	 Loss: -0.008176603587344289
+TRAIN: 	 Epoch: 27 	 Loss: -0.007871435127324529
+TRAIN: 	 Epoch: 27 	 Loss: -0.007570272358134389
+TRAIN: 	 Epoch: 27 	 Loss: -0.007571846543049271
+TRAIN: 	 Epoch: 27 	 Loss: -0.007628363130303721
+TRAIN: 	 Epoch: 27 	 Loss: -0.007682318763377575
+TRAIN: 	 Epoch: 27 	 Loss: -0.007722155091219715
+TRAIN: 	 Epoch: 27 	 Loss: -0.007819268573075532
+TRAIN: 	 Epoch: 27 	 Loss: -0.00785721608554013
+TRAIN: 	 Epoch: 27 	 Loss: -0.007862426039269742
+TRAIN: 	 Epoch: 27 	 Loss: -0.00781927045641674
+TRAIN: 	 Epoch: 27 	 Loss: -0.0076972699332001964
+TRAIN: 	 Epoch: 27 	 Loss: -0.007680093380622565
+TRAIN: 	 Epoch: 27 	 Loss: -0.0076941277489996724
+VALD: 	 Epoch: 27 	 Loss: -0.007675971370190382
+VALD: 	 Epoch: 27 	 Loss: -0.009312743553891778
+VALD: 	 Epoch: 27 	 Loss: -0.00943753852819403
+VALD: 	 Epoch: 27 	 Loss: -0.00946774345356971
+VALD: 	 Epoch: 27 	 Loss: -0.008939147859379866
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 27
+train_loss -0.0076941277489996724
+val_loss -0.008939147859379866
+{'min_val_epoch': 23, 'min_val_loss': -0.009046087326442945}
+******************************
+TRAIN: 	 Epoch: 28 	 Loss: -0.00859870295971632
+TRAIN: 	 Epoch: 28 	 Loss: -0.008930064737796783
+TRAIN: 	 Epoch: 28 	 Loss: -0.008750750683248043
+TRAIN: 	 Epoch: 28 	 Loss: -0.008744437247514725
+TRAIN: 	 Epoch: 28 	 Loss: -0.008848948590457439
+TRAIN: 	 Epoch: 28 	 Loss: -0.008850884002943834
+TRAIN: 	 Epoch: 28 	 Loss: -0.008426485051001822
+TRAIN: 	 Epoch: 28 	 Loss: -0.007649199775187299
+TRAIN: 	 Epoch: 28 	 Loss: -0.007456883141357038
+TRAIN: 	 Epoch: 28 	 Loss: -0.007482032594271004
+TRAIN: 	 Epoch: 28 	 Loss: -0.007516416149552573
+TRAIN: 	 Epoch: 28 	 Loss: -0.007619571736237655
+TRAIN: 	 Epoch: 28 	 Loss: -0.0077322439398043435
+TRAIN: 	 Epoch: 28 	 Loss: -0.007782197440974414
+TRAIN: 	 Epoch: 28 	 Loss: -0.007828793255612254
+TRAIN: 	 Epoch: 28 	 Loss: -0.00784553041739855
+TRAIN: 	 Epoch: 28 	 Loss: -0.007843412143890472
+TRAIN: 	 Epoch: 28 	 Loss: -0.007777338782842789
+TRAIN: 	 Epoch: 28 	 Loss: -0.007740365892746731
+TRAIN: 	 Epoch: 28 	 Loss: -0.007763617264572531
+TRAIN: 	 Epoch: 28 	 Loss: -0.007787303790829232
+VALD: 	 Epoch: 28 	 Loss: -0.008299344219267368
+VALD: 	 Epoch: 28 	 Loss: -0.010015326086431742
+VALD: 	 Epoch: 28 	 Loss: -0.010255708980063597
+VALD: 	 Epoch: 28 	 Loss: -0.010266730561852455
+VALD: 	 Epoch: 28 	 Loss: -0.009551974214409476
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 28
+train_loss -0.007787303790829232
+val_loss -0.009551974214409476
+{'min_val_epoch': 28, 'min_val_loss': -0.009551974214409476}
+******************************
+TRAIN: 	 Epoch: 29 	 Loss: -0.008508440107107162
+TRAIN: 	 Epoch: 29 	 Loss: -0.008759717922657728
+TRAIN: 	 Epoch: 29 	 Loss: -0.008783573595186075
+TRAIN: 	 Epoch: 29 	 Loss: -0.008740055840462446
+TRAIN: 	 Epoch: 29 	 Loss: -0.008354086987674236
+TRAIN: 	 Epoch: 29 	 Loss: -0.007444410623672108
+TRAIN: 	 Epoch: 29 	 Loss: -0.00725648775031524
+TRAIN: 	 Epoch: 29 	 Loss: -0.007311892317375168
+TRAIN: 	 Epoch: 29 	 Loss: -0.0074698815070506595
+TRAIN: 	 Epoch: 29 	 Loss: -0.007610985147766769
+TRAIN: 	 Epoch: 29 	 Loss: -0.007718715795569799
+TRAIN: 	 Epoch: 29 	 Loss: -0.007842939638067037
+TRAIN: 	 Epoch: 29 	 Loss: -0.007920301071583079
+TRAIN: 	 Epoch: 29 	 Loss: -0.008032503055541642
+TRAIN: 	 Epoch: 29 	 Loss: -0.008173955961441
+TRAIN: 	 Epoch: 29 	 Loss: -0.00811370818701107
+TRAIN: 	 Epoch: 29 	 Loss: -0.007816474021905485
+TRAIN: 	 Epoch: 29 	 Loss: -0.007678084967968364
+TRAIN: 	 Epoch: 29 	 Loss: -0.00766244262309843
+TRAIN: 	 Epoch: 29 	 Loss: -0.007690233050379902
+TRAIN: 	 Epoch: 29 	 Loss: -0.007702347123815909
+VALD: 	 Epoch: 29 	 Loss: -0.007973450236022472
+VALD: 	 Epoch: 29 	 Loss: -0.009750406257808208
+VALD: 	 Epoch: 29 	 Loss: -0.009963085254033407
+VALD: 	 Epoch: 29 	 Loss: -0.010002747643738985
+VALD: 	 Epoch: 29 	 Loss: -0.009426116175505659
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 29
+train_loss -0.007702347123815909
+val_loss -0.009426116175505659
+{'min_val_epoch': 28, 'min_val_loss': -0.009551974214409476}
+******************************
+TRAIN: 	 Epoch: 30 	 Loss: -0.009320585988461971
+TRAIN: 	 Epoch: 30 	 Loss: -0.00896451435983181
+TRAIN: 	 Epoch: 30 	 Loss: -0.008782880691190561
+TRAIN: 	 Epoch: 30 	 Loss: -0.00861003645695746
+TRAIN: 	 Epoch: 30 	 Loss: -0.008296256791800261
+TRAIN: 	 Epoch: 30 	 Loss: -0.008024690595145026
+TRAIN: 	 Epoch: 30 	 Loss: -0.007927910424768925
+TRAIN: 	 Epoch: 30 	 Loss: -0.007997377775609493
+TRAIN: 	 Epoch: 30 	 Loss: -0.008114418428805139
+TRAIN: 	 Epoch: 30 	 Loss: -0.008226071018725634
+TRAIN: 	 Epoch: 30 	 Loss: -0.008302192796360363
+TRAIN: 	 Epoch: 30 	 Loss: -0.008296447029958168
+TRAIN: 	 Epoch: 30 	 Loss: -0.008106978180316778
+TRAIN: 	 Epoch: 30 	 Loss: -0.007868568512744136
+TRAIN: 	 Epoch: 30 	 Loss: -0.007847003793964783
+TRAIN: 	 Epoch: 30 	 Loss: -0.007904058118583634
+TRAIN: 	 Epoch: 30 	 Loss: -0.007960456122151193
+TRAIN: 	 Epoch: 30 	 Loss: -0.008046828960585926
+TRAIN: 	 Epoch: 30 	 Loss: -0.008118691388517618
+TRAIN: 	 Epoch: 30 	 Loss: -0.008156800246797501
+TRAIN: 	 Epoch: 30 	 Loss: -0.008158071921619894
+VALD: 	 Epoch: 30 	 Loss: -0.008297938853502274
+VALD: 	 Epoch: 30 	 Loss: -0.010422339662909508
+VALD: 	 Epoch: 30 	 Loss: -0.01071698497980833
+VALD: 	 Epoch: 30 	 Loss: -0.010775396367534995
+VALD: 	 Epoch: 30 	 Loss: -0.00994254118386482
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 30
+train_loss -0.008158071921619894
+val_loss -0.00994254118386482
+{'min_val_epoch': 30, 'min_val_loss': -0.00994254118386482}
+******************************
+TRAIN: 	 Epoch: 31 	 Loss: -0.008221358992159367
+TRAIN: 	 Epoch: 31 	 Loss: -0.008629157673567533
+TRAIN: 	 Epoch: 31 	 Loss: -0.008460223053892454
+TRAIN: 	 Epoch: 31 	 Loss: -0.008546059718355536
+TRAIN: 	 Epoch: 31 	 Loss: -0.008567530475556851
+TRAIN: 	 Epoch: 31 	 Loss: -0.007948031338552633
+TRAIN: 	 Epoch: 31 	 Loss: -0.007746837434491941
+TRAIN: 	 Epoch: 31 	 Loss: -0.007771619420964271
+TRAIN: 	 Epoch: 31 	 Loss: -0.007880123797804117
+TRAIN: 	 Epoch: 31 	 Loss: -0.00799424978904426
+TRAIN: 	 Epoch: 31 	 Loss: -0.008140518118373373
+TRAIN: 	 Epoch: 31 	 Loss: -0.00826256834746649
+TRAIN: 	 Epoch: 31 	 Loss: -0.008358002461206455
+TRAIN: 	 Epoch: 31 	 Loss: -0.00835518169748996
+TRAIN: 	 Epoch: 31 	 Loss: -0.00815354206909736
+TRAIN: 	 Epoch: 31 	 Loss: -0.007972428866196424
+TRAIN: 	 Epoch: 31 	 Loss: -0.007945949595202418
+TRAIN: 	 Epoch: 31 	 Loss: -0.00802185774470369
+TRAIN: 	 Epoch: 31 	 Loss: -0.008082373312821514
+TRAIN: 	 Epoch: 31 	 Loss: -0.008128290763124824
+TRAIN: 	 Epoch: 31 	 Loss: -0.008164528340859513
+VALD: 	 Epoch: 31 	 Loss: -0.00699596805498004
+VALD: 	 Epoch: 31 	 Loss: -0.009965043282136321
+VALD: 	 Epoch: 31 	 Loss: -0.010372574285914501
+VALD: 	 Epoch: 31 	 Loss: -0.010481230798177421
+VALD: 	 Epoch: 31 	 Loss: -0.009613251916452306
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 31
+train_loss -0.008164528340859513
+val_loss -0.009613251916452306
+{'min_val_epoch': 30, 'min_val_loss': -0.00994254118386482}
+******************************
+TRAIN: 	 Epoch: 32 	 Loss: -0.009311552159488201
+TRAIN: 	 Epoch: 32 	 Loss: -0.009247335139662027
+TRAIN: 	 Epoch: 32 	 Loss: -0.009452747801939646
+TRAIN: 	 Epoch: 32 	 Loss: -0.009290239308029413
+TRAIN: 	 Epoch: 32 	 Loss: -0.00866602137684822
+TRAIN: 	 Epoch: 32 	 Loss: -0.007769624353386462
+TRAIN: 	 Epoch: 32 	 Loss: -0.00760461187123188
+TRAIN: 	 Epoch: 32 	 Loss: -0.0077154260070528835
+TRAIN: 	 Epoch: 32 	 Loss: -0.007869491224280663
+TRAIN: 	 Epoch: 32 	 Loss: -0.007983584771864116
+TRAIN: 	 Epoch: 32 	 Loss: -0.008086233547973361
+TRAIN: 	 Epoch: 32 	 Loss: -0.008216972986701876
+TRAIN: 	 Epoch: 32 	 Loss: -0.00831609876611485
+TRAIN: 	 Epoch: 32 	 Loss: -0.008242563560738094
+TRAIN: 	 Epoch: 32 	 Loss: -0.00805996033983926
+TRAIN: 	 Epoch: 32 	 Loss: -0.00797034717106726
+TRAIN: 	 Epoch: 32 	 Loss: -0.007971117368844502
+TRAIN: 	 Epoch: 32 	 Loss: -0.008025763595166305
+TRAIN: 	 Epoch: 32 	 Loss: -0.008079009216376826
+TRAIN: 	 Epoch: 32 	 Loss: -0.008110753900837153
+TRAIN: 	 Epoch: 32 	 Loss: -0.008124927970750937
+VALD: 	 Epoch: 32 	 Loss: -0.008281565271317959
+VALD: 	 Epoch: 32 	 Loss: -0.010380704887211323
+VALD: 	 Epoch: 32 	 Loss: -0.010659670767684778
+VALD: 	 Epoch: 32 	 Loss: -0.010747013380751014
+VALD: 	 Epoch: 32 	 Loss: -0.010025305832449748
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 32
+train_loss -0.008124927970750937
+val_loss -0.010025305832449748
+{'min_val_epoch': 32, 'min_val_loss': -0.010025305832449748}
+******************************
+TRAIN: 	 Epoch: 33 	 Loss: -0.0093784648925066
+TRAIN: 	 Epoch: 33 	 Loss: -0.009037774987518787
+TRAIN: 	 Epoch: 33 	 Loss: -0.008722569483021895
+TRAIN: 	 Epoch: 33 	 Loss: -0.008381790947169065
+TRAIN: 	 Epoch: 33 	 Loss: -0.008145438879728318
+TRAIN: 	 Epoch: 33 	 Loss: -0.007987826829776168
+TRAIN: 	 Epoch: 33 	 Loss: -0.008078807366213627
+TRAIN: 	 Epoch: 33 	 Loss: -0.008172532368917018
+TRAIN: 	 Epoch: 33 	 Loss: -0.008287863029787937
+TRAIN: 	 Epoch: 33 	 Loss: -0.008412984618917107
+TRAIN: 	 Epoch: 33 	 Loss: -0.008484870576384392
+TRAIN: 	 Epoch: 33 	 Loss: -0.008471539050030211
+TRAIN: 	 Epoch: 33 	 Loss: -0.008377460834498588
+TRAIN: 	 Epoch: 33 	 Loss: -0.008238333410450391
+TRAIN: 	 Epoch: 33 	 Loss: -0.008248825495441755
+TRAIN: 	 Epoch: 33 	 Loss: -0.008339649473782629
+TRAIN: 	 Epoch: 33 	 Loss: -0.008405731059610844
+TRAIN: 	 Epoch: 33 	 Loss: -0.008492699462092586
+TRAIN: 	 Epoch: 33 	 Loss: -0.008585235152981784
+TRAIN: 	 Epoch: 33 	 Loss: -0.008595974743366241
+TRAIN: 	 Epoch: 33 	 Loss: -0.008607865011774768
+VALD: 	 Epoch: 33 	 Loss: -0.008062043227255344
+VALD: 	 Epoch: 33 	 Loss: -0.010465450119227171
+VALD: 	 Epoch: 33 	 Loss: -0.01071532815694809
+VALD: 	 Epoch: 33 	 Loss: -0.010729579720646143
+VALD: 	 Epoch: 33 	 Loss: -0.009981262127174463
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 33
+train_loss -0.008607865011774768
+val_loss -0.009981262127174463
+{'min_val_epoch': 32, 'min_val_loss': -0.010025305832449748}
+******************************
+TRAIN: 	 Epoch: 34 	 Loss: -0.009070329368114471
+TRAIN: 	 Epoch: 34 	 Loss: -0.009788642637431622
+TRAIN: 	 Epoch: 34 	 Loss: -0.009205582862099012
+TRAIN: 	 Epoch: 34 	 Loss: -0.00892311823554337
+TRAIN: 	 Epoch: 34 	 Loss: -0.008624550979584455
+TRAIN: 	 Epoch: 34 	 Loss: -0.008327603340148926
+TRAIN: 	 Epoch: 34 	 Loss: -0.008347461931407452
+TRAIN: 	 Epoch: 34 	 Loss: -0.008468315936625004
+TRAIN: 	 Epoch: 34 	 Loss: -0.008573459254370796
+TRAIN: 	 Epoch: 34 	 Loss: -0.008766495063900948
+TRAIN: 	 Epoch: 34 	 Loss: -0.008846339769661427
+TRAIN: 	 Epoch: 34 	 Loss: -0.008820418656493226
+TRAIN: 	 Epoch: 34 	 Loss: -0.008659029486947335
+TRAIN: 	 Epoch: 34 	 Loss: -0.008440229509557997
+TRAIN: 	 Epoch: 34 	 Loss: -0.008348626860727867
+TRAIN: 	 Epoch: 34 	 Loss: -0.008362540014786646
+TRAIN: 	 Epoch: 34 	 Loss: -0.008450863307670635
+TRAIN: 	 Epoch: 34 	 Loss: -0.00854861899279058
+TRAIN: 	 Epoch: 34 	 Loss: -0.008566943119819226
+TRAIN: 	 Epoch: 34 	 Loss: -0.008577720099128782
+TRAIN: 	 Epoch: 34 	 Loss: -0.008581530914549287
+VALD: 	 Epoch: 34 	 Loss: -0.00823482871055603
+VALD: 	 Epoch: 34 	 Loss: -0.010341475252062082
+VALD: 	 Epoch: 34 	 Loss: -0.010727398407955965
+VALD: 	 Epoch: 34 	 Loss: -0.010791356209665537
+VALD: 	 Epoch: 34 	 Loss: -0.01008652844098839
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 34
+train_loss -0.008581530914549287
+val_loss -0.01008652844098839
+{'min_val_epoch': 34, 'min_val_loss': -0.01008652844098839}
+******************************
+TRAIN: 	 Epoch: 35 	 Loss: -0.009231637232005596
+TRAIN: 	 Epoch: 35 	 Loss: -0.009216001257300377
+TRAIN: 	 Epoch: 35 	 Loss: -0.009061611878375212
+TRAIN: 	 Epoch: 35 	 Loss: -0.008557942695915699
+TRAIN: 	 Epoch: 35 	 Loss: -0.008034268766641617
+TRAIN: 	 Epoch: 35 	 Loss: -0.007986078892524043
+TRAIN: 	 Epoch: 35 	 Loss: -0.008044271264225245
+TRAIN: 	 Epoch: 35 	 Loss: -0.008291250269394368
+TRAIN: 	 Epoch: 35 	 Loss: -0.008432325234429704
+TRAIN: 	 Epoch: 35 	 Loss: -0.008442659070715309
+TRAIN: 	 Epoch: 35 	 Loss: -0.008405541620132599
+TRAIN: 	 Epoch: 35 	 Loss: -0.008216434973292053
+TRAIN: 	 Epoch: 35 	 Loss: -0.008088820649740787
+TRAIN: 	 Epoch: 35 	 Loss: -0.008123385487124324
+TRAIN: 	 Epoch: 35 	 Loss: -0.008236468552301328
+TRAIN: 	 Epoch: 35 	 Loss: -0.00830024530296214
+TRAIN: 	 Epoch: 35 	 Loss: -0.008337455445571858
+TRAIN: 	 Epoch: 35 	 Loss: -0.008406747210149964
+TRAIN: 	 Epoch: 35 	 Loss: -0.008445740652907836
+TRAIN: 	 Epoch: 35 	 Loss: -0.00846868755761534
+TRAIN: 	 Epoch: 35 	 Loss: -0.008468515843543623
+VALD: 	 Epoch: 35 	 Loss: -0.007715906482189894
+VALD: 	 Epoch: 35 	 Loss: -0.00996143720112741
+VALD: 	 Epoch: 35 	 Loss: -0.010363952411959568
+VALD: 	 Epoch: 35 	 Loss: -0.010404385742731392
+VALD: 	 Epoch: 35 	 Loss: -0.009753707238441505
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 35
+train_loss -0.008468515843543623
+val_loss -0.009753707238441505
+{'min_val_epoch': 34, 'min_val_loss': -0.01008652844098839}
+******************************
+TRAIN: 	 Epoch: 36 	 Loss: -0.008451339788734913
+TRAIN: 	 Epoch: 36 	 Loss: -0.008286019787192345
+TRAIN: 	 Epoch: 36 	 Loss: -0.008566206010679403
+TRAIN: 	 Epoch: 36 	 Loss: -0.008443146012723446
+TRAIN: 	 Epoch: 36 	 Loss: -0.008173300977796316
+TRAIN: 	 Epoch: 36 	 Loss: -0.008071910900374254
+TRAIN: 	 Epoch: 36 	 Loss: -0.008203738236001559
+TRAIN: 	 Epoch: 36 	 Loss: -0.008431019610725343
+TRAIN: 	 Epoch: 36 	 Loss: -0.008558512665331364
+TRAIN: 	 Epoch: 36 	 Loss: -0.008658823650330305
+TRAIN: 	 Epoch: 36 	 Loss: -0.008616091175512835
+TRAIN: 	 Epoch: 36 	 Loss: -0.008532813012910387
+TRAIN: 	 Epoch: 36 	 Loss: -0.008427455304906918
+TRAIN: 	 Epoch: 36 	 Loss: -0.008388568580682789
+TRAIN: 	 Epoch: 36 	 Loss: -0.008447320759296417
+TRAIN: 	 Epoch: 36 	 Loss: -0.008517028240021318
+TRAIN: 	 Epoch: 36 	 Loss: -0.008581408354289392
+TRAIN: 	 Epoch: 36 	 Loss: -0.008631664017836252
+TRAIN: 	 Epoch: 36 	 Loss: -0.008658731062161295
+TRAIN: 	 Epoch: 36 	 Loss: -0.008586637745611369
+TRAIN: 	 Epoch: 36 	 Loss: -0.008550969316532911
+VALD: 	 Epoch: 36 	 Loss: -0.00668328395113349
+VALD: 	 Epoch: 36 	 Loss: -0.0081109085585922
+VALD: 	 Epoch: 36 	 Loss: -0.008590154505024353
+VALD: 	 Epoch: 36 	 Loss: -0.008658992708660662
+VALD: 	 Epoch: 36 	 Loss: -0.008076336168820539
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 36
+train_loss -0.008550969316532911
+val_loss -0.008076336168820539
+{'min_val_epoch': 34, 'min_val_loss': -0.01008652844098839}
+******************************
+TRAIN: 	 Epoch: 37 	 Loss: -0.007925905287265778
+TRAIN: 	 Epoch: 37 	 Loss: -0.008377605583518744
+TRAIN: 	 Epoch: 37 	 Loss: -0.00881886761635542
+TRAIN: 	 Epoch: 37 	 Loss: -0.009104515425860882
+TRAIN: 	 Epoch: 37 	 Loss: -0.009384532272815705
+TRAIN: 	 Epoch: 37 	 Loss: -0.00944150130574902
+TRAIN: 	 Epoch: 37 	 Loss: -0.009366574165012156
+TRAIN: 	 Epoch: 37 	 Loss: -0.009286092245019972
+TRAIN: 	 Epoch: 37 	 Loss: -0.008964281839629015
+TRAIN: 	 Epoch: 37 	 Loss: -0.0086823598947376
+TRAIN: 	 Epoch: 37 	 Loss: -0.00865268042649735
+TRAIN: 	 Epoch: 37 	 Loss: -0.008693373878486454
+TRAIN: 	 Epoch: 37 	 Loss: -0.008787640262968265
+TRAIN: 	 Epoch: 37 	 Loss: -0.008899289349626218
+TRAIN: 	 Epoch: 37 	 Loss: -0.008954532040903965
+TRAIN: 	 Epoch: 37 	 Loss: -0.008988817950012162
+TRAIN: 	 Epoch: 37 	 Loss: -0.009025947382564055
+TRAIN: 	 Epoch: 37 	 Loss: -0.008964449917483661
+TRAIN: 	 Epoch: 37 	 Loss: -0.008799982330712833
+TRAIN: 	 Epoch: 37 	 Loss: -0.00873839093837887
+TRAIN: 	 Epoch: 37 	 Loss: -0.00874281884296729
+VALD: 	 Epoch: 37 	 Loss: -0.006783522665500641
+VALD: 	 Epoch: 37 	 Loss: -0.0087906657718122
+VALD: 	 Epoch: 37 	 Loss: -0.009077854454517365
+VALD: 	 Epoch: 37 	 Loss: -0.009137320332229137
+VALD: 	 Epoch: 37 	 Loss: -0.00865456053984146
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 37
+train_loss -0.00874281884296729
+val_loss -0.00865456053984146
+{'min_val_epoch': 34, 'min_val_loss': -0.01008652844098839}
+******************************
+TRAIN: 	 Epoch: 38 	 Loss: -0.008543205447494984
+TRAIN: 	 Epoch: 38 	 Loss: -0.00917973741889
+TRAIN: 	 Epoch: 38 	 Loss: -0.00951415921250979
+TRAIN: 	 Epoch: 38 	 Loss: -0.009677935624495149
+TRAIN: 	 Epoch: 38 	 Loss: -0.009702718444168567
+TRAIN: 	 Epoch: 38 	 Loss: -0.009104337388028702
+TRAIN: 	 Epoch: 38 	 Loss: -0.008186292169349534
+TRAIN: 	 Epoch: 38 	 Loss: -0.00808893091743812
+TRAIN: 	 Epoch: 38 	 Loss: -0.008171563812841972
+TRAIN: 	 Epoch: 38 	 Loss: -0.008252196246758103
+TRAIN: 	 Epoch: 38 	 Loss: -0.008316111369905147
+TRAIN: 	 Epoch: 38 	 Loss: -0.00852061928405116
+TRAIN: 	 Epoch: 38 	 Loss: -0.008669577288226439
+TRAIN: 	 Epoch: 38 	 Loss: -0.0087979388356741
+TRAIN: 	 Epoch: 38 	 Loss: -0.008879622723907233
+TRAIN: 	 Epoch: 38 	 Loss: -0.008804496785160154
+TRAIN: 	 Epoch: 38 	 Loss: -0.00851546974359628
+TRAIN: 	 Epoch: 38 	 Loss: -0.008328101455440952
+TRAIN: 	 Epoch: 38 	 Loss: -0.008301113009158718
+TRAIN: 	 Epoch: 38 	 Loss: -0.008348016173113138
+TRAIN: 	 Epoch: 38 	 Loss: -0.008350071338570476
+VALD: 	 Epoch: 38 	 Loss: -0.008178378455340862
+VALD: 	 Epoch: 38 	 Loss: -0.010012815706431866
+VALD: 	 Epoch: 38 	 Loss: -0.010350422312815985
+VALD: 	 Epoch: 38 	 Loss: -0.010486179729923606
+VALD: 	 Epoch: 38 	 Loss: -0.00991102136467582
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 38
+train_loss -0.008350071338570476
+val_loss -0.00991102136467582
+{'min_val_epoch': 34, 'min_val_loss': -0.01008652844098839}
+******************************
+TRAIN: 	 Epoch: 39 	 Loss: -0.009468517266213894
+TRAIN: 	 Epoch: 39 	 Loss: -0.009370703250169754
+TRAIN: 	 Epoch: 39 	 Loss: -0.009294758240381876
+TRAIN: 	 Epoch: 39 	 Loss: -0.009490873897448182
+TRAIN: 	 Epoch: 39 	 Loss: -0.009616904519498348
+TRAIN: 	 Epoch: 39 	 Loss: -0.009691478218883276
+TRAIN: 	 Epoch: 39 	 Loss: -0.009736250420766217
+TRAIN: 	 Epoch: 39 	 Loss: -0.009571038070134819
+TRAIN: 	 Epoch: 39 	 Loss: -0.009202721632189222
+TRAIN: 	 Epoch: 39 	 Loss: -0.008935901848599315
+TRAIN: 	 Epoch: 39 	 Loss: -0.008934606586328962
+TRAIN: 	 Epoch: 39 	 Loss: -0.009008149111953875
+TRAIN: 	 Epoch: 39 	 Loss: -0.00912950119863336
+TRAIN: 	 Epoch: 39 	 Loss: -0.009202369122899004
+TRAIN: 	 Epoch: 39 	 Loss: -0.009269202531625827
+TRAIN: 	 Epoch: 39 	 Loss: -0.00927757823956199
+TRAIN: 	 Epoch: 39 	 Loss: -0.009275761460337569
+TRAIN: 	 Epoch: 39 	 Loss: -0.009231209832554063
+TRAIN: 	 Epoch: 39 	 Loss: -0.009155043106722204
+TRAIN: 	 Epoch: 39 	 Loss: -0.009124337136745453
+TRAIN: 	 Epoch: 39 	 Loss: -0.009135504778109794
+VALD: 	 Epoch: 39 	 Loss: -0.006014449521899223
+VALD: 	 Epoch: 39 	 Loss: -0.008734329603612423
+VALD: 	 Epoch: 39 	 Loss: -0.009305550095935663
+VALD: 	 Epoch: 39 	 Loss: -0.009575879899784923
+VALD: 	 Epoch: 39 	 Loss: -0.008964809434617391
+******************************
+Epoch: dwS-hotel-social_mask-lam0p03-d0p2-d_group0p5-mask_weight0p1-base_losshinge-seed0 : 39
+train_loss -0.009135504778109794
+val_loss -0.008964809434617391
+{'min_val_epoch': 34, 'min_val_loss': -0.01008652844098839}
+******************************

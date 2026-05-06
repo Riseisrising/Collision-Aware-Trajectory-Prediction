@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Main test results for dataset-wise selected full 250-epoch models. Ratios below 1.0 are better for ADE/FDE; positive percentages are better for collision metrics.}
+\label{tab:main-datasetwise}
+\begin{tabular}{lrrrrr}
+\toprule
+Method & ADE ratio & FDE ratio & ColRate red. \% & Pen. red. \% & MinDist-p10 +\% \\
+\midrule
+ecp & 0.999 & 0.999 & 8.41 & 6.76 & 2.39 \\
+hinge & 0.998 & 0.998 & 7.90 & 8.09 & 3.02 \\
+analytic & 0.984 & 0.980 & 7.33 & 6.93 & 2.43 \\
+gauss & 0.990 & 0.992 & 6.72 & 7.18 & 2.50 \\
+exp & 0.973 & 0.964 & 2.34 & 2.77 & 1.25 \\
+inv & 0.980 & 0.979 & 2.20 & 2.71 & 2.11 \\
+social\_mask & 0.982 & 0.983 & 1.21 & 1.76 & 2.42 \\
+ttc & 0.977 & 0.966 & -1.32 & -0.37 & 1.48 \\
+\bottomrule
+\end{tabular}
+\end{table*}

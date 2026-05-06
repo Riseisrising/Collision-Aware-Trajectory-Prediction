@@ -1,0 +1,3 @@
+- Case 1: hotel step 243, ecp, ColRate 0.60->0.00, MeanPen 0.0362->0.0000, MinDist-p10 0.082->0.303, GT ColRate 0.00.
+- Case 2: zara2 step 692, hinge, ColRate 0.80->0.25, MeanPen 0.0500->0.0162, MinDist-p10 0.023->0.097, GT ColRate 0.00.
+- Case 3: hotel step 183, gauss, ColRate 0.70->0.20, MeanPen 0.0408->0.0135, MinDist-p10 0.076->0.138, GT ColRate 0.00.

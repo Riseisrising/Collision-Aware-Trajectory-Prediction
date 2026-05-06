@@ -1,0 +1,1128 @@
+******************************
+Training initiating....
+Namespace(input_size=2, output_size=5, n_stgcnn=1, n_txpcnn=5, kernel_size=3, obs_seq_len=8, pred_seq_len=12, dataset='univ', batch_size=128, num_epochs=40, clip_grad=None, lr=0.01, lr_sh_rate=150, use_lrschd=True, tag='dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0', seed=0, collision_loss='ttc', lambda_col=0.03, d_min=0.2, ecp_k=10, analytic_beta=10.0, ttc_threshold=2.0, ttc_beta=5.0, d_group=0.5, mask_weight=0.1, base_loss='hinge')
+Processing Data .....
+Processing Data .....
+Data and model loaded
+Checkpoint dir: ./checkpoint/dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0/
+Training started ...
+TRAIN: 	 Epoch: 0 	 Loss: 0.015513400547206402
+TRAIN: 	 Epoch: 0 	 Loss: 0.015282735228538513
+TRAIN: 	 Epoch: 0 	 Loss: 0.015078498981893063
+TRAIN: 	 Epoch: 0 	 Loss: 0.01482843211852014
+TRAIN: 	 Epoch: 0 	 Loss: 0.014595079608261586
+TRAIN: 	 Epoch: 0 	 Loss: 0.014394720084965229
+TRAIN: 	 Epoch: 0 	 Loss: 0.014183993983481611
+TRAIN: 	 Epoch: 0 	 Loss: 0.013977129361592233
+TRAIN: 	 Epoch: 0 	 Loss: 0.013777020801272657
+TRAIN: 	 Epoch: 0 	 Loss: 0.013575624208897352
+TRAIN: 	 Epoch: 0 	 Loss: 0.01339853588830341
+TRAIN: 	 Epoch: 0 	 Loss: 0.013190218635524312
+TRAIN: 	 Epoch: 0 	 Loss: 0.012994354017651998
+TRAIN: 	 Epoch: 0 	 Loss: 0.012803397274443082
+TRAIN: 	 Epoch: 0 	 Loss: 0.012597699090838433
+TRAIN: 	 Epoch: 0 	 Loss: 0.012413928343448788
+TRAIN: 	 Epoch: 0 	 Loss: 0.012368873120617544
+VALD: 	 Epoch: 0 	 Loss: 0.01497289352118969
+VALD: 	 Epoch: 0 	 Loss: 0.013785360846668482
+VALD: 	 Epoch: 0 	 Loss: 0.014134425359467665
+VALD: 	 Epoch: 0 	 Loss: 0.013075746595859528
+VALD: 	 Epoch: 0 	 Loss: 0.01299388310256994
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 0
+train_loss 0.012368873120617544
+val_loss 0.01299388310256994
+{'min_val_epoch': 0, 'min_val_loss': 0.01299388310256994}
+******************************
+TRAIN: 	 Epoch: 1 	 Loss: 0.0092454943805933
+TRAIN: 	 Epoch: 1 	 Loss: 0.008984138257801533
+TRAIN: 	 Epoch: 1 	 Loss: 0.008809645349780718
+TRAIN: 	 Epoch: 1 	 Loss: 0.008616819279268384
+TRAIN: 	 Epoch: 1 	 Loss: 0.00844762185588479
+TRAIN: 	 Epoch: 1 	 Loss: 0.008309683917711178
+TRAIN: 	 Epoch: 1 	 Loss: 0.008211206910865647
+TRAIN: 	 Epoch: 1 	 Loss: 0.008033531426917762
+TRAIN: 	 Epoch: 1 	 Loss: 0.007898680607063903
+TRAIN: 	 Epoch: 1 	 Loss: 0.007752497540786862
+TRAIN: 	 Epoch: 1 	 Loss: 0.007642123382538557
+TRAIN: 	 Epoch: 1 	 Loss: 0.007540883574013908
+TRAIN: 	 Epoch: 1 	 Loss: 0.007382084543888385
+TRAIN: 	 Epoch: 1 	 Loss: 0.007238421489351562
+TRAIN: 	 Epoch: 1 	 Loss: 0.007132201983282963
+TRAIN: 	 Epoch: 1 	 Loss: 0.007024334685411304
+TRAIN: 	 Epoch: 1 	 Loss: 0.007017148626333027
+VALD: 	 Epoch: 1 	 Loss: 0.019834177568554878
+VALD: 	 Epoch: 1 	 Loss: 0.014064062386751175
+VALD: 	 Epoch: 1 	 Loss: 0.013203422538936138
+VALD: 	 Epoch: 1 	 Loss: 0.01155420218128711
+VALD: 	 Epoch: 1 	 Loss: 0.011662783487787787
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 1
+train_loss 0.007017148626333027
+val_loss 0.011662783487787787
+{'min_val_epoch': 1, 'min_val_loss': 0.011662783487787787}
+******************************
+TRAIN: 	 Epoch: 2 	 Loss: 0.005897085648030043
+TRAIN: 	 Epoch: 2 	 Loss: 0.005439143627882004
+TRAIN: 	 Epoch: 2 	 Loss: 0.005215074090907971
+TRAIN: 	 Epoch: 2 	 Loss: 0.005217233090661466
+TRAIN: 	 Epoch: 2 	 Loss: 0.005353607703000307
+TRAIN: 	 Epoch: 2 	 Loss: 0.005295029375702143
+TRAIN: 	 Epoch: 2 	 Loss: 0.005113383289426565
+TRAIN: 	 Epoch: 2 	 Loss: 0.004897704842733219
+TRAIN: 	 Epoch: 2 	 Loss: 0.004736927312074436
+TRAIN: 	 Epoch: 2 	 Loss: 0.004785756231285632
+TRAIN: 	 Epoch: 2 	 Loss: 0.004926356931471012
+TRAIN: 	 Epoch: 2 	 Loss: 0.004949393119507779
+TRAIN: 	 Epoch: 2 	 Loss: 0.004906410906607142
+TRAIN: 	 Epoch: 2 	 Loss: 0.004787340377723532
+TRAIN: 	 Epoch: 2 	 Loss: 0.004649403691291809
+TRAIN: 	 Epoch: 2 	 Loss: 0.0045438909728545696
+TRAIN: 	 Epoch: 2 	 Loss: 0.004550993126711175
+VALD: 	 Epoch: 2 	 Loss: 0.03885215148329735
+VALD: 	 Epoch: 2 	 Loss: 0.02831726986914873
+VALD: 	 Epoch: 2 	 Loss: 0.025773101796706516
+VALD: 	 Epoch: 2 	 Loss: 0.023135719820857048
+VALD: 	 Epoch: 2 	 Loss: 0.023438372139660817
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 2
+train_loss 0.004550993126711175
+val_loss 0.023438372139660817
+{'min_val_epoch': 1, 'min_val_loss': 0.011662783487787787}
+******************************
+TRAIN: 	 Epoch: 3 	 Loss: 0.002868501702323556
+TRAIN: 	 Epoch: 3 	 Loss: 0.0032987449085339904
+TRAIN: 	 Epoch: 3 	 Loss: 0.0033990611167003713
+TRAIN: 	 Epoch: 3 	 Loss: 0.003426692681387067
+TRAIN: 	 Epoch: 3 	 Loss: 0.003215300291776657
+TRAIN: 	 Epoch: 3 	 Loss: 0.003075138588125507
+TRAIN: 	 Epoch: 3 	 Loss: 0.0029813372530043125
+TRAIN: 	 Epoch: 3 	 Loss: 0.0030368420120794326
+TRAIN: 	 Epoch: 3 	 Loss: 0.003298996766615245
+TRAIN: 	 Epoch: 3 	 Loss: 0.003359985980205238
+TRAIN: 	 Epoch: 3 	 Loss: 0.003337496044960889
+TRAIN: 	 Epoch: 3 	 Loss: 0.0031815476928992816
+TRAIN: 	 Epoch: 3 	 Loss: 0.003089027882267076
+TRAIN: 	 Epoch: 3 	 Loss: 0.0031042897192362163
+TRAIN: 	 Epoch: 3 	 Loss: 0.0033912444099163017
+TRAIN: 	 Epoch: 3 	 Loss: 0.00351162987499265
+TRAIN: 	 Epoch: 3 	 Loss: 0.0035221804694231303
+VALD: 	 Epoch: 3 	 Loss: 0.009017408825457096
+VALD: 	 Epoch: 3 	 Loss: 0.0058134435676038265
+VALD: 	 Epoch: 3 	 Loss: 0.004989773655931155
+VALD: 	 Epoch: 3 	 Loss: 0.004320313921198249
+VALD: 	 Epoch: 3 	 Loss: 0.004297149898308628
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 3
+train_loss 0.0035221804694231303
+val_loss 0.004297149898308628
+{'min_val_epoch': 3, 'min_val_loss': 0.004297149898308628}
+******************************
+TRAIN: 	 Epoch: 4 	 Loss: 0.00400281697511673
+TRAIN: 	 Epoch: 4 	 Loss: 0.0032979381503537297
+TRAIN: 	 Epoch: 4 	 Loss: 0.002663902511509756
+TRAIN: 	 Epoch: 4 	 Loss: 0.002410983113804832
+TRAIN: 	 Epoch: 4 	 Loss: 0.002225345210172236
+TRAIN: 	 Epoch: 4 	 Loss: 0.0022075545081558325
+TRAIN: 	 Epoch: 4 	 Loss: 0.002931458692598556
+TRAIN: 	 Epoch: 4 	 Loss: 0.0032045158004621044
+TRAIN: 	 Epoch: 4 	 Loss: 0.00327910673028479
+TRAIN: 	 Epoch: 4 	 Loss: 0.003211377386469394
+TRAIN: 	 Epoch: 4 	 Loss: 0.00308568213685331
+TRAIN: 	 Epoch: 4 	 Loss: 0.0028916193987242877
+TRAIN: 	 Epoch: 4 	 Loss: 0.0026625070822774433
+TRAIN: 	 Epoch: 4 	 Loss: 0.002611373600562469
+TRAIN: 	 Epoch: 4 	 Loss: 0.0028273077832030443
+TRAIN: 	 Epoch: 4 	 Loss: 0.0029084526318001735
+TRAIN: 	 Epoch: 4 	 Loss: 0.002919383590631833
+VALD: 	 Epoch: 4 	 Loss: 0.0050831446424126625
+VALD: 	 Epoch: 4 	 Loss: 0.003066478588152677
+VALD: 	 Epoch: 4 	 Loss: 0.002456280946110686
+VALD: 	 Epoch: 4 	 Loss: 0.001992107048863545
+VALD: 	 Epoch: 4 	 Loss: 0.0020052013602459206
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 4
+train_loss 0.002919383590631833
+val_loss 0.0020052013602459206
+{'min_val_epoch': 4, 'min_val_loss': 0.0020052013602459206}
+******************************
+TRAIN: 	 Epoch: 5 	 Loss: 0.002494295360520482
+TRAIN: 	 Epoch: 5 	 Loss: 0.002087930799461901
+TRAIN: 	 Epoch: 5 	 Loss: 0.001646064454689622
+TRAIN: 	 Epoch: 5 	 Loss: 0.0011217451756238006
+TRAIN: 	 Epoch: 5 	 Loss: 0.001143399317516014
+TRAIN: 	 Epoch: 5 	 Loss: 0.001976872614856499
+TRAIN: 	 Epoch: 5 	 Loss: 0.0023143301243960324
+TRAIN: 	 Epoch: 5 	 Loss: 0.002407683507044567
+TRAIN: 	 Epoch: 5 	 Loss: 0.002300025387537769
+TRAIN: 	 Epoch: 5 	 Loss: 0.002157379707205109
+TRAIN: 	 Epoch: 5 	 Loss: 0.0019887931703124195
+TRAIN: 	 Epoch: 5 	 Loss: 0.0017975500425867115
+TRAIN: 	 Epoch: 5 	 Loss: 0.0016333595401822375
+TRAIN: 	 Epoch: 5 	 Loss: 0.0015387311390700883
+TRAIN: 	 Epoch: 5 	 Loss: 0.0016962066118139773
+TRAIN: 	 Epoch: 5 	 Loss: 0.0018317190388188465
+TRAIN: 	 Epoch: 5 	 Loss: 0.0018411332468622453
+VALD: 	 Epoch: 5 	 Loss: 0.004049313720315695
+VALD: 	 Epoch: 5 	 Loss: 0.0022628235310548916
+VALD: 	 Epoch: 5 	 Loss: 0.0018015918030869216
+VALD: 	 Epoch: 5 	 Loss: 0.0014109841722529382
+VALD: 	 Epoch: 5 	 Loss: 0.001520741913678511
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 5
+train_loss 0.0018411332468622453
+val_loss 0.001520741913678511
+{'min_val_epoch': 5, 'min_val_loss': 0.001520741913678511}
+******************************
+TRAIN: 	 Epoch: 6 	 Loss: 0.001570174004882574
+TRAIN: 	 Epoch: 6 	 Loss: 0.0010093249002238736
+TRAIN: 	 Epoch: 6 	 Loss: 0.0006883955635809494
+TRAIN: 	 Epoch: 6 	 Loss: 0.00030039386456337525
+TRAIN: 	 Epoch: 6 	 Loss: 0.00020391869693412446
+TRAIN: 	 Epoch: 6 	 Loss: 0.0006123571917366158
+TRAIN: 	 Epoch: 6 	 Loss: 0.0009707264892183178
+TRAIN: 	 Epoch: 6 	 Loss: 0.0010503303251425677
+TRAIN: 	 Epoch: 6 	 Loss: 0.0009742576201258796
+TRAIN: 	 Epoch: 6 	 Loss: 0.0008084306795353768
+TRAIN: 	 Epoch: 6 	 Loss: 0.0007096675620811187
+TRAIN: 	 Epoch: 6 	 Loss: 0.0005467872479130165
+TRAIN: 	 Epoch: 6 	 Loss: 0.00037835009453164484
+TRAIN: 	 Epoch: 6 	 Loss: 0.0003305880951042387
+TRAIN: 	 Epoch: 6 	 Loss: 0.0005013838689289211
+TRAIN: 	 Epoch: 6 	 Loss: 0.000589242122032374
+TRAIN: 	 Epoch: 6 	 Loss: 0.0005915457441566624
+VALD: 	 Epoch: 6 	 Loss: 0.003851275658234954
+VALD: 	 Epoch: 6 	 Loss: 0.0013899579644203186
+VALD: 	 Epoch: 6 	 Loss: 0.000585532320352892
+VALD: 	 Epoch: 6 	 Loss: 6.672149174846709e-05
+VALD: 	 Epoch: 6 	 Loss: 0.00012922623669201473
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 6
+train_loss 0.0005915457441566624
+val_loss 0.00012922623669201473
+{'min_val_epoch': 6, 'min_val_loss': 0.00012922623669201473}
+******************************
+TRAIN: 	 Epoch: 7 	 Loss: 0.0003248561406508088
+TRAIN: 	 Epoch: 7 	 Loss: -0.0001733507087919861
+TRAIN: 	 Epoch: 7 	 Loss: -0.00038739082325870794
+TRAIN: 	 Epoch: 7 	 Loss: -0.0006284069240791723
+TRAIN: 	 Epoch: 7 	 Loss: -0.0007120057358406484
+TRAIN: 	 Epoch: 7 	 Loss: -0.0007598737623387327
+TRAIN: 	 Epoch: 7 	 Loss: -0.0005493107684222716
+TRAIN: 	 Epoch: 7 	 Loss: -0.00015456134860869497
+TRAIN: 	 Epoch: 7 	 Loss: 8.585871869905127e-05
+TRAIN: 	 Epoch: 7 	 Loss: 9.908910869853571e-05
+TRAIN: 	 Epoch: 7 	 Loss: -4.925653311974284e-05
+TRAIN: 	 Epoch: 7 	 Loss: -0.000132102348288754
+TRAIN: 	 Epoch: 7 	 Loss: -0.0002636461229905343
+TRAIN: 	 Epoch: 7 	 Loss: -0.00022461878480888636
+TRAIN: 	 Epoch: 7 	 Loss: 8.668544566414009e-05
+TRAIN: 	 Epoch: 7 	 Loss: 0.00015112814162421273
+TRAIN: 	 Epoch: 7 	 Loss: 0.00014046539493292742
+VALD: 	 Epoch: 7 	 Loss: 0.0015850273193791509
+VALD: 	 Epoch: 7 	 Loss: -0.0001248283078894019
+VALD: 	 Epoch: 7 	 Loss: -0.0006573447026312351
+VALD: 	 Epoch: 7 	 Loss: -0.0010450603440403938
+VALD: 	 Epoch: 7 	 Loss: -0.0010156203338103193
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 7
+train_loss 0.00014046539493292742
+val_loss -0.0010156203338103193
+{'min_val_epoch': 7, 'min_val_loss': -0.0010156203338103193}
+******************************
+TRAIN: 	 Epoch: 8 	 Loss: -0.0004727916093543172
+TRAIN: 	 Epoch: 8 	 Loss: -0.0007296306430362165
+TRAIN: 	 Epoch: 8 	 Loss: -0.001085972529835999
+TRAIN: 	 Epoch: 8 	 Loss: -0.0011041647521778941
+TRAIN: 	 Epoch: 8 	 Loss: -0.000987197132781148
+TRAIN: 	 Epoch: 8 	 Loss: -0.0004917137945691744
+TRAIN: 	 Epoch: 8 	 Loss: -0.0003685043110246105
+TRAIN: 	 Epoch: 8 	 Loss: -0.0004535978441708721
+TRAIN: 	 Epoch: 8 	 Loss: -0.0005960620021344059
+TRAIN: 	 Epoch: 8 	 Loss: -0.0007365274766925722
+TRAIN: 	 Epoch: 8 	 Loss: -0.0008070633312771944
+TRAIN: 	 Epoch: 8 	 Loss: -0.0005811305939763164
+TRAIN: 	 Epoch: 8 	 Loss: -0.00047263578744605184
+TRAIN: 	 Epoch: 8 	 Loss: -0.00048353509711367745
+TRAIN: 	 Epoch: 8 	 Loss: -0.0005113130047296484
+TRAIN: 	 Epoch: 8 	 Loss: -0.0006007967895129696
+TRAIN: 	 Epoch: 8 	 Loss: -0.0006064238836037745
+VALD: 	 Epoch: 8 	 Loss: 0.0038105356507003307
+VALD: 	 Epoch: 8 	 Loss: -0.0004208486061543226
+VALD: 	 Epoch: 8 	 Loss: -0.001638093963265419
+VALD: 	 Epoch: 8 	 Loss: -0.002445013029500842
+VALD: 	 Epoch: 8 	 Loss: -0.002376197520116309
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 8
+train_loss -0.0006064238836037745
+val_loss -0.002376197520116309
+{'min_val_epoch': 8, 'min_val_loss': -0.002376197520116309}
+******************************
+TRAIN: 	 Epoch: 9 	 Loss: -0.0029341650661081076
+TRAIN: 	 Epoch: 9 	 Loss: -0.0022540773497894406
+TRAIN: 	 Epoch: 9 	 Loss: -0.0012286446096065144
+TRAIN: 	 Epoch: 9 	 Loss: -6.477297574747354e-05
+TRAIN: 	 Epoch: 9 	 Loss: -3.3618335146456956e-05
+TRAIN: 	 Epoch: 9 	 Loss: -0.00022205515415407717
+TRAIN: 	 Epoch: 9 	 Loss: -0.0004891623393632472
+TRAIN: 	 Epoch: 9 	 Loss: -0.0008227895814343356
+TRAIN: 	 Epoch: 9 	 Loss: -0.0009553805446355707
+TRAIN: 	 Epoch: 9 	 Loss: -0.0011317952943500132
+TRAIN: 	 Epoch: 9 	 Loss: -0.0013183555301194165
+TRAIN: 	 Epoch: 9 	 Loss: -0.0011193982160572584
+TRAIN: 	 Epoch: 9 	 Loss: -0.0007221465706467056
+TRAIN: 	 Epoch: 9 	 Loss: -0.0005181475966570101
+TRAIN: 	 Epoch: 9 	 Loss: -0.00042045622443159423
+TRAIN: 	 Epoch: 9 	 Loss: -0.0004281647961761337
+TRAIN: 	 Epoch: 9 	 Loss: -0.00045592500065562815
+VALD: 	 Epoch: 9 	 Loss: 0.0024803485721349716
+VALD: 	 Epoch: 9 	 Loss: -0.000591466436162591
+VALD: 	 Epoch: 9 	 Loss: -0.0015037639532238245
+VALD: 	 Epoch: 9 	 Loss: -0.0020422000670805573
+VALD: 	 Epoch: 9 	 Loss: -0.0019560509765485547
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 9
+train_loss -0.00045592500065562815
+val_loss -0.0019560509765485547
+{'min_val_epoch': 8, 'min_val_loss': -0.002376197520116309}
+******************************
+TRAIN: 	 Epoch: 10 	 Loss: -0.002374035306274891
+TRAIN: 	 Epoch: 10 	 Loss: -0.0028687024023383856
+TRAIN: 	 Epoch: 10 	 Loss: -0.0028322370102008185
+TRAIN: 	 Epoch: 10 	 Loss: -0.002038145888946019
+TRAIN: 	 Epoch: 10 	 Loss: -0.0010471936664544045
+TRAIN: 	 Epoch: 10 	 Loss: -0.0009340036631328985
+TRAIN: 	 Epoch: 10 	 Loss: -0.0010308200435247272
+TRAIN: 	 Epoch: 10 	 Loss: -0.0011492282974359114
+TRAIN: 	 Epoch: 10 	 Loss: -0.0012883589402513786
+TRAIN: 	 Epoch: 10 	 Loss: -0.001491765389801003
+TRAIN: 	 Epoch: 10 	 Loss: -0.0016033321708991107
+TRAIN: 	 Epoch: 10 	 Loss: -0.001575358563665456
+TRAIN: 	 Epoch: 10 	 Loss: -0.001346703307577767
+TRAIN: 	 Epoch: 10 	 Loss: -0.0013092095676776288
+TRAIN: 	 Epoch: 10 	 Loss: -0.0013506553737291445
+TRAIN: 	 Epoch: 10 	 Loss: -0.001449683431928861
+TRAIN: 	 Epoch: 10 	 Loss: -0.001477367434873172
+VALD: 	 Epoch: 10 	 Loss: 0.006563983391970396
+VALD: 	 Epoch: 10 	 Loss: 0.0010706246830523014
+VALD: 	 Epoch: 10 	 Loss: -0.0006035409557322661
+VALD: 	 Epoch: 10 	 Loss: -0.001376369211357087
+VALD: 	 Epoch: 10 	 Loss: -0.0011502573231481157
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 10
+train_loss -0.001477367434873172
+val_loss -0.0011502573231481157
+{'min_val_epoch': 8, 'min_val_loss': -0.002376197520116309}
+******************************
+TRAIN: 	 Epoch: 11 	 Loss: -0.004147903062403202
+TRAIN: 	 Epoch: 11 	 Loss: -0.004013371770270169
+TRAIN: 	 Epoch: 11 	 Loss: -0.0032478492939844728
+TRAIN: 	 Epoch: 11 	 Loss: -0.001317449234193191
+TRAIN: 	 Epoch: 11 	 Loss: -0.0008289271732792258
+TRAIN: 	 Epoch: 11 	 Loss: -0.0007645194321715584
+TRAIN: 	 Epoch: 11 	 Loss: -0.0008254680932233376
+TRAIN: 	 Epoch: 11 	 Loss: -0.001073639876267407
+TRAIN: 	 Epoch: 11 	 Loss: -0.001312221148206542
+TRAIN: 	 Epoch: 11 	 Loss: -0.0014210657740477473
+TRAIN: 	 Epoch: 11 	 Loss: -0.0016159185430627656
+TRAIN: 	 Epoch: 11 	 Loss: -0.00159536259889137
+TRAIN: 	 Epoch: 11 	 Loss: -0.001561160150091522
+TRAIN: 	 Epoch: 11 	 Loss: -0.0015779963869135827
+TRAIN: 	 Epoch: 11 	 Loss: -0.00163921332374836
+TRAIN: 	 Epoch: 11 	 Loss: -0.0017367509608448017
+TRAIN: 	 Epoch: 11 	 Loss: -0.001741066700662262
+VALD: 	 Epoch: 11 	 Loss: 0.0027423081919550896
+VALD: 	 Epoch: 11 	 Loss: -0.001398548949509859
+VALD: 	 Epoch: 11 	 Loss: -0.002608956148227056
+VALD: 	 Epoch: 11 	 Loss: -0.003218269790522754
+VALD: 	 Epoch: 11 	 Loss: -0.003126646290129086
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 11
+train_loss -0.001741066700662262
+val_loss -0.003126646290129086
+{'min_val_epoch': 11, 'min_val_loss': -0.003126646290129086}
+******************************
+TRAIN: 	 Epoch: 12 	 Loss: -0.0038179100956767797
+TRAIN: 	 Epoch: 12 	 Loss: -0.003779799211770296
+TRAIN: 	 Epoch: 12 	 Loss: -0.0007415406095484892
+TRAIN: 	 Epoch: 12 	 Loss: -2.9253889806568623e-05
+TRAIN: 	 Epoch: 12 	 Loss: 0.00020639616996049882
+TRAIN: 	 Epoch: 12 	 Loss: 0.00011571557358062516
+TRAIN: 	 Epoch: 12 	 Loss: -3.207758917207164e-05
+TRAIN: 	 Epoch: 12 	 Loss: -0.0002789728569041472
+TRAIN: 	 Epoch: 12 	 Loss: -0.0004912605864875433
+TRAIN: 	 Epoch: 12 	 Loss: -0.0008303250506287441
+TRAIN: 	 Epoch: 12 	 Loss: -0.0010792478702073408
+TRAIN: 	 Epoch: 12 	 Loss: -0.0012448721172404476
+TRAIN: 	 Epoch: 12 	 Loss: -0.0012480462968456917
+TRAIN: 	 Epoch: 12 	 Loss: -0.0010788348299684003
+TRAIN: 	 Epoch: 12 	 Loss: -0.0010194643148376296
+TRAIN: 	 Epoch: 12 	 Loss: -0.0010574264797469368
+TRAIN: 	 Epoch: 12 	 Loss: -0.0010641795351584522
+VALD: 	 Epoch: 12 	 Loss: -0.0003237894270569086
+VALD: 	 Epoch: 12 	 Loss: -0.0023679767036810517
+VALD: 	 Epoch: 12 	 Loss: -0.0029825050539026656
+VALD: 	 Epoch: 12 	 Loss: -0.0033868096652440727
+VALD: 	 Epoch: 12 	 Loss: -0.003337759995516741
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 12
+train_loss -0.0010641795351584522
+val_loss -0.003337759995516741
+{'min_val_epoch': 12, 'min_val_loss': -0.003337759995516741}
+******************************
+TRAIN: 	 Epoch: 13 	 Loss: -0.0028091224376112223
+TRAIN: 	 Epoch: 13 	 Loss: -0.0030632707057520747
+TRAIN: 	 Epoch: 13 	 Loss: -0.0034454903410126767
+TRAIN: 	 Epoch: 13 	 Loss: -0.00340933830011636
+TRAIN: 	 Epoch: 13 	 Loss: -0.0029973719036206605
+TRAIN: 	 Epoch: 13 	 Loss: -0.002457826640844966
+TRAIN: 	 Epoch: 13 	 Loss: -0.002218756068032235
+TRAIN: 	 Epoch: 13 	 Loss: -0.0022527357286890037
+TRAIN: 	 Epoch: 13 	 Loss: -0.002405675626101179
+TRAIN: 	 Epoch: 13 	 Loss: -0.0025054766156245023
+TRAIN: 	 Epoch: 13 	 Loss: -0.0026194528221491387
+TRAIN: 	 Epoch: 13 	 Loss: -0.0026524376250260198
+TRAIN: 	 Epoch: 13 	 Loss: -0.002421968553860027
+TRAIN: 	 Epoch: 13 	 Loss: -0.002372582193597087
+TRAIN: 	 Epoch: 13 	 Loss: -0.0024017844504366317
+TRAIN: 	 Epoch: 13 	 Loss: -0.0024645864905323833
+TRAIN: 	 Epoch: 13 	 Loss: -0.002475913696579621
+VALD: 	 Epoch: 13 	 Loss: 0.0014138951664790511
+VALD: 	 Epoch: 13 	 Loss: -0.0024742340319789946
+VALD: 	 Epoch: 13 	 Loss: -0.003545112170589467
+VALD: 	 Epoch: 13 	 Loss: -0.004159365460509434
+VALD: 	 Epoch: 13 	 Loss: -0.0040826073162398245
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 13
+train_loss -0.002475913696579621
+val_loss -0.0040826073162398245
+{'min_val_epoch': 13, 'min_val_loss': -0.0040826073162398245}
+******************************
+TRAIN: 	 Epoch: 14 	 Loss: -0.003992297220975161
+TRAIN: 	 Epoch: 14 	 Loss: -0.004136447096243501
+TRAIN: 	 Epoch: 14 	 Loss: -0.00390616866449515
+TRAIN: 	 Epoch: 14 	 Loss: -0.003929339465685189
+TRAIN: 	 Epoch: 14 	 Loss: -0.003748810151591897
+TRAIN: 	 Epoch: 14 	 Loss: -0.003271032474003732
+TRAIN: 	 Epoch: 14 	 Loss: -0.0026808514958247542
+TRAIN: 	 Epoch: 14 	 Loss: -0.002627037712954916
+TRAIN: 	 Epoch: 14 	 Loss: -0.0027126106821621456
+TRAIN: 	 Epoch: 14 	 Loss: -0.002881917206104845
+TRAIN: 	 Epoch: 14 	 Loss: -0.00304231588432396
+TRAIN: 	 Epoch: 14 	 Loss: -0.0031262865425863615
+TRAIN: 	 Epoch: 14 	 Loss: -0.0031548123538064268
+TRAIN: 	 Epoch: 14 	 Loss: -0.0028195569341603133
+TRAIN: 	 Epoch: 14 	 Loss: -0.0027336175631110867
+TRAIN: 	 Epoch: 14 	 Loss: -0.002726438375248108
+TRAIN: 	 Epoch: 14 	 Loss: -0.0027338276995859164
+VALD: 	 Epoch: 14 	 Loss: 0.0011976925889030099
+VALD: 	 Epoch: 14 	 Loss: -0.0019468711107037961
+VALD: 	 Epoch: 14 	 Loss: -0.002829015526610116
+VALD: 	 Epoch: 14 	 Loss: -0.0032339411263819784
+VALD: 	 Epoch: 14 	 Loss: -0.0031790356450485733
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 14
+train_loss -0.0027338276995859164
+val_loss -0.0031790356450485733
+{'min_val_epoch': 13, 'min_val_loss': -0.0040826073162398245}
+******************************
+TRAIN: 	 Epoch: 15 	 Loss: -0.0042144497856497765
+TRAIN: 	 Epoch: 15 	 Loss: -0.0045355865731835365
+TRAIN: 	 Epoch: 15 	 Loss: -0.004500419211884339
+TRAIN: 	 Epoch: 15 	 Loss: -0.004284992581233382
+TRAIN: 	 Epoch: 15 	 Loss: -0.003388168176752515
+TRAIN: 	 Epoch: 15 	 Loss: -0.0029723260692359568
+TRAIN: 	 Epoch: 15 	 Loss: -0.003045546175729084
+TRAIN: 	 Epoch: 15 	 Loss: -0.0030886194017512025
+TRAIN: 	 Epoch: 15 	 Loss: -0.003172935803175076
+TRAIN: 	 Epoch: 15 	 Loss: -0.0032779778717667795
+TRAIN: 	 Epoch: 15 	 Loss: -0.00337791640909431
+TRAIN: 	 Epoch: 15 	 Loss: -0.003323557351298708
+TRAIN: 	 Epoch: 15 	 Loss: -0.0031549425788958054
+TRAIN: 	 Epoch: 15 	 Loss: -0.0030409224241988602
+TRAIN: 	 Epoch: 15 	 Loss: -0.0030902028248722974
+TRAIN: 	 Epoch: 15 	 Loss: -0.0031514745651293197
+TRAIN: 	 Epoch: 15 	 Loss: -0.003179316203467017
+VALD: 	 Epoch: 15 	 Loss: -6.822577415732667e-05
+VALD: 	 Epoch: 15 	 Loss: -0.003806699936831137
+VALD: 	 Epoch: 15 	 Loss: -0.0047354022559981486
+VALD: 	 Epoch: 15 	 Loss: -0.005277504065816174
+VALD: 	 Epoch: 15 	 Loss: -0.005247658194165747
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 15
+train_loss -0.003179316203467017
+val_loss -0.005247658194165747
+{'min_val_epoch': 15, 'min_val_loss': -0.005247658194165747}
+******************************
+TRAIN: 	 Epoch: 16 	 Loss: -0.0036930805072188377
+TRAIN: 	 Epoch: 16 	 Loss: -0.00451820227317512
+TRAIN: 	 Epoch: 16 	 Loss: -0.004717260754356782
+TRAIN: 	 Epoch: 16 	 Loss: -0.004092321381904185
+TRAIN: 	 Epoch: 16 	 Loss: -0.003730126889422536
+TRAIN: 	 Epoch: 16 	 Loss: -0.0036692485446110368
+TRAIN: 	 Epoch: 16 	 Loss: -0.003641457962138312
+TRAIN: 	 Epoch: 16 	 Loss: -0.0038711547385901213
+TRAIN: 	 Epoch: 16 	 Loss: -0.003921998664736748
+TRAIN: 	 Epoch: 16 	 Loss: -0.003724451584275812
+TRAIN: 	 Epoch: 16 	 Loss: -0.0033756299248621376
+TRAIN: 	 Epoch: 16 	 Loss: -0.003238474531826796
+TRAIN: 	 Epoch: 16 	 Loss: -0.0032425691416182625
+TRAIN: 	 Epoch: 16 	 Loss: -0.003361294801704519
+TRAIN: 	 Epoch: 16 	 Loss: -0.003455859196643966
+TRAIN: 	 Epoch: 16 	 Loss: -0.003543272053320834
+TRAIN: 	 Epoch: 16 	 Loss: -0.0035612120684272177
+VALD: 	 Epoch: 16 	 Loss: 0.0007502460503019392
+VALD: 	 Epoch: 16 	 Loss: -0.0033881030685734004
+VALD: 	 Epoch: 16 	 Loss: -0.0046180002197312815
+VALD: 	 Epoch: 16 	 Loss: -0.00506744380982127
+VALD: 	 Epoch: 16 	 Loss: -0.005014192523821345
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 16
+train_loss -0.0035612120684272177
+val_loss -0.005014192523821345
+{'min_val_epoch': 15, 'min_val_loss': -0.005247658194165747}
+******************************
+TRAIN: 	 Epoch: 17 	 Loss: -0.005171799100935459
+TRAIN: 	 Epoch: 17 	 Loss: -0.004920083563774824
+TRAIN: 	 Epoch: 17 	 Loss: -0.0038472965825349092
+TRAIN: 	 Epoch: 17 	 Loss: -0.002848755513696233
+TRAIN: 	 Epoch: 17 	 Loss: -0.0026977697416441515
+TRAIN: 	 Epoch: 17 	 Loss: -0.002793594576360192
+TRAIN: 	 Epoch: 17 	 Loss: -0.003056643998466565
+TRAIN: 	 Epoch: 17 	 Loss: -0.003382084136319463
+TRAIN: 	 Epoch: 17 	 Loss: -0.003612206267361115
+TRAIN: 	 Epoch: 17 	 Loss: -0.00369533756893361
+TRAIN: 	 Epoch: 17 	 Loss: -0.00345431675801096
+TRAIN: 	 Epoch: 17 	 Loss: -0.0029945642563689034
+TRAIN: 	 Epoch: 17 	 Loss: -0.002931554041704378
+TRAIN: 	 Epoch: 17 	 Loss: -0.0029514792435553056
+TRAIN: 	 Epoch: 17 	 Loss: -0.0030334223614772783
+TRAIN: 	 Epoch: 17 	 Loss: -0.003147193020595296
+TRAIN: 	 Epoch: 17 	 Loss: -0.0031814540176507023
+VALD: 	 Epoch: 17 	 Loss: -0.000520947971381247
+VALD: 	 Epoch: 17 	 Loss: -0.00439622049452737
+VALD: 	 Epoch: 17 	 Loss: -0.0054096249320233864
+VALD: 	 Epoch: 17 	 Loss: -0.005940984032349661
+VALD: 	 Epoch: 17 	 Loss: -0.00592763345196562
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 17
+train_loss -0.0031814540176507023
+val_loss -0.00592763345196562
+{'min_val_epoch': 17, 'min_val_loss': -0.00592763345196562}
+******************************
+TRAIN: 	 Epoch: 18 	 Loss: -0.0038726595230400562
+TRAIN: 	 Epoch: 18 	 Loss: -0.004950529662892222
+TRAIN: 	 Epoch: 18 	 Loss: -0.0048815955718358355
+TRAIN: 	 Epoch: 18 	 Loss: -0.004914886085316539
+TRAIN: 	 Epoch: 18 	 Loss: -0.004580595111474395
+TRAIN: 	 Epoch: 18 	 Loss: -0.004125977032041798
+TRAIN: 	 Epoch: 18 	 Loss: -0.0038207349134609103
+TRAIN: 	 Epoch: 18 	 Loss: -0.00389793720387388
+TRAIN: 	 Epoch: 18 	 Loss: -0.004002933196413021
+TRAIN: 	 Epoch: 18 	 Loss: -0.004162240598816425
+TRAIN: 	 Epoch: 18 	 Loss: -0.004257696310312233
+TRAIN: 	 Epoch: 18 	 Loss: -0.004365413847456996
+TRAIN: 	 Epoch: 18 	 Loss: -0.00428225480628988
+TRAIN: 	 Epoch: 18 	 Loss: -0.003959406148559148
+TRAIN: 	 Epoch: 18 	 Loss: -0.003864060169629132
+TRAIN: 	 Epoch: 18 	 Loss: -0.0038722878216503887
+TRAIN: 	 Epoch: 18 	 Loss: -0.0038876247812988443
+VALD: 	 Epoch: 18 	 Loss: -0.0016487777465954423
+VALD: 	 Epoch: 18 	 Loss: -0.0041884491802193224
+VALD: 	 Epoch: 18 	 Loss: -0.004854092878910403
+VALD: 	 Epoch: 18 	 Loss: -0.005167190014617518
+VALD: 	 Epoch: 18 	 Loss: -0.005160500994830761
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 18
+train_loss -0.0038876247812988443
+val_loss -0.005160500994830761
+{'min_val_epoch': 17, 'min_val_loss': -0.00592763345196562}
+******************************
+TRAIN: 	 Epoch: 19 	 Loss: -0.004610627423971891
+TRAIN: 	 Epoch: 19 	 Loss: -0.005138893146067858
+TRAIN: 	 Epoch: 19 	 Loss: -0.005297367926687002
+TRAIN: 	 Epoch: 19 	 Loss: -0.005176707869395614
+TRAIN: 	 Epoch: 19 	 Loss: -0.005050371121615172
+TRAIN: 	 Epoch: 19 	 Loss: -0.004427160621465494
+TRAIN: 	 Epoch: 19 	 Loss: -0.003968365290867431
+TRAIN: 	 Epoch: 19 	 Loss: -0.003928012069081888
+TRAIN: 	 Epoch: 19 	 Loss: -0.004044574866485264
+TRAIN: 	 Epoch: 19 	 Loss: -0.0041629460407421
+TRAIN: 	 Epoch: 19 	 Loss: -0.0042328334371136
+TRAIN: 	 Epoch: 19 	 Loss: -0.0043742291745729744
+TRAIN: 	 Epoch: 19 	 Loss: -0.004502653162210033
+TRAIN: 	 Epoch: 19 	 Loss: -0.0046332364602546606
+TRAIN: 	 Epoch: 19 	 Loss: -0.00471146695005397
+TRAIN: 	 Epoch: 19 	 Loss: -0.004689581619459204
+TRAIN: 	 Epoch: 19 	 Loss: -0.004649516388860052
+VALD: 	 Epoch: 19 	 Loss: 0.0004324023611843586
+VALD: 	 Epoch: 19 	 Loss: -0.00253365864045918
+VALD: 	 Epoch: 19 	 Loss: -0.003590857144445181
+VALD: 	 Epoch: 19 	 Loss: -0.0038645329186692834
+VALD: 	 Epoch: 19 	 Loss: -0.003906958339349279
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 19
+train_loss -0.004649516388860052
+val_loss -0.003906958339349279
+{'min_val_epoch': 17, 'min_val_loss': -0.00592763345196562}
+******************************
+TRAIN: 	 Epoch: 20 	 Loss: -0.00357206747867167
+TRAIN: 	 Epoch: 20 	 Loss: -0.004276804276742041
+TRAIN: 	 Epoch: 20 	 Loss: -0.004529812140390277
+TRAIN: 	 Epoch: 20 	 Loss: -0.004710580047685653
+TRAIN: 	 Epoch: 20 	 Loss: -0.004351276997476816
+TRAIN: 	 Epoch: 20 	 Loss: -0.003580368783635398
+TRAIN: 	 Epoch: 20 	 Loss: -0.0033529288401561125
+TRAIN: 	 Epoch: 20 	 Loss: -0.003385172749403864
+TRAIN: 	 Epoch: 20 	 Loss: -0.0034999089936415353
+TRAIN: 	 Epoch: 20 	 Loss: -0.0036893588490784167
+TRAIN: 	 Epoch: 20 	 Loss: -0.0038379229689863596
+TRAIN: 	 Epoch: 20 	 Loss: -0.004047202994115651
+TRAIN: 	 Epoch: 20 	 Loss: -0.00415922192713389
+TRAIN: 	 Epoch: 20 	 Loss: -0.004205712350085378
+TRAIN: 	 Epoch: 20 	 Loss: -0.004130884585902095
+TRAIN: 	 Epoch: 20 	 Loss: -0.004054014265420847
+TRAIN: 	 Epoch: 20 	 Loss: -0.004068826886902425
+VALD: 	 Epoch: 20 	 Loss: -0.0019924971275031567
+VALD: 	 Epoch: 20 	 Loss: -0.004438296426087618
+VALD: 	 Epoch: 20 	 Loss: -0.00509730043510596
+VALD: 	 Epoch: 20 	 Loss: -0.0054411429446190596
+VALD: 	 Epoch: 20 	 Loss: -0.005437633423310406
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 20
+train_loss -0.004068826886902425
+val_loss -0.005437633423310406
+{'min_val_epoch': 17, 'min_val_loss': -0.00592763345196562}
+******************************
+TRAIN: 	 Epoch: 21 	 Loss: -0.00510508194565773
+TRAIN: 	 Epoch: 21 	 Loss: -0.005332660628482699
+TRAIN: 	 Epoch: 21 	 Loss: -0.005751960755636294
+TRAIN: 	 Epoch: 21 	 Loss: -0.006034136516973376
+TRAIN: 	 Epoch: 21 	 Loss: -0.005922453943639994
+TRAIN: 	 Epoch: 21 	 Loss: -0.004970118401009434
+TRAIN: 	 Epoch: 21 	 Loss: -0.004337840012989805
+TRAIN: 	 Epoch: 21 	 Loss: -0.004216607920170645
+TRAIN: 	 Epoch: 21 	 Loss: -0.004273337750217049
+TRAIN: 	 Epoch: 21 	 Loss: -0.004287575533089694
+TRAIN: 	 Epoch: 21 	 Loss: -0.004343390950287523
+TRAIN: 	 Epoch: 21 	 Loss: -0.004425623588758754
+TRAIN: 	 Epoch: 21 	 Loss: -0.004516665625627725
+TRAIN: 	 Epoch: 21 	 Loss: -0.004604728276068012
+TRAIN: 	 Epoch: 21 	 Loss: -0.0046709320032581065
+TRAIN: 	 Epoch: 21 	 Loss: -0.004611423412825388
+TRAIN: 	 Epoch: 21 	 Loss: -0.004598232401581571
+VALD: 	 Epoch: 21 	 Loss: -0.00023709698871243745
+VALD: 	 Epoch: 21 	 Loss: -0.0034116124516003765
+VALD: 	 Epoch: 21 	 Loss: -0.004142490666708909
+VALD: 	 Epoch: 21 	 Loss: -0.004476923950278433
+VALD: 	 Epoch: 21 	 Loss: -0.0044690674662871185
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 21
+train_loss -0.004598232401581571
+val_loss -0.0044690674662871185
+{'min_val_epoch': 17, 'min_val_loss': -0.00592763345196562}
+******************************
+TRAIN: 	 Epoch: 22 	 Loss: -0.00466914102435112
+TRAIN: 	 Epoch: 22 	 Loss: -0.00491268583573401
+TRAIN: 	 Epoch: 22 	 Loss: -0.005349511746317148
+TRAIN: 	 Epoch: 22 	 Loss: -0.005330029525794089
+TRAIN: 	 Epoch: 22 	 Loss: -0.004566739965230227
+TRAIN: 	 Epoch: 22 	 Loss: -0.004220617547010382
+TRAIN: 	 Epoch: 22 	 Loss: -0.004187187712107386
+TRAIN: 	 Epoch: 22 	 Loss: -0.004303252906538546
+TRAIN: 	 Epoch: 22 	 Loss: -0.004475726073400842
+TRAIN: 	 Epoch: 22 	 Loss: -0.004674203554168343
+TRAIN: 	 Epoch: 22 	 Loss: -0.004823253193700855
+TRAIN: 	 Epoch: 22 	 Loss: -0.0049243538329998655
+TRAIN: 	 Epoch: 22 	 Loss: -0.004925190471112728
+TRAIN: 	 Epoch: 22 	 Loss: -0.004799426633066365
+TRAIN: 	 Epoch: 22 	 Loss: -0.0046960663516074416
+TRAIN: 	 Epoch: 22 	 Loss: -0.004744863123050891
+TRAIN: 	 Epoch: 22 	 Loss: -0.004773659190173783
+VALD: 	 Epoch: 22 	 Loss: -0.0022561964578926563
+VALD: 	 Epoch: 22 	 Loss: -0.005358121125027537
+VALD: 	 Epoch: 22 	 Loss: -0.006209923420101404
+VALD: 	 Epoch: 22 	 Loss: -0.006589042488485575
+VALD: 	 Epoch: 22 	 Loss: -0.0065877924831408375
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 22
+train_loss -0.004773659190173783
+val_loss -0.0065877924831408375
+{'min_val_epoch': 22, 'min_val_loss': -0.0065877924831408375}
+******************************
+TRAIN: 	 Epoch: 23 	 Loss: -0.00642759446054697
+TRAIN: 	 Epoch: 23 	 Loss: -0.006435534916818142
+TRAIN: 	 Epoch: 23 	 Loss: -0.006404858082532883
+TRAIN: 	 Epoch: 23 	 Loss: -0.006361474050208926
+TRAIN: 	 Epoch: 23 	 Loss: -0.006222134083509445
+TRAIN: 	 Epoch: 23 	 Loss: -0.0055946030576402945
+TRAIN: 	 Epoch: 23 	 Loss: -0.005172058939933777
+TRAIN: 	 Epoch: 23 	 Loss: -0.005163192516192794
+TRAIN: 	 Epoch: 23 	 Loss: -0.005216495030456119
+TRAIN: 	 Epoch: 23 	 Loss: -0.005284937983378768
+TRAIN: 	 Epoch: 23 	 Loss: -0.005461731544611129
+TRAIN: 	 Epoch: 23 	 Loss: -0.005452991385633747
+TRAIN: 	 Epoch: 23 	 Loss: -0.005495359118168171
+TRAIN: 	 Epoch: 23 	 Loss: -0.0055665873057608095
+TRAIN: 	 Epoch: 23 	 Loss: -0.005505396084239085
+TRAIN: 	 Epoch: 23 	 Loss: -0.005396385720814578
+TRAIN: 	 Epoch: 23 	 Loss: -0.005366203951181015
+VALD: 	 Epoch: 23 	 Loss: -0.0016438252059742808
+VALD: 	 Epoch: 23 	 Loss: -0.004001127963420004
+VALD: 	 Epoch: 23 	 Loss: -0.0045745918760076165
+VALD: 	 Epoch: 23 	 Loss: -0.0048415241471957415
+VALD: 	 Epoch: 23 	 Loss: -0.0048175992549590345
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 23
+train_loss -0.005366203951181015
+val_loss -0.0048175992549590345
+{'min_val_epoch': 22, 'min_val_loss': -0.0065877924831408375}
+******************************
+TRAIN: 	 Epoch: 24 	 Loss: -0.00450054369866848
+TRAIN: 	 Epoch: 24 	 Loss: -0.005177082726731896
+TRAIN: 	 Epoch: 24 	 Loss: -0.0055774543434381485
+TRAIN: 	 Epoch: 24 	 Loss: -0.005677823908627033
+TRAIN: 	 Epoch: 24 	 Loss: -0.0054902751930058
+TRAIN: 	 Epoch: 24 	 Loss: -0.00476517192631339
+TRAIN: 	 Epoch: 24 	 Loss: -0.004642647275302027
+TRAIN: 	 Epoch: 24 	 Loss: -0.0046920959575800225
+TRAIN: 	 Epoch: 24 	 Loss: -0.0048930168332945966
+TRAIN: 	 Epoch: 24 	 Loss: -0.005150305840652436
+TRAIN: 	 Epoch: 24 	 Loss: -0.005209301799451086
+TRAIN: 	 Epoch: 24 	 Loss: -0.005250673304544762
+TRAIN: 	 Epoch: 24 	 Loss: -0.005134721940311675
+TRAIN: 	 Epoch: 24 	 Loss: -0.004918721346517226
+TRAIN: 	 Epoch: 24 	 Loss: -0.004870249245626231
+TRAIN: 	 Epoch: 24 	 Loss: -0.004951098446326796
+TRAIN: 	 Epoch: 24 	 Loss: -0.004971769446352773
+VALD: 	 Epoch: 24 	 Loss: -0.0027033998630940914
+VALD: 	 Epoch: 24 	 Loss: -0.005838001845404506
+VALD: 	 Epoch: 24 	 Loss: -0.006569580330202977
+VALD: 	 Epoch: 24 	 Loss: -0.00699028221424669
+VALD: 	 Epoch: 24 	 Loss: -0.006969018449198525
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 24
+train_loss -0.004971769446352773
+val_loss -0.006969018449198525
+{'min_val_epoch': 24, 'min_val_loss': -0.006969018449198525}
+******************************
+TRAIN: 	 Epoch: 25 	 Loss: -0.0068486593663692474
+TRAIN: 	 Epoch: 25 	 Loss: -0.006855297135189176
+TRAIN: 	 Epoch: 25 	 Loss: -0.0066931249263385935
+TRAIN: 	 Epoch: 25 	 Loss: -0.006485390476882458
+TRAIN: 	 Epoch: 25 	 Loss: -0.006374466698616743
+TRAIN: 	 Epoch: 25 	 Loss: -0.005900595453567803
+TRAIN: 	 Epoch: 25 	 Loss: -0.005580648680084518
+TRAIN: 	 Epoch: 25 	 Loss: -0.005487388145411387
+TRAIN: 	 Epoch: 25 	 Loss: -0.005487752793770697
+TRAIN: 	 Epoch: 25 	 Loss: -0.005612040753476322
+TRAIN: 	 Epoch: 25 	 Loss: -0.005761828802695329
+TRAIN: 	 Epoch: 25 	 Loss: -0.005784046351133536
+TRAIN: 	 Epoch: 25 	 Loss: -0.00591181696822437
+TRAIN: 	 Epoch: 25 	 Loss: -0.005989608138666621
+TRAIN: 	 Epoch: 25 	 Loss: -0.006063537190978726
+TRAIN: 	 Epoch: 25 	 Loss: -0.005958475827355869
+TRAIN: 	 Epoch: 25 	 Loss: -0.005886990335628189
+VALD: 	 Epoch: 25 	 Loss: -0.0012838320108130574
+VALD: 	 Epoch: 25 	 Loss: -0.0038438656483776867
+VALD: 	 Epoch: 25 	 Loss: -0.004501237417571247
+VALD: 	 Epoch: 25 	 Loss: -0.004723866499261931
+VALD: 	 Epoch: 25 	 Loss: -0.004695855910485646
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 25
+train_loss -0.005886990335628189
+val_loss -0.004695855910485646
+{'min_val_epoch': 24, 'min_val_loss': -0.006969018449198525}
+******************************
+TRAIN: 	 Epoch: 26 	 Loss: -0.005313773173838854
+TRAIN: 	 Epoch: 26 	 Loss: -0.005573461996391416
+TRAIN: 	 Epoch: 26 	 Loss: -0.006138151201109092
+TRAIN: 	 Epoch: 26 	 Loss: -0.005963851930573583
+TRAIN: 	 Epoch: 26 	 Loss: -0.006015732325613499
+TRAIN: 	 Epoch: 26 	 Loss: -0.0058756525007387
+TRAIN: 	 Epoch: 26 	 Loss: -0.005569378579301494
+TRAIN: 	 Epoch: 26 	 Loss: -0.0053261273133102804
+TRAIN: 	 Epoch: 26 	 Loss: -0.005397705231896705
+TRAIN: 	 Epoch: 26 	 Loss: -0.005370946577750146
+TRAIN: 	 Epoch: 26 	 Loss: -0.005425784461708231
+TRAIN: 	 Epoch: 26 	 Loss: -0.005592372287840893
+TRAIN: 	 Epoch: 26 	 Loss: -0.005623352445232181
+TRAIN: 	 Epoch: 26 	 Loss: -0.005296262105860349
+TRAIN: 	 Epoch: 26 	 Loss: -0.005031828302890062
+TRAIN: 	 Epoch: 26 	 Loss: -0.0050004031509160995
+TRAIN: 	 Epoch: 26 	 Loss: -0.005008233391710329
+VALD: 	 Epoch: 26 	 Loss: -0.0031420248560607433
+VALD: 	 Epoch: 26 	 Loss: -0.005410798825323582
+VALD: 	 Epoch: 26 	 Loss: -0.005963200703263283
+VALD: 	 Epoch: 26 	 Loss: -0.006230769795365632
+VALD: 	 Epoch: 26 	 Loss: -0.0062365146037542596
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 26
+train_loss -0.005008233391710329
+val_loss -0.0062365146037542596
+{'min_val_epoch': 24, 'min_val_loss': -0.006969018449198525}
+******************************
+TRAIN: 	 Epoch: 27 	 Loss: -0.00583322998136282
+TRAIN: 	 Epoch: 27 	 Loss: -0.0062222410924732685
+TRAIN: 	 Epoch: 27 	 Loss: -0.006451132707297802
+TRAIN: 	 Epoch: 27 	 Loss: -0.0064135948196053505
+TRAIN: 	 Epoch: 27 	 Loss: -0.006398348696529865
+TRAIN: 	 Epoch: 27 	 Loss: -0.0062329203356057405
+TRAIN: 	 Epoch: 27 	 Loss: -0.00562936972294535
+TRAIN: 	 Epoch: 27 	 Loss: -0.005027920982684009
+TRAIN: 	 Epoch: 27 	 Loss: -0.004926720931608643
+TRAIN: 	 Epoch: 27 	 Loss: -0.0049607737804763016
+TRAIN: 	 Epoch: 27 	 Loss: -0.005060616277412258
+TRAIN: 	 Epoch: 27 	 Loss: -0.005211547511862591
+TRAIN: 	 Epoch: 27 	 Loss: -0.005342623138298782
+TRAIN: 	 Epoch: 27 	 Loss: -0.0054893400769547695
+TRAIN: 	 Epoch: 27 	 Loss: -0.0055169940848524375
+TRAIN: 	 Epoch: 27 	 Loss: -0.005504002408997621
+TRAIN: 	 Epoch: 27 	 Loss: -0.005492525910940703
+VALD: 	 Epoch: 27 	 Loss: 0.0008752188878133893
+VALD: 	 Epoch: 27 	 Loss: -0.0028952177963219583
+VALD: 	 Epoch: 27 	 Loss: -0.0039809547597542405
+VALD: 	 Epoch: 27 	 Loss: -0.004188517777947709
+VALD: 	 Epoch: 27 	 Loss: -0.00427635576365129
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 27
+train_loss -0.005492525910940703
+val_loss -0.00427635576365129
+{'min_val_epoch': 24, 'min_val_loss': -0.006969018449198525}
+******************************
+TRAIN: 	 Epoch: 28 	 Loss: -0.0048318887129426
+TRAIN: 	 Epoch: 28 	 Loss: -0.005453173303976655
+TRAIN: 	 Epoch: 28 	 Loss: -0.005780477387209733
+TRAIN: 	 Epoch: 28 	 Loss: -0.006170489708893001
+TRAIN: 	 Epoch: 28 	 Loss: -0.006234204396605492
+TRAIN: 	 Epoch: 28 	 Loss: -0.006056147705142696
+TRAIN: 	 Epoch: 28 	 Loss: -0.005754551051982811
+TRAIN: 	 Epoch: 28 	 Loss: -0.005581370729487389
+TRAIN: 	 Epoch: 28 	 Loss: -0.005570421771456798
+TRAIN: 	 Epoch: 28 	 Loss: -0.0057740421034395695
+TRAIN: 	 Epoch: 28 	 Loss: -0.005907163997604089
+TRAIN: 	 Epoch: 28 	 Loss: -0.006063262543951471
+TRAIN: 	 Epoch: 28 	 Loss: -0.00607753383855407
+TRAIN: 	 Epoch: 28 	 Loss: -0.00602804240770638
+TRAIN: 	 Epoch: 28 	 Loss: -0.005945460560421149
+TRAIN: 	 Epoch: 28 	 Loss: -0.0058798873506020755
+TRAIN: 	 Epoch: 28 	 Loss: -0.0059008367058169635
+VALD: 	 Epoch: 28 	 Loss: -0.0021409429609775543
+VALD: 	 Epoch: 28 	 Loss: -0.005593609064817429
+VALD: 	 Epoch: 28 	 Loss: -0.006523661315441132
+VALD: 	 Epoch: 28 	 Loss: -0.006855391664430499
+VALD: 	 Epoch: 28 	 Loss: -0.006896761256568837
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 28
+train_loss -0.0059008367058169635
+val_loss -0.006896761256568837
+{'min_val_epoch': 24, 'min_val_loss': -0.006969018449198525}
+******************************
+TRAIN: 	 Epoch: 29 	 Loss: -0.007318486925214529
+TRAIN: 	 Epoch: 29 	 Loss: -0.007573656504973769
+TRAIN: 	 Epoch: 29 	 Loss: -0.0073454117712875204
+TRAIN: 	 Epoch: 29 	 Loss: -0.007151150843128562
+TRAIN: 	 Epoch: 29 	 Loss: -0.006708324793726206
+TRAIN: 	 Epoch: 29 	 Loss: -0.005995872779749334
+TRAIN: 	 Epoch: 29 	 Loss: -0.005986176065302321
+TRAIN: 	 Epoch: 29 	 Loss: -0.00596649365616031
+TRAIN: 	 Epoch: 29 	 Loss: -0.006075147513507141
+TRAIN: 	 Epoch: 29 	 Loss: -0.006185392360202968
+TRAIN: 	 Epoch: 29 	 Loss: -0.006251112071119926
+TRAIN: 	 Epoch: 29 	 Loss: -0.006314854157002022
+TRAIN: 	 Epoch: 29 	 Loss: -0.006382683238301139
+TRAIN: 	 Epoch: 29 	 Loss: -0.006352282644781683
+TRAIN: 	 Epoch: 29 	 Loss: -0.006082952069118619
+TRAIN: 	 Epoch: 29 	 Loss: -0.005891045875614509
+TRAIN: 	 Epoch: 29 	 Loss: -0.005885660411477778
+VALD: 	 Epoch: 29 	 Loss: -0.002951110014691949
+VALD: 	 Epoch: 29 	 Loss: -0.0051101724384352565
+VALD: 	 Epoch: 29 	 Loss: -0.005732854129746556
+VALD: 	 Epoch: 29 	 Loss: -0.005960851500276476
+VALD: 	 Epoch: 29 	 Loss: -0.005981696495470011
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 29
+train_loss -0.005885660411477778
+val_loss -0.005981696495470011
+{'min_val_epoch': 24, 'min_val_loss': -0.006969018449198525}
+******************************
+TRAIN: 	 Epoch: 30 	 Loss: -0.005825452972203493
+TRAIN: 	 Epoch: 30 	 Loss: -0.0063374952878803015
+TRAIN: 	 Epoch: 30 	 Loss: -0.006335361395031214
+TRAIN: 	 Epoch: 30 	 Loss: -0.006604838999919593
+TRAIN: 	 Epoch: 30 	 Loss: -0.006730493623763323
+TRAIN: 	 Epoch: 30 	 Loss: -0.0068406386611362295
+TRAIN: 	 Epoch: 30 	 Loss: -0.006889146619609424
+TRAIN: 	 Epoch: 30 	 Loss: -0.006152180663775653
+TRAIN: 	 Epoch: 30 	 Loss: -0.005642865254129801
+TRAIN: 	 Epoch: 30 	 Loss: -0.005542326380964369
+TRAIN: 	 Epoch: 30 	 Loss: -0.005582093758593229
+TRAIN: 	 Epoch: 30 	 Loss: -0.005629972234601155
+TRAIN: 	 Epoch: 30 	 Loss: -0.005663729765309164
+TRAIN: 	 Epoch: 30 	 Loss: -0.005784813805283713
+TRAIN: 	 Epoch: 30 	 Loss: -0.005948443175293505
+TRAIN: 	 Epoch: 30 	 Loss: -0.00605608426121762
+TRAIN: 	 Epoch: 30 	 Loss: -0.006067141388078186
+VALD: 	 Epoch: 30 	 Loss: 0.0010475508170202374
+VALD: 	 Epoch: 30 	 Loss: -0.0046462625614367425
+VALD: 	 Epoch: 30 	 Loss: -0.006103185277121763
+VALD: 	 Epoch: 30 	 Loss: -0.00659240476670675
+VALD: 	 Epoch: 30 	 Loss: -0.006695168310741208
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 30
+train_loss -0.006067141388078186
+val_loss -0.006695168310741208
+{'min_val_epoch': 24, 'min_val_loss': -0.006969018449198525}
+******************************
+TRAIN: 	 Epoch: 31 	 Loss: -0.007262634579092264
+TRAIN: 	 Epoch: 31 	 Loss: -0.007395868189632893
+TRAIN: 	 Epoch: 31 	 Loss: -0.007196660929669936
+TRAIN: 	 Epoch: 31 	 Loss: -0.006265359930694103
+TRAIN: 	 Epoch: 31 	 Loss: -0.005528508732095361
+TRAIN: 	 Epoch: 31 	 Loss: -0.005688596012381216
+TRAIN: 	 Epoch: 31 	 Loss: -0.005856340983882546
+TRAIN: 	 Epoch: 31 	 Loss: -0.005965238233329728
+TRAIN: 	 Epoch: 31 	 Loss: -0.006186862398559849
+TRAIN: 	 Epoch: 31 	 Loss: -0.006357024074532092
+TRAIN: 	 Epoch: 31 	 Loss: -0.00646203919313848
+TRAIN: 	 Epoch: 31 	 Loss: -0.006371250977584471
+TRAIN: 	 Epoch: 31 	 Loss: -0.006187126165829026
+TRAIN: 	 Epoch: 31 	 Loss: -0.006008564078781221
+TRAIN: 	 Epoch: 31 	 Loss: -0.0060468318096051615
+TRAIN: 	 Epoch: 31 	 Loss: -0.0061401566345011815
+TRAIN: 	 Epoch: 31 	 Loss: -0.006142853743079081
+VALD: 	 Epoch: 31 	 Loss: -0.0037933005951344967
+VALD: 	 Epoch: 31 	 Loss: -0.006965108448639512
+VALD: 	 Epoch: 31 	 Loss: -0.007716685999184847
+VALD: 	 Epoch: 31 	 Loss: -0.008085379959084094
+VALD: 	 Epoch: 31 	 Loss: -0.00807872085638766
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 31
+train_loss -0.006142853743079081
+val_loss -0.00807872085638766
+{'min_val_epoch': 31, 'min_val_loss': -0.00807872085638766}
+******************************
+TRAIN: 	 Epoch: 32 	 Loss: -0.007068661507219076
+TRAIN: 	 Epoch: 32 	 Loss: -0.007105861324816942
+TRAIN: 	 Epoch: 32 	 Loss: -0.007070700482775767
+TRAIN: 	 Epoch: 32 	 Loss: -0.006849754019640386
+TRAIN: 	 Epoch: 32 	 Loss: -0.006153942178934812
+TRAIN: 	 Epoch: 32 	 Loss: -0.005813473369926214
+TRAIN: 	 Epoch: 32 	 Loss: -0.0059068578162363595
+TRAIN: 	 Epoch: 32 	 Loss: -0.006047928240150213
+TRAIN: 	 Epoch: 32 	 Loss: -0.006253181232346429
+TRAIN: 	 Epoch: 32 	 Loss: -0.006445668544620276
+TRAIN: 	 Epoch: 32 	 Loss: -0.006506291641430421
+TRAIN: 	 Epoch: 32 	 Loss: -0.00649435135225455
+TRAIN: 	 Epoch: 32 	 Loss: -0.00653649028390646
+TRAIN: 	 Epoch: 32 	 Loss: -0.006530160683074168
+TRAIN: 	 Epoch: 32 	 Loss: -0.006423054418216149
+TRAIN: 	 Epoch: 32 	 Loss: -0.006312578421784565
+TRAIN: 	 Epoch: 32 	 Loss: -0.006323981053969304
+VALD: 	 Epoch: 32 	 Loss: -0.0017279996536672115
+VALD: 	 Epoch: 32 	 Loss: -0.005097187822684646
+VALD: 	 Epoch: 32 	 Loss: -0.005876359374572833
+VALD: 	 Epoch: 32 	 Loss: -0.006263181217946112
+VALD: 	 Epoch: 32 	 Loss: -0.006269181519746781
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 32
+train_loss -0.006323981053969304
+val_loss -0.006269181519746781
+{'min_val_epoch': 31, 'min_val_loss': -0.00807872085638766}
+******************************
+TRAIN: 	 Epoch: 33 	 Loss: -0.0071425968781113625
+TRAIN: 	 Epoch: 33 	 Loss: -0.007212295662611723
+TRAIN: 	 Epoch: 33 	 Loss: -0.007797078229486942
+TRAIN: 	 Epoch: 33 	 Loss: -0.007656022906303406
+TRAIN: 	 Epoch: 33 	 Loss: -0.007586047798395157
+TRAIN: 	 Epoch: 33 	 Loss: -0.007323858871435125
+TRAIN: 	 Epoch: 33 	 Loss: -0.006778871773609093
+TRAIN: 	 Epoch: 33 	 Loss: -0.006282939197262749
+TRAIN: 	 Epoch: 33 	 Loss: -0.006234569397444527
+TRAIN: 	 Epoch: 33 	 Loss: -0.006311677559278905
+TRAIN: 	 Epoch: 33 	 Loss: -0.006419291740960695
+TRAIN: 	 Epoch: 33 	 Loss: -0.006558401607132207
+TRAIN: 	 Epoch: 33 	 Loss: -0.0066110114746082286
+TRAIN: 	 Epoch: 33 	 Loss: -0.006544234447314271
+TRAIN: 	 Epoch: 33 	 Loss: -0.006218476981545488
+TRAIN: 	 Epoch: 33 	 Loss: -0.0061603932263096794
+TRAIN: 	 Epoch: 33 	 Loss: -0.006166651170262941
+VALD: 	 Epoch: 33 	 Loss: -0.003039899282157421
+VALD: 	 Epoch: 33 	 Loss: -0.00600795354694128
+VALD: 	 Epoch: 33 	 Loss: -0.006797171818713347
+VALD: 	 Epoch: 33 	 Loss: -0.007151770871132612
+VALD: 	 Epoch: 33 	 Loss: -0.007174123936104324
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 33
+train_loss -0.006166651170262941
+val_loss -0.007174123936104324
+{'min_val_epoch': 31, 'min_val_loss': -0.00807872085638766}
+******************************
+TRAIN: 	 Epoch: 34 	 Loss: -0.0069021787494421005
+TRAIN: 	 Epoch: 34 	 Loss: -0.007320587523281574
+TRAIN: 	 Epoch: 34 	 Loss: -0.007627407088875771
+TRAIN: 	 Epoch: 34 	 Loss: -0.0077705709263682365
+TRAIN: 	 Epoch: 34 	 Loss: -0.007771311420947313
+TRAIN: 	 Epoch: 34 	 Loss: -0.007310310223450263
+TRAIN: 	 Epoch: 34 	 Loss: -0.006937552176948104
+TRAIN: 	 Epoch: 34 	 Loss: -0.006837201479356736
+TRAIN: 	 Epoch: 34 	 Loss: -0.00684965288059579
+TRAIN: 	 Epoch: 34 	 Loss: -0.006821094546467066
+TRAIN: 	 Epoch: 34 	 Loss: -0.00685213612053882
+TRAIN: 	 Epoch: 34 	 Loss: -0.0068926356034353375
+TRAIN: 	 Epoch: 34 	 Loss: -0.006986171186256867
+TRAIN: 	 Epoch: 34 	 Loss: -0.0070192204189619845
+TRAIN: 	 Epoch: 34 	 Loss: -0.006822269751379887
+TRAIN: 	 Epoch: 34 	 Loss: -0.006634259392740205
+TRAIN: 	 Epoch: 34 	 Loss: -0.0066293618051417764
+VALD: 	 Epoch: 34 	 Loss: -0.003013725858181715
+VALD: 	 Epoch: 34 	 Loss: -0.005646412027999759
+VALD: 	 Epoch: 34 	 Loss: -0.006280895477781693
+VALD: 	 Epoch: 34 	 Loss: -0.006570612080395222
+VALD: 	 Epoch: 34 	 Loss: -0.006559834980739737
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 34
+train_loss -0.0066293618051417764
+val_loss -0.006559834980739737
+{'min_val_epoch': 31, 'min_val_loss': -0.00807872085638766}
+******************************
+TRAIN: 	 Epoch: 35 	 Loss: -0.0066621811129152775
+TRAIN: 	 Epoch: 35 	 Loss: -0.007334944559261203
+TRAIN: 	 Epoch: 35 	 Loss: -0.0074707673241694765
+TRAIN: 	 Epoch: 35 	 Loss: -0.0075476758647710085
+TRAIN: 	 Epoch: 35 	 Loss: -0.007390633877366781
+TRAIN: 	 Epoch: 35 	 Loss: -0.007312052883207798
+TRAIN: 	 Epoch: 35 	 Loss: -0.007249344472906419
+TRAIN: 	 Epoch: 35 	 Loss: -0.007212471857201308
+TRAIN: 	 Epoch: 35 	 Loss: -0.007193457386973832
+TRAIN: 	 Epoch: 35 	 Loss: -0.007112412201240659
+TRAIN: 	 Epoch: 35 	 Loss: -0.006968115837397901
+TRAIN: 	 Epoch: 35 	 Loss: -0.006976491189561784
+TRAIN: 	 Epoch: 35 	 Loss: -0.006971963502180118
+TRAIN: 	 Epoch: 35 	 Loss: -0.0070032440791172644
+TRAIN: 	 Epoch: 35 	 Loss: -0.007014919444918633
+TRAIN: 	 Epoch: 35 	 Loss: -0.0070317651552613825
+TRAIN: 	 Epoch: 35 	 Loss: -0.007003490771804012
+VALD: 	 Epoch: 35 	 Loss: -0.0032103387638926506
+VALD: 	 Epoch: 35 	 Loss: -0.006629384122788906
+VALD: 	 Epoch: 35 	 Loss: -0.007388696074485779
+VALD: 	 Epoch: 35 	 Loss: -0.007738979998975992
+VALD: 	 Epoch: 35 	 Loss: -0.007728147647290859
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 35
+train_loss -0.007003490771804012
+val_loss -0.007728147647290859
+{'min_val_epoch': 31, 'min_val_loss': -0.00807872085638766}
+******************************
+TRAIN: 	 Epoch: 36 	 Loss: -0.007439737673848867
+TRAIN: 	 Epoch: 36 	 Loss: -0.007233361015096307
+TRAIN: 	 Epoch: 36 	 Loss: -0.007401112467050552
+TRAIN: 	 Epoch: 36 	 Loss: -0.006934165605343878
+TRAIN: 	 Epoch: 36 	 Loss: -0.0066964151337742805
+TRAIN: 	 Epoch: 36 	 Loss: -0.006652689538896084
+TRAIN: 	 Epoch: 36 	 Loss: -0.0067601667584053105
+TRAIN: 	 Epoch: 36 	 Loss: -0.006938031816389412
+TRAIN: 	 Epoch: 36 	 Loss: -0.007002876398877965
+TRAIN: 	 Epoch: 36 	 Loss: -0.007097615441307425
+TRAIN: 	 Epoch: 36 	 Loss: -0.007100170859220353
+TRAIN: 	 Epoch: 36 	 Loss: -0.007178847018318872
+TRAIN: 	 Epoch: 36 	 Loss: -0.007123363849062186
+TRAIN: 	 Epoch: 36 	 Loss: -0.00690667111692684
+TRAIN: 	 Epoch: 36 	 Loss: -0.0067862357323368394
+TRAIN: 	 Epoch: 36 	 Loss: -0.00680087527143769
+TRAIN: 	 Epoch: 36 	 Loss: -0.006820518731611542
+VALD: 	 Epoch: 36 	 Loss: -0.003146597882732749
+VALD: 	 Epoch: 36 	 Loss: -0.006581369671039283
+VALD: 	 Epoch: 36 	 Loss: -0.007452891130621235
+VALD: 	 Epoch: 36 	 Loss: -0.0077983259106986225
+VALD: 	 Epoch: 36 	 Loss: -0.007813953481755167
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 36
+train_loss -0.006820518731611542
+val_loss -0.007813953481755167
+{'min_val_epoch': 31, 'min_val_loss': -0.00807872085638766}
+******************************
+TRAIN: 	 Epoch: 37 	 Loss: -0.007776993792504072
+TRAIN: 	 Epoch: 37 	 Loss: -0.008041268913075328
+TRAIN: 	 Epoch: 37 	 Loss: -0.008126764713476101
+TRAIN: 	 Epoch: 37 	 Loss: -0.008018964785151184
+TRAIN: 	 Epoch: 37 	 Loss: -0.008067445550113916
+TRAIN: 	 Epoch: 37 	 Loss: -0.00810717768035829
+TRAIN: 	 Epoch: 37 	 Loss: -0.007934432410235916
+TRAIN: 	 Epoch: 37 	 Loss: -0.00749569246545434
+TRAIN: 	 Epoch: 37 	 Loss: -0.0071868616052799756
+TRAIN: 	 Epoch: 37 	 Loss: -0.007098644459620118
+TRAIN: 	 Epoch: 37 	 Loss: -0.007096076807515187
+TRAIN: 	 Epoch: 37 	 Loss: -0.007152181196336945
+TRAIN: 	 Epoch: 37 	 Loss: -0.00725190370128705
+TRAIN: 	 Epoch: 37 	 Loss: -0.007340946234762669
+TRAIN: 	 Epoch: 37 	 Loss: -0.007454892992973328
+TRAIN: 	 Epoch: 37 	 Loss: -0.0075061023235321045
+TRAIN: 	 Epoch: 37 	 Loss: -0.007453939785933219
+VALD: 	 Epoch: 37 	 Loss: -0.0025068805553019047
+VALD: 	 Epoch: 37 	 Loss: -0.006226117955520749
+VALD: 	 Epoch: 37 	 Loss: -0.007050062995404005
+VALD: 	 Epoch: 37 	 Loss: -0.007513896678574383
+VALD: 	 Epoch: 37 	 Loss: -0.00745062253104066
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 37
+train_loss -0.007453939785933219
+val_loss -0.00745062253104066
+{'min_val_epoch': 31, 'min_val_loss': -0.00807872085638766}
+******************************
+TRAIN: 	 Epoch: 38 	 Loss: -0.0075027719140052795
+TRAIN: 	 Epoch: 38 	 Loss: -0.0072416996117681265
+TRAIN: 	 Epoch: 38 	 Loss: -0.007139733216414849
+TRAIN: 	 Epoch: 38 	 Loss: -0.006699234596453607
+TRAIN: 	 Epoch: 38 	 Loss: -0.006632763706147671
+TRAIN: 	 Epoch: 38 	 Loss: -0.006867231025050084
+TRAIN: 	 Epoch: 38 	 Loss: -0.007063906373722213
+TRAIN: 	 Epoch: 38 	 Loss: -0.007229367503896356
+TRAIN: 	 Epoch: 38 	 Loss: -0.0072649518131381935
+TRAIN: 	 Epoch: 38 	 Loss: -0.007058487506583333
+TRAIN: 	 Epoch: 38 	 Loss: -0.006833923895927993
+TRAIN: 	 Epoch: 38 	 Loss: -0.006773653634202977
+TRAIN: 	 Epoch: 38 	 Loss: -0.00683218498642628
+TRAIN: 	 Epoch: 38 	 Loss: -0.006916381285658905
+TRAIN: 	 Epoch: 38 	 Loss: -0.007003214955329895
+TRAIN: 	 Epoch: 38 	 Loss: -0.007054565125145018
+TRAIN: 	 Epoch: 38 	 Loss: -0.007062416466272405
+VALD: 	 Epoch: 38 	 Loss: -0.0025750459171831608
+VALD: 	 Epoch: 38 	 Loss: -0.006932249525561929
+VALD: 	 Epoch: 38 	 Loss: -0.007952894860257706
+VALD: 	 Epoch: 38 	 Loss: -0.00841636920813471
+VALD: 	 Epoch: 38 	 Loss: -0.008438492889674205
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 38
+train_loss -0.007062416466272405
+val_loss -0.008438492889674205
+{'min_val_epoch': 38, 'min_val_loss': -0.008438492889674205}
+******************************
+TRAIN: 	 Epoch: 39 	 Loss: -0.008509277366101742
+TRAIN: 	 Epoch: 39 	 Loss: -0.008868019562214613
+TRAIN: 	 Epoch: 39 	 Loss: -0.008516261974970499
+TRAIN: 	 Epoch: 39 	 Loss: -0.008201634744182229
+TRAIN: 	 Epoch: 39 	 Loss: -0.00746654998511076
+TRAIN: 	 Epoch: 39 	 Loss: -0.007208748022094369
+TRAIN: 	 Epoch: 39 	 Loss: -0.0071977622407887664
+TRAIN: 	 Epoch: 39 	 Loss: -0.0073844597791321576
+TRAIN: 	 Epoch: 39 	 Loss: -0.007528719647477071
+TRAIN: 	 Epoch: 39 	 Loss: -0.007547182030975819
+TRAIN: 	 Epoch: 39 	 Loss: -0.007604783570224588
+TRAIN: 	 Epoch: 39 	 Loss: -0.00765043031424284
+TRAIN: 	 Epoch: 39 	 Loss: -0.007464300411251875
+TRAIN: 	 Epoch: 39 	 Loss: -0.0072787921609623095
+TRAIN: 	 Epoch: 39 	 Loss: -0.007228615880012512
+TRAIN: 	 Epoch: 39 	 Loss: -0.0072630487265996635
+TRAIN: 	 Epoch: 39 	 Loss: -0.0072813784355487896
+VALD: 	 Epoch: 39 	 Loss: -0.0009729796438477933
+VALD: 	 Epoch: 39 	 Loss: -0.005898944073123857
+VALD: 	 Epoch: 39 	 Loss: -0.007143319875467569
+VALD: 	 Epoch: 39 	 Loss: -0.007625093901879154
+VALD: 	 Epoch: 39 	 Loss: -0.007699028880528684
+******************************
+Epoch: dwS-univ-ttc-lam0p03-d0p2-ttc_threshold2p0-ttc_beta5p0-seed0 : 39
+train_loss -0.0072813784355487896
+val_loss -0.007699028880528684
+{'min_val_epoch': 38, 'min_val_loss': -0.008438492889674205}
+******************************

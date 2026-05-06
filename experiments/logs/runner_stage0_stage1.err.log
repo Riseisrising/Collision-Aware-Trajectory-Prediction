@@ -1,0 +1,8 @@
+Start-Process : 无法对参数“ArgumentList”执行参数验证。该参数为 Null、为空或参数集合的某个元素包含 Null 值。请提供一个
+不包含任何 Null 值的集合，然后重试此命令。
+所在位置 D:\Project\Collision-Aware-Trajectory-Prediction\run_stage0_stage1_parallel.ps1:109 字符: 23
++         -ArgumentList $job.Args `
++                       ~~~~~~~~~
+    + CategoryInfo          : InvalidData: (:) [Start-Process]，ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ParameterArgumentValidationError,Microsoft.PowerShell.Commands.StartProcessCommand
+ 
